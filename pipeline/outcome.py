@@ -166,6 +166,12 @@ class Outcome:
     published: int = 0
     attempts: int = 1
     spend_usd: float = 0.0
+    # ★ 1Q, Q3. Since 1Q, never holds a source that is also in `failed_sources`.
+    # Rows written from 1L to 1Q (2026-09-15..10-06) could: on 09-17..27 and
+    # 10-06 `collect.arxiv` is in both. Those rows are not rewritten — the value
+    # that should have been recorded is not invented after the fact — so a
+    # reader of an old row reads `failed_sources` first, and a source there is
+    # a failure whatever this list says.
     silent_sources: list[str] = field(default_factory=list)
     # ★ 1L. Facts about what the sources did, recorded beside the verdict and
     # never consulted by it.
@@ -318,10 +324,21 @@ def silent_sources(run: Run, window_days: int = 1) -> list[str]:
     if window_days < 2:
         return []
 
+    # ★ 1Q, Q3. A source that failed every request is blindness, not silence,
+    # and is reported in `failed_sources` instead — never in both.
+    #
+    # The stage check below meant to do this and stopped being able to in 1L:
+    # L0 keeps a dead collector's stage OK on purpose, so the check passes and
+    # the source was written into both fields (2026-09-17..27 and 10-06 in
+    # `content/runs_log/`; those rows are left as they were written). The
+    # intent of the old comment was right; where failure is recorded moved.
+    blind = set(failed_sources(run))
     out = []
     for source in REQUIRED_SOURCES:
+        if source in blind:
+            continue
         if run.metrics.stages.get(source) != "OK":
-            continue  # already counted as a failure, not as silence
+            continue  # a stage that did not finish OK is not silence either
         field = SOURCE_COUNTS.get(source)
         if field and not int(getattr(run.metrics.counts, field, 0) or 0):
             out.append(source)
@@ -335,8 +352,10 @@ def failed_sources(run: Run) -> list[str]:
     the collector sets — **not** from `stages`, which stays OK on purpose (L0).
 
     The distinction this draws is the one `silent_sources` could not: that
-    function excludes a source whose stage is not OK, reasoning that a failure
-    is "already counted as a failure". For arXiv it never was. A dead window
+    function excluded a source whose stage is not OK, reasoning that a failure
+    is "already counted as a failure". For arXiv it never was. (Until 1Q it
+    still was not: `silent_sources` kept reading the stage, so a failed source
+    landed in both lists. It now excludes this list instead.) A dead window
     makes `collect()` return `[]` with the stage still OK, so the day was filed
     as silence — the source politely having nothing — when in fact we were
     blind. 2026-09-07, 09-12 and 09-13 are all recorded that way and cannot now

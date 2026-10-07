@@ -644,6 +644,23 @@ scrubbed before they are written, `Set-Cookie` is reduced to
 `set_cookie_present`, and nothing named like a credential is kept at all.
 `accept_shape` is on every row from 1Q on: `"1N"` on a normal day.
 
+**Failure is not silence (1Q).** From 1L to 1Q a source that failed every
+request was written into *both* `failed_sources` and `silent_sources` — on
+2026-09-17..27 and 10-06 `collect.arxiv` is in both. Those rows are left as
+they were written. Reading any row: **if a source is in `failed_sources`, it
+failed, whatever `silent_sources` says.** From 1Q on, a failed source is in
+`failed_sources` only.
+
+> **🔴 What that changes, and has not been decided.** Everything above that
+> says "silent" — the issue page's mark and scan line, the archive bar's
+> label, the API's `silent_sources`, the third-day mail and the weekly
+> summary's line — is driven by `silent_sources`. A day arXiv *refused* is no
+> longer in it. On such a day the issue page again lists "7 arXiv categories"
+> with no mark, and a failure streak reaches a person only through the
+> two-day red job above; the third-day mail and the weekly summary no longer
+> count it. The wording a reader should see, and whether failure should mail,
+> are open decisions; until they are made, read `failed_sources` in the row.
+
 Three causes look identical from here and the alert says so rather than
 guessing: the source is down, our query stopped matching, or the window we ask
 for sits inside the source's indexing lag. `uc run --date <day> --dry-run`

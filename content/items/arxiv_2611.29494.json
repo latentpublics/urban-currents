@@ -1,0 +1,192 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "We introduce CoHABIT, a framework for evaluating furniture layouts through complementary spatial rules and household routines. Static assessment captures geometric validity, ergonomic access, functional organization, and configurable design preferences, including Feng Shui. Dynamic assessment uses learned resident policies to simulate everyday activities, resource sharing, coordination, and individual burdens in multi-agent households. Controlled comparisons show how spatial criteria and household behavior reveal distinct aspects of layout quality, while resident profiles and scheduling influence furnishing rankings. Independent verification of household needs grounds dynamic comparisons in observed outcomes, enabling interpretable assessments of how furnished environments serve different households.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Ewsey Obzherin",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Samira Atlangirieva",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Anastasia Antsiferova",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Valentin Khrulkov",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Art Prosvetov",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Andrey Kuznetsov",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "cs.LG",
+      "cs.CV"
+    ],
+    "comment": "Includes supplementary material",
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2611.29494v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.29494v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-11-22",
+    "repository_urls": [],
+    "title": "CoHABIT: Complementary Evaluation of Furniture Layouts through Spatial Rules and Household Routines"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-11-27_2611.29494",
+    "members": [
+      "arxiv:2611.29494"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [
+      {
+        "confidence": 1.0,
+        "id": "method:agent-based-model",
+        "label": "agent-based model"
+      }
+    ],
+    "orgs": [],
+    "people": [],
+    "places": [],
+    "places_status": "not_applicable",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-11-22",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2611.29494",
+    "doi": "10.48550/arxiv.2611.29494",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-11-29T01:57:21Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.004579,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 1751,
+      "out": 217
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.8168,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3267,
+    "relevance": 0.8168
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "not_applicable"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": null,
+      "what": "The authors developed CoHABIT, an evaluation framework that assesses indoor furniture layouts by combining static spatial criteria with dynamic agent simulations. The static module checks geometry, ergonomics, functional groupings, and customizable constraints like Feng Shui, while the dynamic module models multi-agent daily routines, resource contention, and workload balance using learned resident policies. Experiments across varying household demographics and activity schedules show that static geometric rules and simulated behavioral outcomes evaluate different dimensions of layout performance.",
+      "why": "Current interior design evaluations rely predominantly on static spatial heuristics or subjective human ratings. This framework enables automated, interpretable layout benchmarks grounded in simulated daily activities and multi-resident interactions."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-11-22",
+  "work_key": "arxiv:2611.29494"
+}

@@ -6,31 +6,60 @@
     "abstract": "Due to the ongoing electrification of transportation systems, energy-based routing problems such as the Electric Vehicle Routing Problem (EVRP) are becoming increasingly important. Unlike Euclidean routing problems, the EVRP involves asymmetric energy costs caused by road topology. Existing learning-based routing approaches are based on graph neural networks (GNNs) or transformer architectures operating on Euclidean node coordinates, making them poorly suited for asymmetric, non-Euclidean edge-based metrics such as energy consumption. To address this, we propose the Graph Edge Attention Network (GREAT), a novel GNN-related architecture that operates purely in edge space rather than on node coordinates, making it naturally compatible with asymmetric routing costs. Integrated into an end-to-end reinforcement learning framework, GREAT jointly optimizes routing and charging decisions for the EVRP. We train the model using real-world energy consumption data from San Francisco, derived from physical road networks enriched with topological features, and evaluate generalization on datasets from San Francisco, Vienna, and Gothenburg. Across diverse battery sizes (15-40 kWh) and customer demand distributions, GREAT outperforms a strong HGS-based EVRP heuristic in most tested settings, achieving energy reductions of up to 8.78% while reducing runtime by a factor of 60. Moreover, we benchmark against a custom adaptive large neighborhood search (ALNS) that jointly optimizes routing and charging. GREAT achieves competitive performance at a faster runtime, and we show that the ALNS can profit from a warm start with the GREAT solution. We further evaluate GREAT on standard (asymmetric) routing problems, including Traveling Salesman Problem, Capacitated Vehicle Routing Problem, and Orienteering Problem, where it achieves state-of-the-art performance among neural methods for non-Euclidean settings.",
     "authors": [
       {
-        "institutions": [],
+        "institutions": [
+          {
+            "name": "Chalmers University of Technology",
+            "ror": "040wg7k59"
+          }
+        ],
         "name": "Attila Lischka",
         "openalex": "A5094274814",
         "orcid": "https://orcid.org/0009-0003-1371-5996"
       },
       {
-        "institutions": [],
+        "institutions": [
+          {
+            "name": "Chalmers University of Technology",
+            "ror": "040wg7k59"
+          }
+        ],
         "name": "Filip Rydin",
         "openalex": null,
         "orcid": "https://orcid.org/0009-0002-4311-0771"
       },
       {
-        "institutions": [],
+        "institutions": [
+          {
+            "name": "Chalmers University of Technology",
+            "ror": "040wg7k59"
+          }
+        ],
         "name": "Jiaming Wu",
         "openalex": "A5061731682",
         "orcid": "https://orcid.org/0000-0002-0235-4246"
       },
       {
-        "institutions": [],
+        "institutions": [
+          {
+            "name": "Chalmers University of Technology",
+            "ror": "040wg7k59"
+          },
+          {
+            "name": "University of Gothenburg",
+            "ror": "01tm6cn81"
+          }
+        ],
         "name": "Morteza Haghir Chehreghani",
         "openalex": "A5103015876",
         "orcid": "https://orcid.org/0000-0002-2912-7422"
       },
       {
-        "institutions": [],
+        "institutions": [
+          {
+            "name": "Chalmers University of Technology",
+            "ror": "040wg7k59"
+          }
+        ],
         "name": "Balaźs Kulcsár",
         "openalex": "A5017666102",
         "orcid": "https://orcid.org/0000-0002-3688-1108"
@@ -60,11 +89,6 @@
   "entities": {
     "data": [
       {
-        "confidence": 0.96,
-        "id": "data:street-network",
-        "label": "street network data"
-      },
-      {
         "confidence": 1.0,
         "id": "data:energy-consumption",
         "label": "energy consumption data"
@@ -82,7 +106,18 @@
         "label": "reinforcement learning"
       }
     ],
-    "orgs": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:040wg7k59",
+        "label": "Chalmers University of Technology"
+      },
+      {
+        "confidence": null,
+        "id": "ror:01tm6cn81",
+        "label": "University of Gothenburg"
+      }
+    ],
     "people": [
       {
         "confidence": null,
@@ -328,11 +363,11 @@
   "summary": {
     "en": {
       "caveats": null,
-      "what": "The Graph Edge Attention Network (GREAT) optimizes electric vehicle routing and charging by operating entirely on edge-based energy metrics rather than Euclidean node coordinates. Trained within an end-to-end reinforcement learning framework using San Francisco road topology and physical energy consumption data, the model was evaluated across San Francisco, Vienna, and Gothenburg using battery capacities from 15 to 40 kWh. GREAT achieved up to an 8.78% energy reduction compared to a strong heuristic while running 60 times faster, and provided effective initializations for adaptive large neighborhood search algorithms.",
-      "why": "The model replaces traditional node-based neural solvers with an edge-centric architecture, enabling machine learning routing methods to natively handle asymmetric physical energy costs caused by real-world terrain and road networks."
+      "what": "Researchers developed GREAT, a graph edge attention network that operates in edge space rather than node coordinates to solve the electric vehicle routing problem (EVRP) with asymmetric and negative energy costs. Trained using reinforcement learning on road networks with topological features in San Francisco, the model was tested across battery capacities of 15 to 40 kWh in San Francisco, Vienna, and Gothenburg. It reduced energy use by up to 8.78% compared to a Hybrid Genetic Search heuristic while running 60 times faster, and provided effective initializations for Adaptive Large Neighborhood Search algorithms.",
+      "why": "This approach replaces coordinate-based neural routing models with an edge-centric architecture, enabling machine learning solvers to handle real-world non-Euclidean conditions like elevation gains, one-way networks, and regenerative braking."
     }
   },
   "track": "papers",
-  "updated": "2026-11-26",
+  "updated": "2026-11-28",
   "work_key": "arxiv:2408.16717"
 }

@@ -1,0 +1,269 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Global supply chains are increasingly vulnerable to disruptions arising from external events, such as natural disasters and geopolitical crises, and from internal operational inefficiencies, including supplier delays and bottlenecks in order shipping. This work, conducted within the Horizon Europe project M4ESTRO, introduces a hybrid modelling approach combining graph theory and machine learning to represent supply chain logistics operations, with a focus on predicting delays in inbound flows between industrial suppliers and manufacturing entities. The various stages of order fulfilment are modelled through a formal mathematical framework, by defining disruption indicators computed from both historical and real-time data drawn from heterogeneous sources, including traffic and weather conditions and supplier dispatch readiness. Building on a graph-based representation of the supply chain, stochastic methods based on Markov chains are applied to estimate delivery times, detect schedule deviations, quantify prediction uncertainty, and produce interpretable metrics to support operational decision-making. Within the M4ESTRO project, the proposed framework was applied to build a web application for real-time tracking of inbound logistics, and was validated in a use case with an industrial project partner. The web application successfully enabled early detection of logistics disruptions along the supply chain and provided stakeholders with the visibility needed to act before delays propagated. The underlying model proved effective as the basis of a resilient, data-driven logistics tracking system, aligned with the digital transformation objectives of industry and with Manufacturing-as-a-Service paradigms.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Mattia Volpato",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Andrea Giuseppe Landella",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Bruno Puzzolante",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "stat.ML",
+      "cs.LG",
+      "stat.AP"
+    ],
+    "comment": "45 pages, 14 figures, 24 tables. To be published in Open Research Europe",
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2611.28467v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.28467v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-11-21",
+    "repository_urls": [],
+    "title": "A hybrid Graph-based Machine Learning Model for predicting Delivery Times in Supply Chain Logistics"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-11-27_2611.28467",
+    "members": [
+      "arxiv:2611.28467"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [
+      {
+        "confidence": 1.0,
+        "id": "method:machine-learning",
+        "label": "machine learning"
+      }
+    ],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:046bfkz44",
+        "label": "Cefriel"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "openalex:A5045090973",
+        "label": "Mattia Volpato"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5033498970",
+        "label": "Andrea Giuseppe Landella"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5039795984",
+        "label": "Bruno Puzzolante"
+      }
+    ],
+    "places": [],
+    "places_status": "not_applicable",
+    "tools": [],
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T11864",
+        "is_primary": true,
+        "label": "Supply Chain Resilience and Risk Management",
+        "score": 0.9922,
+        "subfield": "1408"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T14260",
+        "is_primary": false,
+        "label": "Impact of AI and Big Data on Business and Society",
+        "score": 0.0061,
+        "subfield": "1803"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T14121",
+        "is_primary": false,
+        "label": "Business Logistics and Inventory Control",
+        "score": 0.0003,
+        "subfield": "1803"
+      }
+    ]
+  },
+  "first_published": "2026-11-21",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [
+      "openalex:W755194005",
+      "openalex:W1567512734",
+      "openalex:W1988277750",
+      "openalex:W2118382442",
+      "openalex:W2131223556",
+      "openalex:W2295598076",
+      "openalex:W2557150769",
+      "openalex:W2768348081",
+      "openalex:W2893740026",
+      "openalex:W2922053207",
+      "openalex:W2927511117",
+      "openalex:W2951377767",
+      "openalex:W2986002961",
+      "openalex:W2998002701",
+      "openalex:W3024327213",
+      "openalex:W3024692823",
+      "openalex:W3084452272",
+      "openalex:W3132126281",
+      "openalex:W3155769049",
+      "openalex:W4213060883",
+      "openalex:W4241653265",
+      "openalex:W4283693889",
+      "openalex:W4309533315",
+      "openalex:W4309768883",
+      "openalex:W4312201816",
+      "openalex:W4319167014",
+      "openalex:W4387452235",
+      "openalex:W4387813290",
+      "openalex:W4390563115",
+      "openalex:W4401946539",
+      "openalex:W4404407805",
+      "openalex:W4413070647",
+      "openalex:W7131399125",
+      "openalex:W7219942309"
+    ],
+    "related_works": [
+      "openalex:W7129024406",
+      "openalex:W7238739102",
+      "openalex:W2979711682",
+      "openalex:W7237341805",
+      "openalex:W4382702904",
+      "openalex:W7160772513",
+      "openalex:W7168957523",
+      "openalex:W4406148189",
+      "openalex:W7111464287",
+      "openalex:W7223863881"
+    ]
+  },
+  "ids": {
+    "arxiv": "2611.28467",
+    "doi": "10.48550/arxiv.2611.28467",
+    "openalex": "W7239395129",
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-11-29T01:57:25Z",
+    "collectors": [
+      "arxiv",
+      "openalex"
+    ],
+    "cost_usd": 0.005408,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2069,
+      "out": 256
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.8608,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3443,
+    "relevance": 0.8608
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "not_applicable"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "Validation details, specific accuracy metrics, and sample sizes are omitted, as the approach is demonstrated on a single industrial partner's use case.",
+      "what": "A hybrid framework combines graph representations and Markov chains with real-time and historical data—including weather, traffic, and dispatch readiness—to forecast inbound delivery delays and track supply chain disruptions. The model calculates stochastic delivery estimates, uncertainty measures, and operational metrics, which were deployed inside a web application for an industrial partner within the Horizon Europe M4ESTRO project.",
+      "why": "It converts disparate real-time external data into probabilistic delay forecasts, allowing logistics operators to detect schedule deviations and intervene before disruption propagates through manufacturing networks."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-11-21",
+  "work_key": "arxiv:2611.28467"
+}

@@ -69,7 +69,33 @@
       }
     ],
     "orgs": [],
-    "people": [],
+    "people": [
+      {
+        "confidence": null,
+        "id": "openalex:A5164046444",
+        "label": "Ketian Chen"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0003-1639-4801",
+        "label": "Hiroyasu Inoue"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0003-0305-7056",
+        "label": "Yoshihide Sekimoto"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5108699490",
+        "label": "Yoshiki Ogawa"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0001-8967-1967",
+        "label": "Takahiro Yabe"
+      }
+    ],
     "places": [
       {
         "confidence": 0.9,
@@ -80,18 +106,107 @@
     ],
     "places_status": "resolved",
     "tools": [],
-    "topics": []
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T11014",
+        "is_primary": true,
+        "label": "Agglomeration and Urban Systems",
+        "score": 0.6094,
+        "subfield": "2002"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10064",
+        "is_primary": false,
+        "label": "Complex Network Analysis Techniques",
+        "score": 0.2146,
+        "subfield": "3109"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T11980",
+        "is_primary": false,
+        "label": "Human Mobility and Location-Based Analysis",
+        "score": 0.093,
+        "subfield": "3313"
+      }
+    ]
   },
   "first_published": "2026-11-22",
   "graph": {
     "cited_by_count": 0,
-    "referenced_works": [],
-    "related_works": []
+    "referenced_works": [
+      "openalex:W1543531352",
+      "openalex:W1560666437",
+      "openalex:W1568085632",
+      "openalex:W1572856678",
+      "openalex:W1605533373",
+      "openalex:W1830344600",
+      "openalex:W1982088345",
+      "openalex:W1990360714",
+      "openalex:W1999216122",
+      "openalex:W2001480976",
+      "openalex:W2066265526",
+      "openalex:W2080485346",
+      "openalex:W2087081306",
+      "openalex:W2131846008",
+      "openalex:W2137772416",
+      "openalex:W2161751630",
+      "openalex:W2173315138",
+      "openalex:W2260725321",
+      "openalex:W2577825897",
+      "openalex:W2589562525",
+      "openalex:W2771138162",
+      "openalex:W2789306471",
+      "openalex:W2794909447",
+      "openalex:W2952930035",
+      "openalex:W2967013488",
+      "openalex:W2998836137",
+      "openalex:W3022339544",
+      "openalex:W3082954133",
+      "openalex:W3094133879",
+      "openalex:W3094426276",
+      "openalex:W3097487882",
+      "openalex:W3112933685",
+      "openalex:W3124656445",
+      "openalex:W3125275355",
+      "openalex:W3125391194",
+      "openalex:W3125749464",
+      "openalex:W3139433697",
+      "openalex:W3186027345",
+      "openalex:W4221086440",
+      "openalex:W4366742786",
+      "openalex:W4386170114",
+      "openalex:W4388573385",
+      "openalex:W4388841301",
+      "openalex:W4389132373",
+      "openalex:W4392850377",
+      "openalex:W4399903676",
+      "openalex:W4400411776",
+      "openalex:W4405699969",
+      "openalex:W4407661778",
+      "openalex:W4411402482",
+      "openalex:W4413186247",
+      "openalex:W7165160717"
+    ],
+    "related_works": [
+      "openalex:W2188422557",
+      "openalex:W2053560864",
+      "openalex:W2115753110",
+      "openalex:W4387668199",
+      "openalex:W7202259406",
+      "openalex:W850906415",
+      "openalex:W4282977227",
+      "openalex:W2023627522",
+      "openalex:W1520487011",
+      "openalex:W7163583572"
+    ]
   },
   "ids": {
     "arxiv": "2611.29191",
     "doi": "10.48550/arxiv.2611.29191",
-    "openalex": null,
+    "openalex": "W7239351840",
     "pmid": null
   },
   "provenance": {
@@ -99,7 +214,8 @@
     "classifier_version": "clf-v2-2026-08-13",
     "collected_at": "2026-11-24T05:14:34Z",
     "collectors": [
-      "arxiv"
+      "arxiv",
+      "openalex"
     ],
     "cost_usd": 0.005525,
     "llm": {
@@ -187,6 +303,6 @@
     }
   },
   "track": "papers",
-  "updated": "2026-11-22",
+  "updated": "2026-11-28",
   "work_key": "arxiv:2611.29191"
 }

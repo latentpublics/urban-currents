@@ -1,0 +1,193 @@
+{
+  "badges": [
+    "data",
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Most autonomous driving systems are developed and evaluated on data from structured roads where traffic keeps to marked lanes. South Asia holds around 25.4% of the world's population, and its urban traffic often mixes cars, buses, CNG auto-rickshaws, cycle rickshaws, motorcycles and pedestrians on dense, heterogeneous and frequently unmarked roads. Perception and planning for such traffic can only be trained and tested on 3D data that records where every road user is and how it moves. There are comparatively few 3D driving datasets that capture this type of traffic and the interactions that occur within it. We present DhakaSense, a multimodal driving dataset and benchmark collected in Dhaka, Bangladesh, covering 14 h 35 min of driving across 175 scenes from afternoon into dusk. A low-cost sensor rig combines a Livox Mid-360 LiDAR, stereo depth cameras, six RGB cameras and post-processed GNSS/INS ego pose. The released sequences include 3D bounding boxes, per-point labels and instance identities across an 8-class taxonomy, with CNG auto-rickshaws and cycle rickshaws represented as distinct categories. The data are annotated by a semiautomatic pipeline that combines a COCO detector, a regionally fine-tuned detector and foundation-model segmentation lifted into the LiDAR point cloud. The benchmark covers 3D detection, point segmentation, odometry, localization, depth and occupancy, with every result reported per traffic-density level. In the initial baselines, detection accuracy varies with the distribution of keyframes across traffic conditions, while LiDAR odometry maintains metre-level error over kilometre-scale sequences. The dataset, collection rig, annotation pipeline and evaluation protocol are released to support further study of autonomous driving in South Asian urban environments.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Mollah Md Saif",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Hironmoy Roy Rudra",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Zamiul Rashid",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Debjoty Bhowmik",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "MD Rafid Khan",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Md Golam Rabiul Alam",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Md. Khalilur Rhaman",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "comment": "21 pages, 6 figures, 24 tables. Main paper with supplementary material as appendices",
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2611.35184v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.35184v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-11-25",
+    "repository_urls": [],
+    "title": "DhakaSense: A Multimodal Driving Dataset and Benchmark for Dense, Heterogeneous Traffic in Dhaka"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-11-28_2611.35184",
+    "members": [
+      "arxiv:2611.35184"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [],
+    "orgs": [],
+    "people": [],
+    "places": [],
+    "places_status": "unspecified",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-11-25",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2611.35184",
+    "doi": "10.48550/arxiv.2611.35184",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-11-30T02:36:00Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.006617,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2251,
+      "out": 360
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.4,
+      "novelty": 0.0,
+      "relevance": 0.9457,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.4583,
+    "relevance": 0.9457
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": true
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "single_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": null,
+      "what": "The authors created DhakaSense, a multimodal driving dataset and benchmark capturing 14 hours and 35 minutes of traffic across 175 scenes in Dhaka, Bangladesh. Collected via a low-cost rig combining LiDAR, stereo depth, six RGB cameras, and GNSS/INS pose, the dataset includes 3D bounding boxes, point labels, and instance tracking across eight object classes. Baseline evaluations span 3D object detection, segmentation, odometry, localization, depth, and occupancy, demonstrating that LiDAR odometry retains meter-level error over kilometer-scale trajectories.",
+      "why": "It provides a benchmarked 3D dataset specifically tailored to dense, unlaned South Asian urban traffic, capturing non-standard vehicle classes like cycle rickshaws and CNG auto-rickshaws that standard autonomous driving pipelines fail to accommodate."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-11-25",
+  "work_key": "arxiv:2611.35184"
+}

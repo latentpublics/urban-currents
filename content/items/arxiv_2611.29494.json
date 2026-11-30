@@ -75,23 +75,150 @@
         "label": "agent-based model"
       }
     ],
-    "orgs": [],
-    "people": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:014a87f14",
+        "label": "AIRI - Artificial Intelligence Research Institute"
+      },
+      {
+        "confidence": null,
+        "id": "ror:055f7t516",
+        "label": "National Research University Higher School of Economics"
+      },
+      {
+        "confidence": null,
+        "id": "ror:02b7jh107",
+        "label": "Innopolis University"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "openalex:A5164076532",
+        "label": "Ewsey Obzherin"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5164191947",
+        "label": "Samira Atlangirieva"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5155449358",
+        "label": "Anastasia Antsiferova"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0009-0000-6694-5398",
+        "label": "Valentin Khrulkov"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5160434137",
+        "label": "Art Prosvetov"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5164063113",
+        "label": "Andrey Kuznetsov"
+      }
+    ],
     "places": [],
     "places_status": "not_applicable",
     "tools": [],
-    "topics": []
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T14357",
+        "is_primary": true,
+        "label": "Architecture, Design, and Social History",
+        "score": 0.3274,
+        "subfield": "2216"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T12256",
+        "is_primary": false,
+        "label": "Facilities and Workplace Management",
+        "score": 0.1499,
+        "subfield": "2216"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T12325",
+        "is_primary": false,
+        "label": "Urban Design and Spatial Analysis",
+        "score": 0.111,
+        "subfield": "3322"
+      }
+    ]
   },
   "first_published": "2026-11-22",
   "graph": {
     "cited_by_count": 0,
-    "referenced_works": [],
-    "related_works": []
+    "referenced_works": [
+      "openalex:W1191599655",
+      "openalex:W1931877416",
+      "openalex:W1983329342",
+      "openalex:W2022177401",
+      "openalex:W2033648651",
+      "openalex:W2060268527",
+      "openalex:W2109910161",
+      "openalex:W2476320487",
+      "openalex:W2617547828",
+      "openalex:W2736601468",
+      "openalex:W2794643322",
+      "openalex:W2799002257",
+      "openalex:W2993086250",
+      "openalex:W2997347790",
+      "openalex:W3026196524",
+      "openalex:W3037164854",
+      "openalex:W3093967600",
+      "openalex:W3099689767",
+      "openalex:W3138514142",
+      "openalex:W3190215236",
+      "openalex:W3192479589",
+      "openalex:W3197485521",
+      "openalex:W3214266825",
+      "openalex:W4387928475",
+      "openalex:W4391631327",
+      "openalex:W4392872989",
+      "openalex:W4402727120",
+      "openalex:W4402753875",
+      "openalex:W4413147469",
+      "openalex:W4414821077",
+      "openalex:W4414901677",
+      "openalex:W4415346430",
+      "openalex:W7128645082",
+      "openalex:W7128647072",
+      "openalex:W7133190492",
+      "openalex:W7133197571",
+      "openalex:W7133548814",
+      "openalex:W7138007407",
+      "openalex:W7147113193",
+      "openalex:W7154494141",
+      "openalex:W7163000298",
+      "openalex:W7163666397",
+      "openalex:W7222950059"
+    ],
+    "related_works": [
+      "openalex:W2899368949",
+      "openalex:W1976549842",
+      "openalex:W4226350899",
+      "openalex:W4288919543",
+      "openalex:W2580533918",
+      "openalex:W2947820530",
+      "openalex:W2999963800",
+      "openalex:W2149846167",
+      "openalex:W2392184637",
+      "openalex:W3111177378"
+    ]
   },
   "ids": {
     "arxiv": "2611.29494",
     "doi": "10.48550/arxiv.2611.29494",
-    "openalex": null,
+    "openalex": "W7239362164",
     "pmid": null
   },
   "provenance": {
@@ -99,7 +226,8 @@
     "classifier_version": "clf-v2-2026-08-13",
     "collected_at": "2026-11-29T01:57:21Z",
     "collectors": [
-      "arxiv"
+      "arxiv",
+      "openalex"
     ],
     "cost_usd": 0.004579,
     "llm": {
@@ -187,6 +315,6 @@
     }
   },
   "track": "papers",
-  "updated": "2026-11-22",
+  "updated": "2026-11-29",
   "work_key": "arxiv:2611.29494"
 }

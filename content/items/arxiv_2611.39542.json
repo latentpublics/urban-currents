@@ -1,0 +1,173 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Urban emergency operations often require temporary staging areas, where personnel, vehicles and equipment can be assembled and dispatched. Unlike shelters, warehouses or depots, such staging areas cannot be planned in advance because the locations of the hazard are unknown until they occur. Due to the multitude of competing requirements, ranging from safety to capacity and access, the rapid identification of suitable staging areas can overwhelm incident commanders and impede timely decision-making. This paper introduces a spatial decision support system that translates requirements from practice into a reproducible ranking of sites. The underlying criteria and their relative importance were derived from an online survey of more than 100 fire-brigade and civil-protection practitioners in Germany. Eight spatially assessable criteria are translated into a model operating on openly available geographic data, by combining feasibility filters with a multi-criteria evaluation. We demonstrate the system by using the case of an unexploded ordnance (UXO) in Cologne, an operation that affected about 20,000 residents in June 2025. The system produces a short list of suitable staging areas that is robust to plausible changes of weights and thresholds, and the area actually used in the real operation is among its six highest-ranked candidates. These results show how our approach can identify candidate sites and make transparent the rationales underlying their ranking. Our contribution is a practitioner-informed approach to emergency staging area selection.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Moritz Schneider",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Gustav Leinen",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Alexander Fekete",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Tina Comes",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "stat.AP"
+    ],
+    "comment": "21 pages, 5 figures",
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2611.39542v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.39542v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-11-29",
+    "repository_urls": [],
+    "title": "Where should we meet? Ad hoc selection of emergency staging areas with open data"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-11-29_2611.39542",
+    "members": [
+      "arxiv:2611.39542"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [],
+    "orgs": [],
+    "people": [],
+    "places": [],
+    "places_status": "unspecified",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-11-29",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2611.39542",
+    "doi": "10.48550/arxiv.2611.39542",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-01T09:49:15Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.005692,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2067,
+      "out": 288
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.9625,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.385,
+    "relevance": 0.9625
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "single_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "The system's criteria weighting and real-world validation rely on a single country's practical standards and one specific incident in Cologne.",
+      "what": "This paper presents a spatial decision support system that ranks ad hoc emergency staging areas using open geographic data. Based on an online survey of over 100 German fire-brigade and civil-protection practitioners, the model translates eight spatial criteria into a combination of feasibility filters and multi-criteria evaluations. Tested on a June 2025 unexploded ordnance incident in Cologne that affected roughly 20,000 residents, the system successfully included the real-world staging site within its top six candidate recommendations.",
+      "why": "It automates and standardizes the selection of impromptu emergency response locations, converting complex, competing site requirements into transparent, robust shortlists during sudden urban crises."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-11-29",
+  "work_key": "arxiv:2611.39542"
+}

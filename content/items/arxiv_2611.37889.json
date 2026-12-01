@@ -1,0 +1,180 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Road injuries remain a leading cause of death worldwide. Sustainable Development Goal (SDG) target 3.6 calls for countries to halve road deaths by 2030, monitored through the rate of deaths per 100,000 inhabitants. Extending this rate-based metric to the local level implicitly assumes that road deaths vary proportionally with population, an assumption urban scaling theory suggests may not hold. We test this assumption and propose a model for setting local road death reduction targets that explicitly accounts for scaling effects. We analyze scaling patterns at the country level for United Nations member states in 2021, and at the local level for United States counties and Brazilian municipalities between 2010 and 2024. Road deaths scale linearly with population across countries, but sublinearly across local units in both Brazil and the United States, meaning that uniform rate-based targets are not appropriate, favoring larger units regardless of local policy performance. Using the Brazilian case, we estimated the model's policy parameter from the scaling exponent, which accounts for the scale advantage of larger cities and allocate the national reduction target across municipalities more fairly. These findings show that urban scaling, traditionally used to describe cities, can also be operationalized into policy design, translating national targets into locally fair commitments and offering a roadmap for global challenges that manifest locally.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Glaucia Guimarães Pereira",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Tálita Floriano dos Santos",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Diego Rybski",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Fabiano Lemes Ribeiro",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "physics.soc-ph"
+    ],
+    "comment": null,
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2611.37889v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37889v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-11-27",
+    "repository_urls": [],
+    "title": "Setting local road death targets through urban scaling"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-11-29_2611.37889",
+    "members": [
+      "arxiv:2611.37889"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [],
+    "orgs": [],
+    "people": [],
+    "places": [
+      {
+        "confidence": 0.9,
+        "id": "wikidata:Q30",
+        "label": "United States",
+        "role": "study_area"
+      }
+    ],
+    "places_status": "resolved",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-11-27",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2611.37889",
+    "doi": "10.48550/arxiv.2611.37889",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-01T09:49:15Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.005596,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2045,
+      "out": 281
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.9758,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3903,
+    "relevance": 0.9758
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "national"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": "2010 and 2024",
+      "url": null,
+      "value": true
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "The policy allocation model was demonstrated exclusively using Brazilian municipal data and depends on historical scaling exponents remaining consistent under future interventions.",
+      "what": "Using 2021 UN country-level data alongside local records from Brazilian municipalities and United States counties spanning 2010 to 2024, this study evaluated how road fatalities scale with population size. The authors found that while road deaths scale linearly at the national level, they scale sublinearly across local administrative units. Building on these empirical exponents, the study developed a mathematical model applied to Brazil that reallocates national SDG 3.6 fatality reduction targets to local jurisdictions based on population size.",
+      "why": "Standard population-rate targets penalize smaller municipalities by ignoring natural scale efficiencies that lower per-capita road deaths in larger cities. The new model provides a quantitative mechanism to translate national safety goals into equitable, scale-adjusted local commitments."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-11-27",
+  "work_key": "arxiv:2611.37889"
+}

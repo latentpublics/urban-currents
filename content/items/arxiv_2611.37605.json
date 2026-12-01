@@ -1,0 +1,168 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Many cities are announcing ambitious bicycle network plans aiming to provide safety for cyclists, with massive benefits to public health, urban livability, and the climate. A bicycle network fulfills this function if it protects from cars and if it allows reaching most of the city on direct routes and without gaps. However, having a good network plan is not enough. The temporal dimension of becoming functional throughout growth, ideally as early as possible, is crucial yet neglected in practice. To shed light on this issue, here we study Paris' 2021-2026 bicycle network plan and longitudinal data of its development stages, using the success metrics of coverage and directness. We establish that, in coverage--directness space, the city has grown its bicycle network since 2021 indistinguishably from random. Consequently, the network could have become functional earlier and is now locked into a suboptimal structure that makes it difficult to improve over random growth in the future. We systematically explore the trade-offs between twelve growth strategies, showing that strategies that either prioritize dual graph betweenness or coverage along the hierarchy of the road network are strong Pareto improvements over the real growth. Surprisingly, even just growing randomly along the road hierarchy brings substantial structural improvements. These results provide important lessons to cities that aim to become more human-centric through bicycle network development: Establish city-wide coordination and implement early major links that reach the whole city and through direct routes.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Clément Sebastiao",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Michael Szell",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "physics.soc-ph"
+    ],
+    "comment": null,
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2611.37605v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37605v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-11-27",
+    "repository_urls": [],
+    "title": "Ordering links in bicycle network plans"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-11-29_2611.37605",
+    "members": [
+      "arxiv:2611.37605"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [],
+    "orgs": [],
+    "people": [],
+    "places": [
+      {
+        "confidence": 0.9,
+        "id": "wikidata:Q90",
+        "label": "Paris",
+        "role": "study_area"
+      }
+    ],
+    "places_status": "resolved",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-11-27",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2611.37605",
+    "doi": "10.48550/arxiv.2611.37605",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-01T09:49:15Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.005557,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2073,
+      "out": 272
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.9819,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3928,
+    "relevance": 0.9819
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "single_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": "2021-2026",
+      "url": null,
+      "value": true
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "The findings on growth trajectory and lock-in are derived from a single city's implementation process.",
+      "what": "Using longitudinal data from the 2021-2026 bicycle network plan in Paris, this study evaluated infrastructure development using network coverage and directness metrics. The empirical progress of the Parisian bike grid matched a random growth process, leading to a structural lock-in that delayed network functionality. Simulation of twelve alternative growth strategies revealed that prioritizing dual graph betweenness or street hierarchy yields strong Pareto improvements over the real-world buildout.",
+      "why": "It demonstrates that the sequence of building bike lanes determines how quickly a network becomes useful, proving that uncoordinated construction creates structural inefficiencies even when adhering to a high-quality master plan."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-11-27",
+  "work_key": "arxiv:2611.37605"
+}

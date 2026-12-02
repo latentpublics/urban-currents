@@ -1,0 +1,307 @@
+{
+  "badges": [
+    "published"
+  ],
+  "bibliography": {
+    "abstract": "Rapid urbanization in Ethiopian cities, particularly Addis Ababa, creates an urgent demand for automated tools to extract critical urban features such as building footprints, road networks, green spaces, and informal settlements from satellite imagery to support smart-city planning. Semantic segmentation offers a viable solution, but its performance is severely constrained by scarce localized labeled data and region-specific environmental and structural challenges. In the Ethiopian context, standard models suffer systemic failures due to highly variable spectral signatures from weathered corrugated iron roofing sheets, catastrophic class blending between unpaved dirt roads and surrounding bare soil, and severe granular class imbalances within dense informal settlements. To address these critical deficits, this paper presents two primary contributions. First, we curate a diverse, multi-resolution (0.1–30 m/pixel) satellite imagery dataset covering approximately 300 km² of Addis Ababa and secondary cities, integrating Sentinel-2, Landsat-8, SpaceNet, and Google Earth data captured between 2025 and 2026, annotated under a rigorous six-class urban land-cover scheme. Second, we engineer an optimized eleven-stage preprocessing pipeline to mitigate atmospheric noise, eliminate text overlays, and standardize local spectral variations. We conduct a systematic empirical evaluation across three deep architectures: a baseline Vanilla U-Net trained from scratch, a DeepLabv3 + with an unfrozen ResNet50V2 encoder, and a proposed ResNet50-U-Net configuration. The Vanilla U-Net failed to establish stable convergence profiles, yielding a low mean Intersection-over-Union (mIoU) of 0.720 and a validation accuracy of 74.8%. Conversely, integrating pre-trained feature extractors drastically enhanced optimization efficiency. The DeepLabv3 + architecture achieved a competitive validation accuracy of 89.5% (mIoU of 0.824), while the proposed ResNet50-U-Net demonstrated the highest overall performance, minimizing validation loss to 0.257 and securing a peak validation accuracy of 91.3% and an mIoU of 0.855. Side-by-side qualitative visual inspections confirm the framework’s ability to map coherent road networks and cleanly delineate dense building boundaries.",
+    "authors": [
+      {
+        "institutions": [
+          {
+            "name": "Addis Ababa Science and Technology University",
+            "ror": "02psd9228"
+          }
+        ],
+        "name": "Tariku Fetene",
+        "openalex": "A5122233500",
+        "orcid": null
+      },
+      {
+        "institutions": [
+          {
+            "name": "Addis Ababa University",
+            "ror": "038b8e254"
+          }
+        ],
+        "name": "Million Meshesha",
+        "openalex": "A5090272848",
+        "orcid": "https://orcid.org/0000-0002-1823-0301"
+      },
+      {
+        "institutions": [
+          {
+            "name": "Addis Ababa Science and Technology University",
+            "ror": "02psd9228"
+          }
+        ],
+        "name": "Hussein Ibrahim Seid",
+        "openalex": "A5104028702",
+        "orcid": null
+      }
+    ],
+    "categories": [],
+    "comment": null,
+    "primary_location": {
+      "landing_page_url": "https://doi.org/10.1007/s44327-026-00419-5",
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/s44327-026-00419-5.pdf",
+      "source_id": "S5407042847",
+      "source_name": "Discover Cities",
+      "type": "journal",
+      "version": "publishedVersion"
+    },
+    "publication_date": "2026-11-25",
+    "repository_urls": [],
+    "title": "Satellite imagery pre-processing and semantic segmentation for sustainable smart city planning in resource-constrained settings"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-11-30_10.1007/s44327-0",
+    "members": [
+      "doi:10.1007/s44327-026-00419-5"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [
+      {
+        "confidence": 1.0,
+        "id": "data:satellite-imagery",
+        "label": "satellite imagery"
+      },
+      {
+        "confidence": 1.0,
+        "id": "data:building-footprint",
+        "label": "building footprints"
+      },
+      {
+        "confidence": 0.96,
+        "id": "data:street-network",
+        "label": "street network data"
+      }
+    ],
+    "methods": [
+      {
+        "confidence": 1.0,
+        "id": "method:remote-sensing-classification",
+        "label": "remote sensing classification"
+      },
+      {
+        "confidence": 1.0,
+        "id": "method:deep-learning",
+        "label": "deep learning"
+      }
+    ],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:02psd9228",
+        "label": "Addis Ababa Science and Technology University"
+      },
+      {
+        "confidence": null,
+        "id": "ror:038b8e254",
+        "label": "Addis Ababa University"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "openalex:A5122233500",
+        "label": "Tariku Fetene"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-1823-0301",
+        "label": "Million Meshesha"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5104028702",
+        "label": "Hussein Ibrahim Seid"
+      }
+    ],
+    "places": [],
+    "places_status": "unspecified",
+    "tools": [
+      {
+        "confidence": 1.0,
+        "id": "github:mit-ll/spacenet",
+        "label": "SpaceNet"
+      }
+    ],
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T13282",
+        "is_primary": true,
+        "label": "Automated Road and Building Extraction",
+        "score": 0.9458,
+        "subfield": "1707"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10689",
+        "is_primary": false,
+        "label": "Remote-Sensing Image Classification",
+        "score": 0.0508,
+        "subfield": "1707"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10036",
+        "is_primary": false,
+        "label": "Advanced Neural Network Applications",
+        "score": 0.0013,
+        "subfield": "1707"
+      }
+    ]
+  },
+  "first_published": "2026-11-25",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [
+      "openalex:W1901129140",
+      "openalex:W1903029394",
+      "openalex:W1989750313",
+      "openalex:W2044609898",
+      "openalex:W2056435747",
+      "openalex:W2139709933",
+      "openalex:W2165736859",
+      "openalex:W2171211028",
+      "openalex:W2194775991",
+      "openalex:W2248723555",
+      "openalex:W2344328155",
+      "openalex:W2412782625",
+      "openalex:W2725897987",
+      "openalex:W2747749962",
+      "openalex:W2764034829",
+      "openalex:W2783538964",
+      "openalex:W2811199523",
+      "openalex:W2891158090",
+      "openalex:W2901396680",
+      "openalex:W2948479456",
+      "openalex:W3004334068",
+      "openalex:W3015753237",
+      "openalex:W3025050498",
+      "openalex:W3028344312",
+      "openalex:W3119180266",
+      "openalex:W3130469489",
+      "openalex:W3177135148",
+      "openalex:W3206020538",
+      "openalex:W4250430659",
+      "openalex:W7129049918"
+    ],
+    "related_works": [
+      "openalex:W7129049918",
+      "openalex:W4411011835",
+      "openalex:W4413918053",
+      "openalex:W7130724983",
+      "openalex:W3004884116",
+      "openalex:W4413392576",
+      "openalex:W4408338204",
+      "openalex:W4393044047",
+      "openalex:W2966588094",
+      "openalex:W4411447117"
+    ]
+  },
+  "ids": {
+    "arxiv": null,
+    "doi": "10.1007/s44327-026-00419-5",
+    "openalex": "W7131828719",
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "whitelist-membership",
+    "collected_at": "2026-12-02T16:42:18Z",
+    "collectors": [
+      "openalex"
+    ],
+    "cost_usd": 0.006875,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2447,
+      "out": 356
+    }
+  },
+  "publication_status": {
+    "detected_at": "2026-12-02T16:42:18Z",
+    "doi": "10.1007/s44327-026-00419-5",
+    "journal": "Discover Cities",
+    "source_id": "S5407042847",
+    "state": "published"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.2,
+      "novelty": 0.1667,
+      "relevance": 1.0,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.4733,
+    "relevance": 1.0
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "multi_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": "2025 and 2026",
+      "url": null,
+      "value": true
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": null,
+      "what": "Researchers evaluated deep learning architectures for urban land-cover semantic segmentation using a newly curated multi-resolution satellite dataset covering 300 km² across Addis Ababa and secondary Ethiopian cities. The team developed an 11-stage preprocessing pipeline to standardise spatial variations and imagery artifacts, testing three models across six urban land-cover classes. The proposed ResNet50-U-Net achieved the top performance with a validation accuracy of 91.3% and a mean Intersection-over-Union of 0.855, outperforming a baseline Vanilla U-Net (74.8% accuracy, 0.720 mIoU) and DeepLabv3+ (89.5% accuracy, 0.824 mIoU).",
+      "why": "The framework resolves specific segmentation failures common in resource-constrained African urban contexts, such as mistaking unpaved dirt roads for bare soil or misclassifying weathered corrugated metal roofs."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-11-25",
+  "work_key": "doi:10.1007/s44327-026-00419-5"
+}

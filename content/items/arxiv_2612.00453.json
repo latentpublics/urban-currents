@@ -1,0 +1,185 @@
+{
+  "badges": [
+    "data",
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Over a billion people live in slums, yet mapping them and keeping records current remains difficult, hindering service provision and tracking of Sustainable Development Goal 11.1. Census data are coarse and infrequently updated, while satellite-based approaches typically need costly high-resolution imagery restricting studies to small areas. This thesis advances a scalable pipeline for building an open global slum inventory using freely available medium-resolution satellite imagery and machine learning. First, using free Sentinel-2 imagery across Colombia, Sudan, and Nigeria, we combine multispectral classification and grey-level co-occurrence matrix feature extraction with canonical correlation forests, achieving accuracies between 0.73 and 0.97. Second, to address label scarcity, we propose an unsupervised pipeline combining convolutional neural network feature extraction with clustering. Tested on Sentinel-2 imagery in South Africa and India, this approach achieves accuracies of 0.53 to 0.61 without requiring ground-truth labels or visual inspection. Third, we introduce SlumMapVisionBR, the largest publicly available dataset for slum mapping, comprising 30-meter Landsat imagery across over 100 Brazilian municipalities, where random forest and convolutional neural networks achieve accuracies up to 0.90. Finally, we show that gridded population data such as WorldPop can estimate slum population at city scale: for metropolitan Sao Paulo, estimates are only 5.9% below census field survey values. All experimental code and datasets are publicly available to support global slum monitoring.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Agatha Hennigen de Mattos",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": null,
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.00453v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.00453v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-11-30",
+    "repository_urls": [],
+    "title": "Mapping Slums from Satellite Imagery using Machine Learning"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-11-30_2612.00453",
+    "members": [
+      "arxiv:2612.00453"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [
+      {
+        "confidence": 1.0,
+        "id": "data:census",
+        "label": "census data"
+      }
+    ],
+    "methods": [
+      {
+        "confidence": 1.0,
+        "id": "method:cnn",
+        "label": "convolutional neural network"
+      },
+      {
+        "confidence": 1.0,
+        "id": "method:clustering",
+        "label": "clustering"
+      },
+      {
+        "confidence": 1.0,
+        "id": "method:random-forest",
+        "label": "random forest"
+      }
+    ],
+    "orgs": [],
+    "people": [],
+    "places": [
+      {
+        "confidence": 0.9,
+        "id": "wikidata:Q174",
+        "label": "São Paulo",
+        "role": "study_area"
+      }
+    ],
+    "places_status": "resolved",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-11-30",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.00453",
+    "doi": "10.48550/arxiv.2612.00453",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-02T16:42:00Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.006562,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2107,
+      "out": 378
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.4,
+      "novelty": 0.0,
+      "relevance": 0.9582,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.4633,
+    "relevance": 0.9582
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": true
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "global"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": null,
+      "what": "The study presents a multi-part machine learning pipeline for slum mapping using freely available medium-resolution satellite data. Canonical correlation forests using Sentinel-2 imagery attained 0.73 to 0.97 accuracy across Colombia, Sudan, and Nigeria, while an unsupervised feature extraction and clustering workflow achieved 0.53 to 0.61 accuracy in South Africa and India without ground-truth labels. Additionally, the authors released SlumMapVisionBR—a 30-meter Landsat dataset spanning over 100 Brazilian municipalities—where models reached up to 0.90 accuracy, and demonstrated that WorldPop gridded population data estimates metropolitan São Paulo's slum population within 5.9% of census surveys.",
+      "why": "This framework enables scalable, low-cost slum tracking and population estimation globally using free medium-resolution imagery, removing the reliance on expensive high-resolution data or infrequent census updates."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-11-30",
+  "work_key": "arxiv:2612.00453"
+}

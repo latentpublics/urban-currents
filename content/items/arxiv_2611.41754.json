@@ -1,0 +1,197 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "In 2019, the California Department of Motor Vehicles (DMV) began offering online services to alleviate in-person congestion. However, a combination of long wait times, understaffing, and systemic inequities in public service continues to make access to DMV services more cumbersome. This study aims to assess the accessibility of DMV services across California using a mathematical framework known as topological data analysis (TDA). TDA captures the shape and connectivity of service networks, revealing underserved areas. TDA has been used in other disciplines of resource coverage, including voting centers, and we build on that methodology to examine accessibility across DMV locations. We considered 167 DMV sites in California and compute pairwise travel times between each site using the Google Routes application programming interface, considering travel by car, public transportation, and walking; driving proved fastest on every pair, so the analysis that follows is an analysis of access by car. We constructed a weighted Vietoris--Rips filtration where the vertex weights represent estimated service times and edge weights represent travel times. Applying persistent homology to the resulting weighted Vietoris--Rips filtration, we obtain persistence diagrams for appointment-based and for walk-in service, and we interpret 1-dimensional features as gaps in service coverage. We localize these features geographically and compare the demographic composition of the ZIP codes they contain against the rest of the state. Coverage gaps are associated with race/ethnicity and with household income at conventional significance levels, but the effect sizes are negligible, and the direction of the income association runs opposite to what a burden-based account of DMV access would predict: travel-time coverage gaps open up in low-density, higher-income parts of the state rather than in dense urban areas.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Aylin Ambriz",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Crystela Herrera",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Derek Price",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Robin Wilson",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Nicholas Arosemena",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Atilio Barreda",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Omayra Ortega",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Daniel A. Cruz",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "cs.SI"
+    ],
+    "comment": null,
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2611.41754v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.41754v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-11-30",
+    "repository_urls": [],
+    "title": "Analyzing Access to Department of Motor Vehicles (DMV) Locations in California: A Persistent Homology Approach"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-11-30_2611.41754",
+    "members": [
+      "arxiv:2611.41754"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [],
+    "orgs": [],
+    "people": [],
+    "places": [],
+    "places_status": "unspecified",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-11-30",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2611.41754",
+    "doi": "10.48550/arxiv.2611.41754",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-02T16:42:00Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.005794,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2219,
+      "out": 274
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.9616,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3846,
+    "relevance": 0.9616
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "national"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "The analysis relies exclusively on driving travel times, excluding non-drivers who rely on public transportation or walking.",
+      "what": "Using topological data analysis, this study mapped spatial coverage gaps across 167 DMV locations in California by calculating pairwise driving times from the Google Routes API and constructing a weighted Vietoris-Rips filtration. Topological features revealed that travel-time coverage gaps occur predominantly in low-density, higher-income areas rather than dense urban neighborhoods. While statistically significant associations exist between service gaps, race/ethnicity, and household income, the effect sizes are negligible.",
+      "why": "The study demonstrates that geographic access gaps to state motor vehicle services are driven primarily by low population density rather than systemic low-income neighborhood disadvantage."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-11-30",
+  "work_key": "arxiv:2611.41754"
+}

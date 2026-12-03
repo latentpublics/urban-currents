@@ -1,0 +1,38 @@
+{
+  "attempts": 1,
+  "candidates": 305,
+  "date": "2026-12-02",
+  "failed_sources": [
+    "collect.arxiv"
+  ],
+  "failed_stages": [],
+  "headline_present": true,
+  "held_near_miss": 0,
+  "held_withheld": 0,
+  "published": 9,
+  "reasons": [],
+  "recorded_at": "2026-12-03T21:09:34+00:00",
+  "silent_sources": [
+    "collect.arxiv"
+  ],
+  "skipped_stages": [
+    "enrich.springer"
+  ],
+  "source_failures": {
+    "collect.arxiv": [
+      "window 2026-11-25..2026-12-01: RuntimeError: arXiv rate limited 7 time(s) and 540s slept; giving up rather than waiting past the day's budget"
+    ]
+  },
+  "source_observations": {
+    "collect.arxiv": {
+      "accept_shape": null,
+      "failed_all": true,
+      "http_status": null,
+      "items": 0,
+      "windows": 1,
+      "windows_failed": 1
+    }
+  },
+  "spend_usd": 0.052176,
+  "status": "published"
+}

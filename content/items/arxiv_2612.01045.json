@@ -1,0 +1,203 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Walkability, defined as the extent to which urban form supports walking as the primary method of transportation, has been widely theorized to enhance social capital. Existing empirical research has predominantly relied on survey data or aggregate statistics, with limited attention to individual daily patterns of life. In the present study, using two years of geolocated tweets from the United States, we connect 1.8 billion words to the US Environmental Protection Agency's National Walkability Index at the census block group level to explore the relationship between walkability and language use. Across 209,460 block groups, average sentiment is essentially flat from walkability index 1 (low) through 15 (moderately high) and rises steadily thereafter. Among block groups with moderately high to high walkability (index 15 and above), the walkability index is positively associated with sentiment even when controlling for activity density (jobs and housing units per acre) and the share of low-wage workers, a proxy for local income (standardized coefficient 0.14 to 0.23, compared with -0.03 below index 15). Tweets from more walkable areas contain relatively more words relating to community, cultural activities, destinations, food, public transportation, and positivity. Less walkable areas show more home- and family-related terms, more conversational language, and greater use of personal pronouns. Additionally, negative adjectives, words for negative emotions, expletives, and profanities are negatively associated with walkability. Our findings suggest urban form is related to not only aggregate sentiment but also everyday linguistic expression and, by extension, the daily experiences of individuals.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Phineas Wormser",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Mikaela Irene Fudolig",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Michael V. Arnold",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Peter Sheridan Dodds",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Christopher M. Danforth",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "physics.soc-ph"
+    ],
+    "comment": "22 pages, 12 figures, 2 tables",
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.01045v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.01045v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-01",
+    "repository_urls": [],
+    "title": "Language use on Twitter reveals a threshold in urban walkability above which sentiment rises"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-02_2612.01045",
+    "members": [
+      "arxiv:2612.01045"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [
+      {
+        "confidence": 1.0,
+        "id": "data:census",
+        "label": "census data"
+      }
+    ],
+    "methods": [
+      {
+        "confidence": 1.0,
+        "id": "method:text-analysis",
+        "label": "text analysis"
+      },
+      {
+        "confidence": 1.0,
+        "id": "method:regression",
+        "label": "regression"
+      }
+    ],
+    "orgs": [],
+    "people": [],
+    "places": [
+      {
+        "confidence": 0.9,
+        "id": "wikidata:Q30",
+        "label": "United States",
+        "role": "study_area"
+      }
+    ],
+    "places_status": "resolved",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-01",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.01045",
+    "doi": "10.48550/arxiv.2612.01045",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-04T10:37:12Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.006385,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2187,
+      "out": 345
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.9913,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3965,
+    "relevance": 0.9913
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "national"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "The analysis relies on geolocated Twitter posts, which disproportionately sample specific demographic groups and mobile phone users rather than the complete resident population.",
+      "what": "Using two years of geolocated tweets from the US, this study linked 1.8 billion words across 209,460 census block groups to the US EPA National Walkability Index. Word sentiment remains largely unchanged across walkability levels 1 through 15, but increases steadily above 15, showing a positive association (standardized coefficient 0.14 to 0.23) even after controlling for job/housing density and income proxies. Tweets in these highly walkable areas feature more terms related to community, culture, transit, food, and positive emotions, whereas low-walkability areas exhibit higher frequencies of profanity, negative adjectives, expletives, and home- or family-focused words.",
+      "why": "It identifies a specific structural threshold (a walkability index of 15) above which urban walkable design begins to measurably register in day-to-day linguistic sentiment and expression."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-01",
+  "work_key": "arxiv:2612.01045"
+}

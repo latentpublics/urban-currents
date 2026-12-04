@@ -4,37 +4,83 @@
     "abstract": null,
     "authors": [
       {
-        "institutions": [],
+        "institutions": [
+          {
+            "name": "State Key Laboratory of Subtropical Building Science",
+            "ror": "020bzb737"
+          },
+          {
+            "name": "South China University of Technology",
+            "ror": "0530pts50"
+          }
+        ],
         "name": "Shuyan Zhu",
         "openalex": "A5100953462",
         "orcid": "https://orcid.org/0000-0001-8428-2372"
       },
       {
-        "institutions": [],
+        "institutions": [
+          {
+            "name": "Guangzhou Design Institute",
+            "ror": "010fems46"
+          }
+        ],
         "name": "Chenlong Ma",
         "openalex": "A5101518785",
         "orcid": "https://orcid.org/0000-0002-7188-6019"
       },
       {
-        "institutions": [],
+        "institutions": [
+          {
+            "name": "State Key Laboratory of Subtropical Building Science",
+            "ror": "020bzb737"
+          },
+          {
+            "name": "South China University of Technology",
+            "ror": "0530pts50"
+          }
+        ],
         "name": "Junsong Wang",
         "openalex": "A5075026583",
         "orcid": "https://orcid.org/0000-0002-2401-5771"
       },
       {
-        "institutions": [],
+        "institutions": [
+          {
+            "name": "North China University of Water Resources and Electric Power",
+            "ror": "03acrzv41"
+          }
+        ],
         "name": "Yanbo Wang",
         "openalex": "A5165866876",
         "orcid": null
       },
       {
-        "institutions": [],
+        "institutions": [
+          {
+            "name": "State Key Laboratory of Subtropical Building Science",
+            "ror": "020bzb737"
+          },
+          {
+            "name": "South China University of Technology",
+            "ror": "0530pts50"
+          }
+        ],
         "name": "Qinglin Meng",
         "openalex": "A5100684276",
         "orcid": "https://orcid.org/0000-0003-0544-1967"
       },
       {
-        "institutions": [],
+        "institutions": [
+          {
+            "name": "Guangzhou Design Institute",
+            "ror": "010fems46"
+          },
+          {
+            "name": "South China University of Technology",
+            "ror": "0530pts50"
+          }
+        ],
         "name": "Mingjie Wang",
         "openalex": "A5165935855",
         "orcid": null
@@ -55,7 +101,7 @@
     "title": "Multi-Scale Morphology and Building Energy Performance: Attribution, Predictive Necessity and Urban Heat Island Effects in Three Chinese Cities"
   },
   "cluster": {
-    "cluster_id": "clu_2026-12-01_10.1016/j.scs.20",
+    "cluster_id": "clu_2026-12-02_10.1016/j.scs.20",
     "members": [
       "doi:10.1016/j.scs.2026.108180"
     ],
@@ -64,7 +110,28 @@
   "entities": {
     "data": [],
     "methods": [],
-    "orgs": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:020bzb737",
+        "label": "State Key Laboratory of Subtropical Building Science"
+      },
+      {
+        "confidence": null,
+        "id": "ror:0530pts50",
+        "label": "South China University of Technology"
+      },
+      {
+        "confidence": null,
+        "id": "ror:010fems46",
+        "label": "Guangzhou Design Institute"
+      },
+      {
+        "confidence": null,
+        "id": "ror:03acrzv41",
+        "label": "North China University of Water Resources and Electric Power"
+      }
+    ],
     "people": [
       {
         "confidence": null,
@@ -103,26 +170,26 @@
     "topics": [
       {
         "confidence": null,
-        "id": "openalex:T10766",
+        "id": "openalex:T10121",
         "is_primary": true,
-        "label": "Urban Heat Island Mitigation",
-        "score": 0.9751,
-        "subfield": "2305"
+        "label": "Building Energy and Comfort Optimization",
+        "score": 0.9424,
+        "subfield": "2215"
       },
       {
         "confidence": null,
-        "id": "openalex:T10121",
+        "id": "openalex:T10766",
         "is_primary": false,
-        "label": "Building Energy and Comfort Optimization",
-        "score": 0.0131,
-        "subfield": "2215"
+        "label": "Urban Heat Island Mitigation",
+        "score": 0.0449,
+        "subfield": "2305"
       },
       {
         "confidence": null,
         "id": "openalex:T12325",
         "is_primary": false,
         "label": "Urban Design and Spatial Analysis",
-        "score": 0.0068,
+        "score": 0.0061,
         "subfield": "3322"
       }
     ]
@@ -180,7 +247,18 @@
       "openalex:W7125758737",
       "openalex:W7131061548"
     ],
-    "related_works": []
+    "related_works": [
+      "openalex:W3005368247",
+      "openalex:W2785597680",
+      "openalex:W2803534561",
+      "openalex:W2294512955",
+      "openalex:W3110472059",
+      "openalex:W6907291866",
+      "openalex:W3202746045",
+      "openalex:W2549630132",
+      "openalex:W2524270810",
+      "openalex:W4293686157"
+    ]
   },
   "ids": {
     "arxiv": null,
@@ -191,7 +269,7 @@
   "provenance": {
     "abstract_source": "none",
     "classifier_version": "whitelist-membership",
-    "collected_at": "2026-12-03T21:07:48Z",
+    "collected_at": "2026-12-04T10:37:24Z",
     "collectors": [
       "openalex"
     ],
@@ -238,6 +316,6 @@
     "en": null
   },
   "track": "papers",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "work_key": "doi:10.1016/j.scs.2026.108180"
 }

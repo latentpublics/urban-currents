@@ -1,0 +1,204 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "This paper presents an approach to scalable machine learning (ML)-based data fusion and prediction of shared mobility, and its use in intermodal trip planning, to achieve highly reliable routing for sustainable, intermodal mobility options. The developed ML model is able to predict the availability of shared mobility vehicles in a mobility as a service (MaaS) setting, at fine spatial and temporal resolutions to within one or several meters of walking distance. This detailed prediction enables the use in intermodal trip planning, which combines trips between shared vehicles (bikes, e-scooters) and classical means of public transportation, such as buses, trams and trains. For these combinations, the predicted availability of a shared vehicle at downstream legs of the trip is a crucial component in finding reliable combinations. The paper presents the findings of the practical implementation of a system using real available data in the city of Karlsruhe, using this data for ML-based predictions, and using these predictions in intermodal trip planning in the mobile KVV.regiomove routing app. It shows how these ML-based predictions can be trained in a scalable way that enables use by a wide range of operators, how these predictions can be used in intermodal trip planners, and how the GBFS data standard was extended to enable communicating such predictions. Finally, we present the results of a large-scale study on how ML-based predictions can support convenience in the use of intermodal mobility, showing a high overall acceptance of the developed intermodal routing across different user groups.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Uwe Zeltmann",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Bastian Leferink",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Reinhard Herzog",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Tanja Plöger",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Gabriel Wilkes",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Martin Kagerbauer",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Juergen Beyerer",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Jens Ziehn",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "cs.LG",
+      "cs.HC"
+    ],
+    "comment": "8 pages, 8 figures, 2 tables",
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.04245v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04245v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-02",
+    "repository_urls": [],
+    "title": "Machine Learning-Based Prediction of MaaS Availabilities for Sustainable, Intermodal Mobility"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-02_2612.04245",
+    "members": [
+      "arxiv:2612.04245"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [
+      {
+        "confidence": 1.0,
+        "id": "method:machine-learning",
+        "label": "machine learning"
+      }
+    ],
+    "orgs": [],
+    "people": [],
+    "places": [],
+    "places_status": "unspecified",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-02",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.04245",
+    "doi": "10.48550/arxiv.2612.04245",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-04T10:37:10Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.005788,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2125,
+      "out": 289
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.9665,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3866,
+    "relevance": 0.9665
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "single_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": null,
+      "what": "The authors developed a machine learning data fusion framework that predicts the spatial and temporal availability of shared bikes and e-scooters down to a few meters for intermodal route planning. Tested using real-world operational data in Karlsruhe, Germany, the model was integrated into the KVV.regiomove mobile routing application alongside public transit schedules, and accompanied by an extension to the General Bikeshare Feed Specification (GBFS) data standard to transmit predicted vehicle availability. User studies evaluating the deployed system demonstrated high acceptance rates for the predicted intermodal itineraries across multiple demographics.",
+      "why": "Intermodal trip planners can now proactively evaluate the likelihood of downstream micro-mobility vehicle availability before a traveler departs, reducing the risk of stranded transfers when switching from public transit to shared bikes or scooters."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-02",
+  "work_key": "arxiv:2612.04245"
+}

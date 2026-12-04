@@ -4,13 +4,23 @@
     "abstract": null,
     "authors": [
       {
-        "institutions": [],
+        "institutions": [
+          {
+            "name": "Université Joseph Ki-Zerbo",
+            "ror": "00t5e2y66"
+          }
+        ],
         "name": "Justin Kinda",
         "openalex": "A5089114034",
         "orcid": "https://orcid.org/0000-0001-5521-299X"
       },
       {
-        "institutions": [],
+        "institutions": [
+          {
+            "name": "Université Joseph Ki-Zerbo",
+            "ror": "00t5e2y66"
+          }
+        ],
         "name": "Adama Kekele",
         "openalex": "A5005724858",
         "orcid": null
@@ -42,7 +52,7 @@
     "title": "Multimodal machine learning for urban flood susceptibility in data-scarce Sahelian cities: Ouagadougou, Burkina Faso"
   },
   "cluster": {
-    "cluster_id": "clu_2026-12-01_10.1016/j.scs.20",
+    "cluster_id": "clu_2026-12-02_10.1016/j.scs.20",
     "members": [
       "doi:10.1016/j.scs.2026.108179"
     ],
@@ -52,6 +62,11 @@
     "data": [],
     "methods": [],
     "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:00t5e2y66",
+        "label": "Université Joseph Ki-Zerbo"
+      },
       {
         "confidence": null,
         "id": "ror:02hrqje66",
@@ -84,16 +99,8 @@
         "id": "openalex:T10930",
         "is_primary": true,
         "label": "Flood Risk Assessment and Management",
-        "score": 0.999,
+        "score": 0.9995,
         "subfield": "2306"
-      },
-      {
-        "confidence": null,
-        "id": "openalex:T10689",
-        "is_primary": false,
-        "label": "Remote-Sensing Image Classification",
-        "score": 0.0002,
-        "subfield": "1707"
       },
       {
         "confidence": null,
@@ -102,6 +109,14 @@
         "label": "Landslides and related hazards",
         "score": 0.0002,
         "subfield": "2308"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10689",
+        "is_primary": false,
+        "label": "Remote-Sensing Image Classification",
+        "score": 0.0002,
+        "subfield": "1707"
       }
     ]
   },
@@ -167,7 +182,7 @@
   "provenance": {
     "abstract_source": "none",
     "classifier_version": "whitelist-membership",
-    "collected_at": "2026-12-03T21:07:48Z",
+    "collected_at": "2026-12-04T10:37:23Z",
     "collectors": [
       "openalex"
     ],
@@ -214,6 +229,6 @@
     "en": null
   },
   "track": "papers",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "work_key": "doi:10.1016/j.scs.2026.108179"
 }

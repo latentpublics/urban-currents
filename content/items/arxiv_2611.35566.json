@@ -56,8 +56,25 @@
         "label": "recurrent neural network"
       }
     ],
-    "orgs": [],
-    "people": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:036nfer12",
+        "label": "University of Central Florida"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "openalex:A5108725725",
+        "label": "Md Nafees Fuad Rafi"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-5828-3352",
+        "label": "Samiul Hasan"
+      }
+    ],
     "places": [
       {
         "confidence": 0.9,
@@ -68,18 +85,78 @@
     ],
     "places_status": "resolved",
     "tools": [],
-    "topics": []
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T11344",
+        "is_primary": true,
+        "label": "Traffic Prediction and Management Techniques",
+        "score": 1.0,
+        "subfield": "3313"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10524",
+        "is_primary": false,
+        "label": "Traffic control and management",
+        "score": 0.0,
+        "subfield": "2207"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10698",
+        "is_primary": false,
+        "label": "Transportation Planning and Optimization",
+        "score": 0.0,
+        "subfield": "3313"
+      }
+    ]
   },
   "first_published": "2026-11-26",
   "graph": {
     "cited_by_count": 0,
-    "referenced_works": [],
-    "related_works": []
+    "referenced_works": [
+      "openalex:W1995111470",
+      "openalex:W2064675550",
+      "openalex:W2756203131",
+      "openalex:W2790912842",
+      "openalex:W2910190117",
+      "openalex:W2997591727",
+      "openalex:W3023908216",
+      "openalex:W3093814892",
+      "openalex:W3124105418",
+      "openalex:W3187966659",
+      "openalex:W3200769446",
+      "openalex:W4210734661",
+      "openalex:W4307560847",
+      "openalex:W4318455068",
+      "openalex:W4366818712",
+      "openalex:W4386393012",
+      "openalex:W4402404288",
+      "openalex:W4403491411",
+      "openalex:W4405740947",
+      "openalex:W4408166962",
+      "openalex:W4414780119",
+      "openalex:W7133240732",
+      "openalex:W7164401931"
+    ],
+    "related_works": [
+      "openalex:W7240103798",
+      "openalex:W7115739913",
+      "openalex:W4366818712",
+      "openalex:W4402404288",
+      "openalex:W7119157842",
+      "openalex:W4403491411",
+      "openalex:W7213969092",
+      "openalex:W4407681435",
+      "openalex:W4307560847",
+      "openalex:W4409657455"
+    ]
   },
   "ids": {
     "arxiv": "2611.35566",
     "doi": "10.48550/arxiv.2611.35566",
-    "openalex": null,
+    "openalex": "W7241581472",
     "pmid": null
   },
   "provenance": {
@@ -87,7 +164,8 @@
     "classifier_version": "clf-v2-2026-08-13",
     "collected_at": "2026-12-01T09:49:20Z",
     "collectors": [
-      "arxiv"
+      "arxiv",
+      "openalex"
     ],
     "cost_usd": 0.006295,
     "llm": {
@@ -175,6 +253,6 @@
     }
   },
   "track": "papers",
-  "updated": "2026-11-26",
+  "updated": "2026-12-03",
   "work_key": "arxiv:2611.35566"
 }

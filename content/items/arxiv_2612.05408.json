@@ -1,0 +1,182 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Transport mode choice forecasting in metropolitan areas remains a challenge requiring data-intensive methodologies. This paper proposes a framework to build aggregate models by separating urban form and accessibility conditions, to estimate modal split at small areas from mobile phone origin-destination data. The use of accessibility and territorial typology to infer travel behaviour is tested, addressing two problems of planning practice: the reliance on costly individual survey data in classic logit models, and the lack of modal labels in mobile phone data. In the Madrid region, 1,259 transport analysis zones are profiled into six territorial types by urban morphology and socioeconomics. Location is introduced through a competitive accessibility indicator, multimodal spatial availability, which feeds a random forest conditioned on territorial type to predict motorised mode shares. The 2018 Household Mobility Survey provides the ground truth to calibrate and validate the model out of sample against a classical individual logit and aggregate benchmarks, and mobile phone data extend its estimates to 2025. Aggregate models approach the accuracy of the individual logit at zone level without microdata and outperform it at municipal and ring scales, and the accessibility improvement required to reduce car kilometres differs about fourfold between types. A single survey, combined with passive data, can thus support modal split estimation beyond the survey year, although behavioural change still requires new surveys. In Madrid, modal shares remain stable between 2018 and 2025, while daily car kilometres grow by about six million (+12%), faster than population, reflecting growing car dependency: a sustainability concern that modal shares alone conceal.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Carlos Marigil Alba",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Gustavo Romanillos Arroyo",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "physics.soc-ph",
+      "cs.SI",
+      "stat.AP"
+    ],
+    "comment": "45 pages, 9 figures, 7 tables. Submitted and currently being peer-reviewed. Presented in mobil.TUM conference in november 2026",
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.05408v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.05408v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-03",
+    "repository_urls": [],
+    "title": "Forecasting metropolitan modal split through machine learning: an aggregate hybrid model from mobile phone data based on accessibility and territorial typology in Madrid"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-03_2612.05408",
+    "members": [
+      "arxiv:2612.05408"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [
+      {
+        "confidence": 1.0,
+        "id": "data:census",
+        "label": "census data"
+      }
+    ],
+    "methods": [
+      {
+        "confidence": 1.0,
+        "id": "method:random-forest",
+        "label": "random forest"
+      }
+    ],
+    "orgs": [],
+    "people": [],
+    "places": [
+      {
+        "confidence": 0.9,
+        "id": "wikidata:Q2807",
+        "label": "Madrid",
+        "role": "study_area"
+      }
+    ],
+    "places_status": "resolved",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-03",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.05408",
+    "doi": "10.48550/arxiv.2612.05408",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-05T02:51:08Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.005945,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2163,
+      "out": 300
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.9952,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3981,
+    "relevance": 0.9952
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "single_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": "2018 and 2025",
+      "url": null,
+      "value": true
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "The model relies on the assumption that underlying travel behavior within specific territorial typologies remains fixed over time, meaning true behavioral shifts still require updated survey data.",
+      "what": "The authors developed a hybrid random forest model combining territorial typologies and a spatial accessibility indicator to estimate zone-level motorized mode splits across 1,259 transport analysis zones in Madrid. Calibrated against the 2018 Household Mobility Survey and combined with passive mobile phone data, the framework produced zone-level mode share estimates up to 2025. The results reveal that daily car travel in Madrid grew by 12% (6 million additional kilometers) between 2018 and 2025 despite stable overall modal shares.",
+      "why": "This methodology allows planners to project aggregate modal split and total vehicle distance traveled using unlabelled mobile phone records, replacing the need for frequent, expensive travel surveys unless major structural shifts in behavior occur."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-03",
+  "work_key": "arxiv:2612.05408"
+}

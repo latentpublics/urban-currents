@@ -44,8 +44,30 @@
   "entities": {
     "data": [],
     "methods": [],
-    "orgs": [],
-    "people": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:02309jg23",
+        "label": "IT University of Copenhagen"
+      },
+      {
+        "confidence": null,
+        "id": "ror:023dz9m50",
+        "label": "Complexity Science Hub"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "orcid:0009-0009-3084-0071",
+        "label": "Clément Sebastiao"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0003-3022-2483",
+        "label": "Michael Szell"
+      }
+    ],
     "places": [
       {
         "confidence": 0.9,
@@ -56,18 +78,100 @@
     ],
     "places_status": "resolved",
     "tools": [],
-    "topics": []
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T10298",
+        "is_primary": true,
+        "label": "Urban Transport and Accessibility",
+        "score": 0.9492,
+        "subfield": "3313"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T12325",
+        "is_primary": false,
+        "label": "Urban Design and Spatial Analysis",
+        "score": 0.0398,
+        "subfield": "3322"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10698",
+        "is_primary": false,
+        "label": "Transportation Planning and Optimization",
+        "score": 0.0048,
+        "subfield": "3313"
+      }
+    ]
   },
   "first_published": "2026-11-27",
   "graph": {
     "cited_by_count": 0,
-    "referenced_works": [],
-    "related_works": []
+    "referenced_works": [
+      "openalex:W1141250769",
+      "openalex:W1967570846",
+      "openalex:W1971421925",
+      "openalex:W1992960431",
+      "openalex:W2100719202",
+      "openalex:W2153154621",
+      "openalex:W2549766072",
+      "openalex:W2555509407",
+      "openalex:W2775425680",
+      "openalex:W2806115886",
+      "openalex:W2956250156",
+      "openalex:W2962764565",
+      "openalex:W2962983474",
+      "openalex:W2990662198",
+      "openalex:W3097714943",
+      "openalex:W3119669154",
+      "openalex:W3126913689",
+      "openalex:W3180489676",
+      "openalex:W3199144102",
+      "openalex:W4220665599",
+      "openalex:W4220949464",
+      "openalex:W4239510715",
+      "openalex:W4282972444",
+      "openalex:W4292223757",
+      "openalex:W4306733841",
+      "openalex:W4381054480",
+      "openalex:W4381433998",
+      "openalex:W4387686274",
+      "openalex:W4389734722",
+      "openalex:W4391896730",
+      "openalex:W4393903952",
+      "openalex:W4395692271",
+      "openalex:W4401581189",
+      "openalex:W4402665942",
+      "openalex:W4407122048",
+      "openalex:W4410967114",
+      "openalex:W4413373751",
+      "openalex:W4415436325",
+      "openalex:W4415800581",
+      "openalex:W4417312126",
+      "openalex:W7046416855",
+      "openalex:W7141255974",
+      "openalex:W7167617738",
+      "openalex:W7213391719",
+      "openalex:W7223301603"
+    ],
+    "related_works": [
+      "openalex:W2956250156",
+      "openalex:W6920631037",
+      "openalex:W3180489676",
+      "openalex:W2591822201",
+      "openalex:W7141255974",
+      "openalex:W4226026820",
+      "openalex:W6996660647",
+      "openalex:W4392169917",
+      "openalex:W4249716897",
+      "openalex:W4220665599"
+    ]
   },
   "ids": {
     "arxiv": "2611.37605",
     "doi": "10.48550/arxiv.2611.37605",
-    "openalex": null,
+    "openalex": "W7241675222",
     "pmid": null
   },
   "provenance": {
@@ -75,7 +179,8 @@
     "classifier_version": "clf-v2-2026-08-13",
     "collected_at": "2026-12-01T09:49:15Z",
     "collectors": [
-      "arxiv"
+      "arxiv",
+      "openalex"
     ],
     "cost_usd": 0.005557,
     "llm": {
@@ -163,6 +268,6 @@
     }
   },
   "track": "papers",
-  "updated": "2026-11-27",
+  "updated": "2026-12-04",
   "work_key": "arxiv:2611.37605"
 }

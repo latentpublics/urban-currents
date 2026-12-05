@@ -1,0 +1,169 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "The assignment of daily plans to synthetic individuals largely determines the travel demand used in transport planning and policy evaluation. Matching procedures based on categorical attributes may separate individuals with similar travel behaviour at the boundaries of age or income classes, and agreement at the aggregate level may conceal differences in local demand patterns. We propose Behaviour-Supervised Latent Matching (BSLM), an encoder-decoder approach that learns a 16-dimensional representation of personal, household and residential attributes, supervised by observed travel behaviour. Complete survey diaries are then transferred to synthetic individuals from nearby respondents in this latent space. We compare BSLM with the default Recursive Hot-Deck Matching (RHDM) of eqasim and with an order-independent categorical baseline. In a replay experiment on the Swiss Microcensus, using 37,876 respondents, three donor-exclusion groups and 100 diary draws per person, BSLM reduces the joint-behaviour, ordered-chain and daily-distance scores by 19.5%, 18.5% and 19.4%, respectively, relative to RHDM. We further assign diaries to 850,663 synthetic residents in twenty independent runs. National trip counts are nearly identical across methods, but local purpose patterns differ: shopping trips increase by 0.6% nationally with BSLM compared to RHDM, yet decrease by 5.5% among residents of central Geneva, with larger differences across residential cells. Across twenty random seeds, city-centre mean daily distances by purpose show min-max spans reaching 28.7% of their twenty-run mean. Diary matching should therefore be assessed with individual-level diagnostics and local sensitivity analyses, in addition to aggregate agreement, before its results are used to inform planning decisions.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Abdelkader Dib",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Milos Balac",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "cs.MA",
+      "cs.CY",
+      "cs.LG"
+    ],
+    "comment": null,
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2611.41212v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.41212v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-11-30",
+    "repository_urls": [],
+    "title": "Diary matching and the spatial distribution of synthetic travel demand: behavioural representation learning within eqasim"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-03_2611.41212",
+    "members": [
+      "arxiv:2611.41212"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [
+      {
+        "confidence": 1.0,
+        "id": "method:self-supervised",
+        "label": "self-supervised learning"
+      }
+    ],
+    "orgs": [],
+    "people": [],
+    "places": [],
+    "places_status": "unspecified",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-11-30",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2611.41212",
+    "doi": "10.48550/arxiv.2611.41212",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-05T02:51:18Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.006605,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2249,
+      "out": 359
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.9448,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3779,
+    "relevance": 0.9448
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "national"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": "37,876 respondents",
+      "url": null,
+      "value": true
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "Results depend on the density and quality of local survey data available to serve as donors in the learned latent space.",
+      "what": "Researchers developed Behaviour-Supervised Latent Matching (BSLM), an encoder-decoder method that maps individual, household, and residential features into a 16-dimensional latent space to assign daily activity diaries to synthetic populations. Tested on the Swiss Microcensus across 37,876 respondents, BSLM improved joint-behaviour, ordered-chain, and daily-distance accuracy by up to 19.5% over eqasim's standard matching routine. When deployed on 850,663 synthetic residents across 20 runs, the model preserved aggregate national trip totals while revealing localized variations, such as a 5.5% drop in shopping trips in central Geneva compared to standard baselines.",
+      "why": "The approach demonstrates that aggregate transport metrics can mask substantial local variations in synthetic travel demand, undercut by matching errors across artificial demographic cutoffs."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-11-30",
+  "work_key": "arxiv:2611.41212"
+}

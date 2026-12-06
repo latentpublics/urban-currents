@@ -2,7 +2,7 @@
   "badges": [
     "code",
     "data",
-    "preprint"
+    "published"
   ],
   "bibliography": {
     "abstract": "Transportation networks have become a vital component of city infrastructure, with private cars accounting for the largest share of urban transportation. Private car activity reflects individualized travel behaviors, such as Arrive-Stay-Leave (ASL) sequences, which are critical for effective traffic management, parking optimization, and urban planning. In this study, we propose MAEDE (Multi-grAnularity sElf-guiDing Diffusion graph modEl) for probabilistic forecasting of regional private car activity. MAEDE employs a conditional diffusion model as its backbone, leveraging the strengths of diffusion models in probabilistic modeling and their ability to capture complex joint distributions. Additionally, MAEDE incorporates satellite imagery to capture environmental contexts using an LLM-enhanced contrastive learning module. In this module, the LLM generates textual descriptions related to private car activity for each image, and the contrastive learning component aligns these textual and visual representations, effectively encoding critical urban features. To address both long-term trends and short-term fluctuations in private car activity, MAEDE uses a multi-granularity self-guiding mechanism. This mechanism utilizes coarse-grained data at various granularity levels as targets to guide the denoising process, enabling the simultaneous capture of high-level trends and fine-grained details. Extensive experiments on real-world private car trip datasets demonstrate that MAEDE outperforms state-of-the-art baselines, achieving improvements of over 6.8% in Root Mean Squared Error (RMSE) and 14.8% in Continuous Ranked Probability Score (CRPS). Cross-city evaluations further validate MAEDE's robustness and generalization across diverse urban environments. The code of MAEDE is available at: https://github.com/BoLiupro/MAEDE",
@@ -93,23 +93,173 @@
         "label": "large language model"
       }
     ],
-    "orgs": [],
-    "people": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:05htk5m33",
+        "label": "Hunan University"
+      },
+      {
+        "confidence": null,
+        "id": "ror:02czw2k81",
+        "label": "Central South University of Forestry and Technology"
+      },
+      {
+        "confidence": null,
+        "id": "ror:05s92vm98",
+        "label": "Xidian University"
+      },
+      {
+        "confidence": null,
+        "id": "ror:03cve4549",
+        "label": "Tsinghua University"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "orcid:0009-0000-7780-0944",
+        "label": "Bo Liu"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-4343-703X",
+        "label": "Tong Li"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0001-5645-160X",
+        "label": "Zhu Xiao"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0001-7445-9023",
+        "label": "Wenjie Chen"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0003-0034-3401",
+        "label": "Yongqiang Hei"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0001-7985-6263",
+        "label": "Jingtao Ding"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-6069-6869",
+        "label": "Guo Chen"
+      }
+    ],
     "places": [],
     "places_status": "unspecified",
     "tools": [],
-    "topics": []
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T11344",
+        "is_primary": true,
+        "label": "Traffic Prediction and Management Techniques",
+        "score": 0.9971,
+        "subfield": "3313"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10698",
+        "is_primary": false,
+        "label": "Transportation Planning and Optimization",
+        "score": 0.0017,
+        "subfield": "3313"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T11980",
+        "is_primary": false,
+        "label": "Human Mobility and Location-Based Analysis",
+        "score": 0.0003,
+        "subfield": "3313"
+      }
+    ]
   },
   "first_published": "2026-11-28",
   "graph": {
-    "cited_by_count": 0,
-    "referenced_works": [],
-    "related_works": []
+    "cited_by_count": 21,
+    "referenced_works": [
+      "openalex:W1990444226",
+      "openalex:W2064675550",
+      "openalex:W2090667601",
+      "openalex:W2153919312",
+      "openalex:W2157231424",
+      "openalex:W2562836854",
+      "openalex:W2583189593",
+      "openalex:W2756203131",
+      "openalex:W2767828480",
+      "openalex:W2782078221",
+      "openalex:W2903871660",
+      "openalex:W2947135486",
+      "openalex:W2954145282",
+      "openalex:W2962790412",
+      "openalex:W3034277777",
+      "openalex:W3036167779",
+      "openalex:W3111584382",
+      "openalex:W3122315731",
+      "openalex:W3122887982",
+      "openalex:W3127314060",
+      "openalex:W3172498663",
+      "openalex:W3174306964",
+      "openalex:W3181975995",
+      "openalex:W3196434871",
+      "openalex:W4224317403",
+      "openalex:W4226030191",
+      "openalex:W4285187353",
+      "openalex:W4285193281",
+      "openalex:W4286580843",
+      "openalex:W4288099666",
+      "openalex:W4306317447",
+      "openalex:W4361003566",
+      "openalex:W4377971276",
+      "openalex:W4379116873",
+      "openalex:W4385270120",
+      "openalex:W4385562623",
+      "openalex:W4385568051",
+      "openalex:W4387490401",
+      "openalex:W4389105245",
+      "openalex:W4390100390",
+      "openalex:W4390873784",
+      "openalex:W4395443660",
+      "openalex:W4396860129",
+      "openalex:W4398765526",
+      "openalex:W4399836862",
+      "openalex:W4400426985",
+      "openalex:W4403402961",
+      "openalex:W4403815026",
+      "openalex:W4404611842",
+      "openalex:W4405907211",
+      "openalex:W4408198558",
+      "openalex:W4408700052",
+      "openalex:W4414008518",
+      "openalex:W4414701553",
+      "openalex:W4415798964",
+      "openalex:W7237370443"
+    ],
+    "related_works": [
+      "openalex:W7163868256",
+      "openalex:W4396681103",
+      "openalex:W7202393759",
+      "openalex:W7159781222",
+      "openalex:W4404035012",
+      "openalex:W7203920604",
+      "openalex:W7136368434",
+      "openalex:W2498858247",
+      "openalex:W7125634437",
+      "openalex:W7211881713"
+    ]
   },
   "ids": {
     "arxiv": "2611.38768",
     "doi": "10.48550/arxiv.2611.38768",
-    "openalex": null,
+    "openalex": "W7128309532",
     "pmid": null
   },
   "provenance": {
@@ -117,7 +267,8 @@
     "classifier_version": "clf-v2-2026-08-13",
     "collected_at": "2026-12-01T09:49:15Z",
     "collectors": [
-      "arxiv"
+      "arxiv",
+      "openalex"
     ],
     "cost_usd": 0.005863,
     "llm": {
@@ -131,11 +282,11 @@
     }
   },
   "publication_status": {
-    "detected_at": null,
-    "doi": null,
-    "journal": null,
-    "source_id": null,
-    "state": "preprint"
+    "detected_at": "2026-12-06T02:14:48Z",
+    "doi": "10.1109/tits.2026.3659102",
+    "journal": "IEEE Transactions on Intelligent Transportation Systems",
+    "source_id": "S144771191",
+    "state": "published"
   },
   "review": {
     "edits": [],
@@ -145,12 +296,12 @@
   "schema_version": "0.2.0",
   "scores": {
     "components": {
-      "artifact_completeness": 0.8,
+      "artifact_completeness": 1.0,
       "novelty": 0.0,
       "relevance": 0.9668,
       "source_multiplicity": 0.0
     },
-    "headline": 0.5467,
+    "headline": 0.5867,
     "relevance": 0.9668
   },
   "signals": {
@@ -205,6 +356,6 @@
     }
   },
   "track": "papers",
-  "updated": "2026-11-28",
+  "updated": "2026-12-05",
   "work_key": "arxiv:2611.38768"
 }

@@ -4,25 +4,49 @@
     "abstract": null,
     "authors": [
       {
-        "institutions": [],
+        "institutions": [
+          {
+            "name": "University of Hong Kong",
+            "ror": "02zhqgq86"
+          }
+        ],
         "name": "Chaofan Wang",
         "openalex": "A5148855113",
         "orcid": null
       },
       {
-        "institutions": [],
+        "institutions": [
+          {
+            "name": "University of Hong Kong",
+            "ror": "02zhqgq86"
+          }
+        ],
         "name": "Yang Zhou",
         "openalex": "A5039704906",
         "orcid": "https://orcid.org/0000-0001-7659-099X"
       },
       {
-        "institutions": [],
+        "institutions": [
+          {
+            "name": "University of Hong Kong",
+            "ror": "02zhqgq86"
+          }
+        ],
         "name": "Qiyan Chen",
         "openalex": "A5129602060",
         "orcid": "https://orcid.org/0009-0005-3034-2102"
       },
       {
-        "institutions": [],
+        "institutions": [
+          {
+            "name": "Shenzhen University",
+            "ror": "01vy4gh70"
+          },
+          {
+            "name": "University of Hong Kong",
+            "ror": "02zhqgq86"
+          }
+        ],
         "name": "Tianren Yang",
         "openalex": "A5166166708",
         "orcid": null
@@ -43,7 +67,7 @@
     "title": "Rethinking elderly spatial contraction: How social role transitions shape later-life mobility through trip purpose recomposition"
   },
   "cluster": {
-    "cluster_id": "clu_2026-12-03_10.1016/j.tbs.20",
+    "cluster_id": "clu_2026-12-04_10.1016/j.tbs.20",
     "members": [
       "doi:10.1016/j.tbs.2026.101455"
     ],
@@ -52,7 +76,18 @@
   "entities": {
     "data": [],
     "methods": [],
-    "orgs": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:02zhqgq86",
+        "label": "University of Hong Kong"
+      },
+      {
+        "confidence": null,
+        "id": "ror:01vy4gh70",
+        "label": "Shenzhen University"
+      }
+    ],
     "people": [
       {
         "confidence": null,
@@ -81,18 +116,10 @@
     "topics": [
       {
         "confidence": null,
-        "id": "openalex:T12315",
-        "is_primary": true,
-        "label": "Older Adults Driving Studies",
-        "score": 0.4243,
-        "subfield": "2717"
-      },
-      {
-        "confidence": null,
         "id": "openalex:T10298",
-        "is_primary": false,
+        "is_primary": true,
         "label": "Urban Transport and Accessibility",
-        "score": 0.2654,
+        "score": 0.8403,
         "subfield": "3313"
       },
       {
@@ -100,8 +127,16 @@
         "id": "openalex:T10698",
         "is_primary": false,
         "label": "Transportation Planning and Optimization",
-        "score": 0.1655,
+        "score": 0.1049,
         "subfield": "3313"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T12315",
+        "is_primary": false,
+        "label": "Older Adults Driving Studies",
+        "score": 0.0434,
+        "subfield": "2717"
       }
     ]
   },
@@ -149,7 +184,18 @@
       "openalex:W7201986746",
       "openalex:W7214553827"
     ],
-    "related_works": []
+    "related_works": [
+      "openalex:W2015144493",
+      "openalex:W2204761951",
+      "openalex:W2950464672",
+      "openalex:W2132003040",
+      "openalex:W2119015105",
+      "openalex:W657568509",
+      "openalex:W2805597454",
+      "openalex:W2332331508",
+      "openalex:W2580229595",
+      "openalex:W2596248273"
+    ]
   },
   "ids": {
     "arxiv": null,
@@ -160,7 +206,7 @@
   "provenance": {
     "abstract_source": "none",
     "classifier_version": "whitelist-membership",
-    "collected_at": "2026-12-05T02:51:24Z",
+    "collected_at": "2026-12-06T02:14:15Z",
     "collectors": [
       "openalex"
     ],
@@ -207,6 +253,6 @@
     "en": null
   },
   "track": "papers",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "work_key": "doi:10.1016/j.tbs.2026.101455"
 }

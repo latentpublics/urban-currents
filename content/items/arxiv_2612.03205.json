@@ -1,0 +1,180 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "This paper studies a continuous network design problem that captures the coupling effects between long-term infrastructure investment decisions and real-time traffic management decisions under demand uncertainty. A key challenge arises from the fact that uncertain demand parameters cannot be fully observed, even after a scenario is realized. Consequently, real-time traffic management decisions must rely on limited information obtained from a finite set of traffic counting sensors. To address this challenge, we propose a novel partial-information framework that explicitly accounts for realistic information structures and their impact on traffic management policies. The resulting model is a two-stage, decision-dependent stochastic bilevel optimization problem with a lower level consisting of an equilibrium traffic assignment problem. We propose a gradient-sampling based descent algorithm to solve the problem and apply it to a regularized version of the original model, showing convergence to approximately stationary points under assumptions commonly satisfied in practice. Numerical experiments demonstrate the value of incorporating sensor information and adaptive real-time decisions, and the importance of look-ahead to real-time traffic management when optimizing capacity decisions.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Lukai Li",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Mattia Solla",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Yueyue Fan",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Johannes O. Royset",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "math.OC",
+      "cs.LG"
+    ],
+    "comment": null,
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.03205v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.03205v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-02",
+    "repository_urls": [],
+    "title": "Optimal Design and Adaptive Operation of Transportation Networks under Incomplete Information"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-04_2612.03205",
+    "members": [
+      "arxiv:2612.03205"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [
+      {
+        "confidence": 1.0,
+        "id": "data:traffic-sensor",
+        "label": "traffic sensor data"
+      }
+    ],
+    "methods": [],
+    "orgs": [],
+    "people": [],
+    "places": [],
+    "places_status": "not_applicable",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-02",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.03205",
+    "doi": "10.48550/arxiv.2612.03205",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-06T02:14:08Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.004856,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 1923,
+      "out": 219
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.9313,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3725,
+    "relevance": 0.9313
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "not_applicable"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": null,
+      "what": "The authors developed a two-stage, decision-dependent stochastic bilevel optimization framework to solve the continuous network design problem under demand uncertainty. The model couples long-term infrastructure investment with real-time traffic management policies that operate under partial information gathered from a finite array of traffic sensors. They devised a gradient-sampling descent algorithm for a regularized version of the model and proved its convergence to approximately stationary points.",
+      "why": "The approach allows planners to optimize long-term network capacity additions while explicitly accounting for how real-time traffic control decisions will perform under incomplete sensor coverage."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-02",
+  "work_key": "arxiv:2612.03205"
+}

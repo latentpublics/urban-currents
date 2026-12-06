@@ -10,7 +10,12 @@
         "orcid": null
       },
       {
-        "institutions": [],
+        "institutions": [
+          {
+            "name": "Sangmyung University",
+            "ror": "01x4whx42"
+          }
+        ],
         "name": "Jinho Yoo",
         "openalex": "A5103986143",
         "orcid": "https://orcid.org/0000-0003-4359-8009"
@@ -31,7 +36,7 @@
     "title": "Connected vehicle data governance as a policy barrier to integrated and autonomous urban mobility"
   },
   "cluster": {
-    "cluster_id": "clu_2026-12-03_10.1016/j.tranpo",
+    "cluster_id": "clu_2026-12-04_10.1016/j.tranpo",
     "members": [
       "doi:10.1016/j.tranpol.2026.104571"
     ],
@@ -40,7 +45,13 @@
   "entities": {
     "data": [],
     "methods": [],
-    "orgs": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:01x4whx42",
+        "label": "Sangmyung University"
+      }
+    ],
     "people": [
       {
         "confidence": null,
@@ -62,24 +73,24 @@
         "id": "openalex:T13364",
         "is_primary": true,
         "label": "Digitalization, Law, and Regulation",
-        "score": 0.7305,
+        "score": 0.8403,
         "subfield": "3308"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T11045",
+        "is_primary": false,
+        "label": "Privacy, Security, and Data Protection",
+        "score": 0.147,
+        "subfield": "3312"
       },
       {
         "confidence": null,
         "id": "openalex:T11942",
         "is_primary": false,
         "label": "Transportation and Mobility Innovations",
-        "score": 0.1718,
+        "score": 0.0015,
         "subfield": "3313"
-      },
-      {
-        "confidence": null,
-        "id": "openalex:T11479",
-        "is_primary": false,
-        "label": "Smart Cities and Technologies",
-        "score": 0.0213,
-        "subfield": "3322"
       }
     ]
   },
@@ -149,7 +160,18 @@
       "openalex:W4401871084",
       "openalex:W7072027933"
     ],
-    "related_works": []
+    "related_works": [
+      "openalex:W7065117779",
+      "openalex:W7213655405",
+      "openalex:W4232421031",
+      "openalex:W3133862948",
+      "openalex:W7044049516",
+      "openalex:W2782148391",
+      "openalex:W6959984065",
+      "openalex:W2883897829",
+      "openalex:W2886397888",
+      "openalex:W7133710488"
+    ]
   },
   "ids": {
     "arxiv": null,
@@ -160,7 +182,7 @@
   "provenance": {
     "abstract_source": "none",
     "classifier_version": "whitelist-membership",
-    "collected_at": "2026-12-05T02:51:25Z",
+    "collected_at": "2026-12-06T02:14:16Z",
     "collectors": [
       "openalex"
     ],
@@ -207,6 +229,6 @@
     "en": null
   },
   "track": "papers",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "work_key": "doi:10.1016/j.tranpol.2026.104571"
 }

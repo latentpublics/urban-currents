@@ -1,0 +1,163 @@
+{
+  "badges": [
+    "data",
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Infrastructure planning and the monitoring of urban growth depend on knowing how development is coordinated among locations within a city. However, such coordination has been measurable only from commuting or transaction data, which are unavailable for most cities outside wealthy countries. Meanwhile, satellite nighttime light data are available for nearly all cities worldwide, but have been used to track the development of locations separately. Here we introduce coactivation networks, which link the locations of a city whose nighttime lights brighten anomalously at the same times, and whose links are selected nonparametrically to enable direct comparison across cities and time periods. We show that the locations linked in these coactivation networks serve more similar urban functions and have more coherent future development than matched unlinked locations across 650 cities worldwide. We also show that the degree distributions of these networks collapse onto a nearly universal form across world regions, city sizes and periods, and that the probability of a coactivation link decays along a common distance profile when separation is scaled by city size. Finally, we find that coactivation links recur in later periods substantially more often than expected based on their distance. Our results demonstrate that satellite data alone can reveal how urban growth is coordinated within cities worldwide, including in developing countries that lack commuting, transaction, and other spatial interaction data.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Baiyue He",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Alec Kirkley",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "cs.SI",
+      "physics.soc-ph"
+    ],
+    "comment": null,
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.03318v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.03318v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-02",
+    "repository_urls": [],
+    "title": "Nighttime light coactivation networks map coordinated urban growth worldwide"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-05_2612.03318",
+    "members": [
+      "arxiv:2612.03318"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [],
+    "orgs": [],
+    "people": [],
+    "places": [],
+    "places_status": "unspecified",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-02",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.03318",
+    "doi": "10.48550/arxiv.2612.03318",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-07T02:25:10Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.004846,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2013,
+      "out": 203
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.4,
+      "novelty": 0.0,
+      "relevance": 0.9237,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.4495,
+    "relevance": 0.9237
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": true
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "global"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": "650 cities",
+      "url": null,
+      "value": true
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": null,
+      "what": "The authors developed coactivation networks using satellite nighttime light data from 650 cities globally to track locations whose lighting brightens anomalously at identical times. Analysis shows linked locations share more similar urban functions and possess more coherent future development than unlinked pairs, while network degree distributions and scaled distance-decay profiles display a nearly universal form across different world regions and city sizes. Furthermore, coactivation links recur in subsequent time periods far more frequently than spatial distance alone predicts.",
+      "why": "Researchers can now map internal urban coordination and functional links across developing world cities using universally accessible satellite imagery, bypassing the reliance on scarce commuting or financial transaction data."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-02",
+  "work_key": "arxiv:2612.03318"
+}

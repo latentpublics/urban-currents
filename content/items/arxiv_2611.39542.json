@@ -56,23 +56,131 @@
   "entities": {
     "data": [],
     "methods": [],
-    "orgs": [],
-    "people": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:014nnvj65",
+        "label": "TH Köln - University of Applied Sciences"
+      },
+      {
+        "confidence": null,
+        "id": "ror:04bwf3e34",
+        "label": "Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR)"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "openalex:A5165747362",
+        "label": "Moritz Schneider"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5165820385",
+        "label": "Gustav Leinen"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-8029-6774",
+        "label": "Alexander Fekete"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-8721-8314",
+        "label": "Tina Comes"
+      }
+    ],
     "places": [],
     "places_status": "unspecified",
     "tools": [],
-    "topics": []
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T11502",
+        "is_primary": true,
+        "label": "Facility Location and Emergency Management",
+        "score": 0.9482,
+        "subfield": "1803"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T14410",
+        "is_primary": false,
+        "label": "Safety and Risk Management",
+        "score": 0.0455,
+        "subfield": "3311"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10747",
+        "is_primary": false,
+        "label": "Disaster Management and Resilience",
+        "score": 0.0034,
+        "subfield": "3312"
+      }
+    ]
   },
   "first_published": "2026-11-29",
   "graph": {
     "cited_by_count": 0,
-    "referenced_works": [],
-    "related_works": []
+    "referenced_works": [
+      "openalex:W38708963",
+      "openalex:W59413458",
+      "openalex:W1602108507",
+      "openalex:W1897284646",
+      "openalex:W1966434644",
+      "openalex:W1972394506",
+      "openalex:W2008936765",
+      "openalex:W2012844745",
+      "openalex:W2013727301",
+      "openalex:W2019795941",
+      "openalex:W2038933051",
+      "openalex:W2050000782",
+      "openalex:W2063935068",
+      "openalex:W2078004651",
+      "openalex:W2082601038",
+      "openalex:W2094275102",
+      "openalex:W2097970676",
+      "openalex:W2103491696",
+      "openalex:W2116725038",
+      "openalex:W2134990932",
+      "openalex:W2136050606",
+      "openalex:W2142722020",
+      "openalex:W2166508287",
+      "openalex:W2169528473",
+      "openalex:W2292322213",
+      "openalex:W2327195030",
+      "openalex:W2898199682",
+      "openalex:W2910729152",
+      "openalex:W4385597134",
+      "openalex:W4387189884",
+      "openalex:W4389640028",
+      "openalex:W4400966635",
+      "openalex:W4403808915",
+      "openalex:W4406712547",
+      "openalex:W4407313191",
+      "openalex:W4411866380",
+      "openalex:W4416938020",
+      "openalex:W7134263240",
+      "openalex:W7162186244"
+    ],
+    "related_works": [
+      "openalex:W2031253013",
+      "openalex:W2466947962",
+      "openalex:W4321598595",
+      "openalex:W2921177651",
+      "openalex:W2149670238",
+      "openalex:W2007425425",
+      "openalex:W7236537908",
+      "openalex:W7221532144",
+      "openalex:W4411866380",
+      "openalex:W3127233354"
+    ]
   },
   "ids": {
     "arxiv": "2611.39542",
     "doi": "10.48550/arxiv.2611.39542",
-    "openalex": null,
+    "openalex": "W7241946799",
     "pmid": null
   },
   "provenance": {
@@ -80,7 +188,8 @@
     "classifier_version": "clf-v2-2026-08-13",
     "collected_at": "2026-12-01T09:49:15Z",
     "collectors": [
-      "arxiv"
+      "arxiv",
+      "openalex"
     ],
     "cost_usd": 0.005692,
     "llm": {
@@ -168,6 +277,6 @@
     }
   },
   "track": "papers",
-  "updated": "2026-11-29",
+  "updated": "2026-12-06",
   "work_key": "arxiv:2611.39542"
 }

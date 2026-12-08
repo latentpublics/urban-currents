@@ -52,23 +52,120 @@
         "label": "self-supervised learning"
       }
     ],
-    "orgs": [],
-    "people": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:05a28rw58",
+        "label": "ETH Zurich"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "orcid:0009-0008-6814-4971",
+        "label": "Abdelkader Dib"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-6099-7442",
+        "label": "Miloš Balać"
+      }
+    ],
     "places": [],
     "places_status": "unspecified",
     "tools": [],
-    "topics": []
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T14509",
+        "is_primary": true,
+        "label": "demographic modeling and climate adaptation",
+        "score": 0.5562,
+        "subfield": "3305"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10698",
+        "is_primary": false,
+        "label": "Transportation Planning and Optimization",
+        "score": 0.394,
+        "subfield": "3313"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T11980",
+        "is_primary": false,
+        "label": "Human Mobility and Location-Based Analysis",
+        "score": 0.0339,
+        "subfield": "3313"
+      }
+    ]
   },
   "first_published": "2026-11-30",
   "graph": {
-    "cited_by_count": 0,
-    "referenced_works": [],
-    "related_works": []
+    "cited_by_count": 1,
+    "referenced_works": [
+      "openalex:W335194511",
+      "openalex:W1537066827",
+      "openalex:W1815076433",
+      "openalex:W1986612640",
+      "openalex:W2025720061",
+      "openalex:W2046033161",
+      "openalex:W2083359900",
+      "openalex:W2095705004",
+      "openalex:W2100495367",
+      "openalex:W2101234009",
+      "openalex:W2111406701",
+      "openalex:W2122111042",
+      "openalex:W2130715829",
+      "openalex:W2157331557",
+      "openalex:W2162313689",
+      "openalex:W2187089797",
+      "openalex:W2542768043",
+      "openalex:W2595944144",
+      "openalex:W2614049837",
+      "openalex:W2625714986",
+      "openalex:W2908775571",
+      "openalex:W2913340405",
+      "openalex:W2946027025",
+      "openalex:W2958110591",
+      "openalex:W2962834855",
+      "openalex:W2970971581",
+      "openalex:W3037932933",
+      "openalex:W3160118601",
+      "openalex:W3179398129",
+      "openalex:W3201910272",
+      "openalex:W3202572895",
+      "openalex:W3210620427",
+      "openalex:W4214928630",
+      "openalex:W4229016946",
+      "openalex:W4286695273",
+      "openalex:W4298872162",
+      "openalex:W4391028451",
+      "openalex:W4411017893",
+      "openalex:W4412664732",
+      "openalex:W4414377899",
+      "openalex:W4416332258",
+      "openalex:W7157254470",
+      "openalex:W7221520939"
+    ],
+    "related_works": [
+      "openalex:W4391065584",
+      "openalex:W3123916628",
+      "openalex:W7214806950",
+      "openalex:W3179398129",
+      "openalex:W7130483263",
+      "openalex:W7163676687",
+      "openalex:W2618395530",
+      "openalex:W4409981535",
+      "openalex:W654581859",
+      "openalex:W7163215624"
+    ]
   },
   "ids": {
     "arxiv": "2611.41212",
     "doi": "10.48550/arxiv.2611.41212",
-    "openalex": null,
+    "openalex": "W7240210386",
     "pmid": null
   },
   "provenance": {
@@ -76,7 +173,8 @@
     "classifier_version": "clf-v2-2026-08-13",
     "collected_at": "2026-12-05T02:51:18Z",
     "collectors": [
-      "arxiv"
+      "arxiv",
+      "openalex"
     ],
     "cost_usd": 0.006605,
     "llm": {
@@ -164,6 +262,6 @@
     }
   },
   "track": "papers",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "work_key": "arxiv:2611.41212"
 }

@@ -1,0 +1,180 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Urban flooding severely disrupts road networks, undermining the operational assumptions on which emergency medical service (EMS) dispatching is built. As longer response times reduce patient survival, these disruptions carry wide societal implications. While robust dispatching has been widely studied, the impact of flooding has received far less attention, as it can only be assessed with tools that jointly model flood propagation and the routing constraints it creates. In this paper, we extend an integrated flood-transport simulator with time-dependent flood dynamics and a MIP-inspired sequential dispatching heuristic, and apply it to Copenhagen (Denmark). Rainfall is fed into a flooding model that produces delays and closures across the city. Each incoming emergency request is then framed as a three-stage time-minimization problem enforcing vehicle availability while flood-induced travel times are considered and unfeasible routes discarded. At current demand levels, the share of calls reached within 15 minutes drops from 100% without rain to 96.3% over the day for a 1000-year event, and to 91.8% during peak flooding, when up to 7.3% of calls are cut off from the network. Under a surge in emergency calls, secondary closures caused by abandoned vehicles can amplify these impacts to the point of service breakdown. Climate adaptation measures mitigate service degradation. For example, for a 100-year event under increased demand levels, pervious concrete raises the share of calls reached within 15 minutes from 88.8% to 93.5%. Our framework reveals structural network vulnerabilities that dispatching algorithms cannot resolve alone, and supports the evaluation of adaptation strategies with emergency services in mind.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Yunxuan Li",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Miguel Costa",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Serio Agriesti",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Francisco C. Pereira",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "cs.CY"
+    ],
+    "comment": null,
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.07477v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07477v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-04",
+    "repository_urls": [],
+    "title": "Ambulance Dispatching Under Urban Flooding: An integrated simulation framework and MIP-Inspired Sequential Heuristic"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-06_2612.07477",
+    "members": [
+      "arxiv:2612.07477"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [],
+    "orgs": [],
+    "people": [],
+    "places": [
+      {
+        "confidence": 0.9,
+        "id": "wikidata:Q1748",
+        "label": "Copenhagen",
+        "role": "study_area"
+      }
+    ],
+    "places_status": "resolved",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-04",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.07477",
+    "doi": "10.48550/arxiv.2612.07477",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-08T07:05:07Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.006104,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2209,
+      "out": 310
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.953,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3812,
+    "relevance": 0.953
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "single_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": null,
+      "what": "This study developed an integrated flood-transport simulation framework using a mixed-integer programming (MIP) sequential heuristic to model ambulance dispatch during urban flooding in Copenhagen, Denmark. In a simulated 1,000-year rainfall event at current demand levels, the share of calls reached within 15 minutes decreased from 100% under dry conditions to 96.3% overall, dropping to 91.8% during peak flooding, while up to 7.3% of emergency calls were completely isolated. Testing adaptation interventions showed that implementing pervious concrete for a 100-year flood under high call demand improved the 15-minute response coverage from 88.8% to 93.5%.",
+      "why": "The tool connects dynamic flood propagation directly to spatial emergency response times, demonstrating that physical urban adaptation interventions are necessary because algorithmic dispatch adjustments alone cannot overcome structural road network cutoffs."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-04",
+  "work_key": "arxiv:2612.07477"
+}

@@ -1,0 +1,187 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Climate-neutral urban transitions require residents with unequal resources to contribute towards shared environmental goals. While previous research has focused on the magnitude of inequality, less is understood about how the distribution of environmental disadvantage shapes collective action. We explore this question through a citizen science collective-risk experiment conducted in public spaces across Barcelona engaging 462 residents. Endowments reflected district-level differences in nitrogen dioxide exposure and generated three conditions: equal endowments, a minority disadvantaged distribution, and a majority disadvantaged distribution. Collective targets were achieved in 96.1\\% of games, yet success carried markedly different social costs. Majority disadvantaged groups ended with substantially higher inequality than minority disadvantaged groups. These patterns indicate that alternative distributions of environmental disadvantage generate distinct cooperative regimes rather than different intensities of the same behaviour. To investigate the underlying mechanisms, we develop the Empirical Heuristic-Ensemble method, a data-driven agent-based approach calibrated from observed decisions. The framework reproduces the principal cooperative structures observed and reveals distinct combinations of behavioural drivers. We also examine how collective outcomes respond when vulnerability changes faster than behavioural patterns. Collective success is substantially more sensitive to compositional changes when behavioural responses are calibrated under widespread disadvantage. Taken together, these findings indicate that urban environmental transitions involve more than reducing pollution levels. They also redistribute environmental advantages and disadvantages across populations, thereby reshaping the conditions under which collective action takes place.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Marc Sadurní",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Martín F. Díaz",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Julián Vicens",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Miquel Montero",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Josep Perelló",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "physics.soc-ph",
+      "cs.GT"
+    ],
+    "comment": "22 pages, 7 figures",
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.07671v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07671v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-04",
+    "repository_urls": [],
+    "title": "Unequal exposure to air pollution shapes distinct cooperative regimes"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-06_2612.07671",
+    "members": [
+      "arxiv:2612.07671"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [],
+    "orgs": [],
+    "people": [],
+    "places": [
+      {
+        "confidence": 0.9,
+        "id": "wikidata:Q1492",
+        "label": "Barcelona",
+        "role": "study_area"
+      }
+    ],
+    "places_status": "resolved",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-04",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.07671",
+    "doi": "10.48550/arxiv.2612.07671",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-08T07:05:07Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.005524,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2051,
+      "out": 272
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.933,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3732,
+    "relevance": 0.933
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "single_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "The findings rely on an experimental game framing environmental exposure as monetary endowments, which may not capture all real-world dynamics of urban collective action.",
+      "what": "A public-space citizen science collective-risk experiment with 462 Barcelona residents evaluated how different distributions of environmental disadvantage affect cooperation, using endowments tied to district-level nitrogen dioxide exposure. Groups met collective targets in 96.1% of games, but majority-disadvantaged groups ended with substantially higher inequality than minority-disadvantaged groups. An empirical agent-based model calibrated on the experimental decisions showed that shift to widespread disadvantage alters the behavioral heuristics driving cooperation, making collective outcomes more sensitive to compositional changes.",
+      "why": "Environmental inequalities do not merely scale existing behaviors; majority and minority distributions of disadvantage create fundamentally different cooperative regimes with distinct social costs and behavioral drivers."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-04",
+  "work_key": "arxiv:2612.07671"
+}

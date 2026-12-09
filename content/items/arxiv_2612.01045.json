@@ -79,8 +79,50 @@
         "label": "regression"
       }
     ],
-    "orgs": [],
-    "people": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:0155zta11",
+        "label": "University of Vermont"
+      },
+      {
+        "confidence": null,
+        "id": "ror:028g18b61",
+        "label": "Adelaide University"
+      },
+      {
+        "confidence": null,
+        "id": "ror:00892tw58",
+        "label": "The University of Adelaide"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "openalex:A5165892004",
+        "label": "Phineas Wormser"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-8960-9116",
+        "label": "Mikaela Irene Fudolig"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-1218-0315",
+        "label": "Michael Arnold"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0003-1973-8614",
+        "label": "Peter Sheridan Dodds"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-9857-2845",
+        "label": "Christopher M. Danforth"
+      }
+    ],
     "places": [
       {
         "confidence": 0.9,
@@ -91,18 +133,98 @@
     ],
     "places_status": "resolved",
     "tools": [],
-    "topics": []
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T10298",
+        "is_primary": true,
+        "label": "Urban Transport and Accessibility",
+        "score": 0.9004,
+        "subfield": "3313"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T12325",
+        "is_primary": false,
+        "label": "Urban Design and Spatial Analysis",
+        "score": 0.0477,
+        "subfield": "3322"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T11980",
+        "is_primary": false,
+        "label": "Human Mobility and Location-Based Analysis",
+        "score": 0.0141,
+        "subfield": "3313"
+      }
+    ]
   },
   "first_published": "2026-12-01",
   "graph": {
     "cited_by_count": 0,
-    "referenced_works": [],
-    "related_works": []
+    "referenced_works": [
+      "openalex:W624303654",
+      "openalex:W1586154453",
+      "openalex:W1590495275",
+      "openalex:W1988023854",
+      "openalex:W1989096081",
+      "openalex:W2022674157",
+      "openalex:W2022792389",
+      "openalex:W2031538046",
+      "openalex:W2046179994",
+      "openalex:W2061503797",
+      "openalex:W2099366530",
+      "openalex:W2118480788",
+      "openalex:W2122369144",
+      "openalex:W2122629680",
+      "openalex:W2123329834",
+      "openalex:W2143787018",
+      "openalex:W2165243546",
+      "openalex:W2170890002",
+      "openalex:W2374172760",
+      "openalex:W2473581867",
+      "openalex:W2753856199",
+      "openalex:W2758648585",
+      "openalex:W2760485717",
+      "openalex:W2766766691",
+      "openalex:W2885112541",
+      "openalex:W2921393753",
+      "openalex:W2963795346",
+      "openalex:W3009200884",
+      "openalex:W3015059353",
+      "openalex:W3042394906",
+      "openalex:W3045117433",
+      "openalex:W3047315229",
+      "openalex:W3175894820",
+      "openalex:W4220950470",
+      "openalex:W4235608110",
+      "openalex:W4311202859",
+      "openalex:W4364374406",
+      "openalex:W4404173853",
+      "openalex:W4406915280",
+      "openalex:W4413118136",
+      "openalex:W6990224783",
+      "openalex:W7160389623",
+      "openalex:W7237279072"
+    ],
+    "related_works": [
+      "openalex:W7164849900",
+      "openalex:W4404173853",
+      "openalex:W4392329727",
+      "openalex:W2555839498",
+      "openalex:W2997743882",
+      "openalex:W7004781500",
+      "openalex:W4296220114",
+      "openalex:W3020940077",
+      "openalex:W7202112151",
+      "openalex:W2220865372"
+    ]
   },
   "ids": {
     "arxiv": "2612.01045",
     "doi": "10.48550/arxiv.2612.01045",
-    "openalex": null,
+    "openalex": "W7242152244",
     "pmid": null
   },
   "provenance": {
@@ -110,7 +232,8 @@
     "classifier_version": "clf-v2-2026-08-13",
     "collected_at": "2026-12-04T10:37:12Z",
     "collectors": [
-      "arxiv"
+      "arxiv",
+      "openalex"
     ],
     "cost_usd": 0.006385,
     "llm": {
@@ -198,6 +321,6 @@
     }
   },
   "track": "papers",
-  "updated": "2026-12-01",
+  "updated": "2026-12-08",
   "work_key": "arxiv:2612.01045"
 }

@@ -1,0 +1,348 @@
+{
+  "badges": [
+    "published"
+  ],
+  "bibliography": {
+    "abstract": "When conditionally automated driving systems encounter complex situations beyond their operational capabilities, they issue takeover requests, prompting drivers to resume vehicle control and return to the driving loop as a critical safety backup. This control transition places significant demands on drivers, requiring them to promptly respond to takeover requests while executing high-quality interventions. To ensure safe and comfortable control transitions, it is essential to develop a deep understanding of the key factors influencing various takeover performance aspects. This study evaluates drivers’ takeover performance across three dimensions (response efficiency, user experience, and driving safety) using a driving simulator experiment. EXtreme Gradient Boosting (XGBoost) models are used to investigate the contributions of two critical factors, i.e., Situation Awareness (SA) and Spare Capacity (SC), in predicting various takeover performance metrics by comparing the predictive results to the baseline models that rely solely on basic Driver Characteristics (DC). In this study, SA and SC are operationalized using a multimodal measurement approach that combines self-report questionnaire measures with objective eye-tracking indicators. The results reveal that (i) higher SA enables drivers to respond to takeover requests more quickly, particularly for reflexive responses; and (ii) SC shows a greater overall impact on takeover quality than SA, where higher SC generally leads to enhanced subjective rating scores and objective execution trajectories. These findings highlight the distinct yet complementary roles of SA and SC in shaping performance components, offering insights for optimizing human–vehicle interactions and enhancing automated driving system design.",
+    "authors": [
+      {
+        "institutions": [
+          {
+            "name": "Delft University of Technology",
+            "ror": "02e2c7k09"
+          }
+        ],
+        "name": "Kexin Liang",
+        "openalex": "A5113289365",
+        "orcid": "https://orcid.org/0000-0002-8417-3974"
+      },
+      {
+        "institutions": [
+          {
+            "name": "University College London",
+            "ror": "02jx3x895"
+          }
+        ],
+        "name": "Jan Luca Kästle",
+        "openalex": "A5015482923",
+        "orcid": "https://orcid.org/0000-0002-3376-3413"
+      },
+      {
+        "institutions": [
+          {
+            "name": "University College London",
+            "ror": "02jx3x895"
+          }
+        ],
+        "name": "Bani Anvari",
+        "openalex": "A5001940829",
+        "orcid": "https://orcid.org/0000-0001-7916-7636"
+      },
+      {
+        "institutions": [
+          {
+            "name": "Delft University of Technology",
+            "ror": "02e2c7k09"
+          }
+        ],
+        "name": "Simeon C. Calvert",
+        "openalex": "A5052655645",
+        "orcid": "https://orcid.org/0000-0002-1173-0071"
+      },
+      {
+        "institutions": [
+          {
+            "name": "Delft University of Technology",
+            "ror": "02e2c7k09"
+          }
+        ],
+        "name": "Hans van Lint",
+        "openalex": "A5079555394",
+        "orcid": "https://orcid.org/0000-0003-1493-6750"
+      }
+    ],
+    "categories": [],
+    "comment": null,
+    "primary_location": {
+      "landing_page_url": "https://doi.org/10.1016/j.trip.2026.102403",
+      "pdf_url": null,
+      "source_id": "S4210230100",
+      "source_name": "Transportation Research Interdisciplinary Perspectives",
+      "type": "journal",
+      "version": "publishedVersion"
+    },
+    "publication_date": "2026-12-07",
+    "repository_urls": [],
+    "title": "Multidimensional assessment of takeover performance in conditionally automated driving"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-07_2507.22252",
+    "members": [
+      "arxiv:2507.22252"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [
+      {
+        "confidence": 1.0,
+        "id": "method:gradient-boosting",
+        "label": "gradient boosting"
+      }
+    ],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:02e2c7k09",
+        "label": "Delft University of Technology"
+      },
+      {
+        "confidence": null,
+        "id": "ror:02jx3x895",
+        "label": "University College London"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-8417-3974",
+        "label": "Kexin Liang"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-3376-3413",
+        "label": "Jan Luca Kästle"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0001-7916-7636",
+        "label": "Bani Anvari"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-1173-0071",
+        "label": "Simeon C. Calvert"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0003-1493-6750",
+        "label": "Hans van Lint"
+      }
+    ],
+    "places": [],
+    "places_status": "not_applicable",
+    "tools": [],
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T10525",
+        "is_primary": true,
+        "label": "Human-Automation Interaction and Safety",
+        "score": 1.0,
+        "subfield": "3307"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10805",
+        "is_primary": false,
+        "label": "Vehicle Dynamics and Control Systems",
+        "score": 0.0,
+        "subfield": "2203"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10370",
+        "is_primary": false,
+        "label": "Traffic and Road Safety",
+        "score": 0.0,
+        "subfield": "2213"
+      }
+    ]
+  },
+  "first_published": "2026-12-07",
+  "graph": {
+    "cited_by_count": 3,
+    "referenced_works": [
+      "openalex:W17263963",
+      "openalex:W1520685939",
+      "openalex:W1570233889",
+      "openalex:W1570321471",
+      "openalex:W1973748529",
+      "openalex:W1983738939",
+      "openalex:W1989989210",
+      "openalex:W2000439622",
+      "openalex:W2011114369",
+      "openalex:W2019338309",
+      "openalex:W2029142339",
+      "openalex:W2032247747",
+      "openalex:W2052054610",
+      "openalex:W2054872403",
+      "openalex:W2072645635",
+      "openalex:W2074331253",
+      "openalex:W2137669830",
+      "openalex:W2143318894",
+      "openalex:W2157289187",
+      "openalex:W2295598076",
+      "openalex:W2394768863",
+      "openalex:W2546655401",
+      "openalex:W2566076267",
+      "openalex:W2605592668",
+      "openalex:W2618851150",
+      "openalex:W2765206437",
+      "openalex:W2766050028",
+      "openalex:W2887660214",
+      "openalex:W2891345600",
+      "openalex:W2947652593",
+      "openalex:W3033715514",
+      "openalex:W3082510523",
+      "openalex:W3108023392",
+      "openalex:W3142351219",
+      "openalex:W3159992124",
+      "openalex:W3164340576",
+      "openalex:W3164742780",
+      "openalex:W3184621130",
+      "openalex:W3206517496",
+      "openalex:W3212536830",
+      "openalex:W4200234993",
+      "openalex:W4212850421",
+      "openalex:W4223559499",
+      "openalex:W4237454640",
+      "openalex:W4239895564",
+      "openalex:W4249304771",
+      "openalex:W4283398415",
+      "openalex:W4307717788",
+      "openalex:W4315489403",
+      "openalex:W4366086831",
+      "openalex:W4366131772",
+      "openalex:W4385370271",
+      "openalex:W4387250208",
+      "openalex:W4392123866",
+      "openalex:W4392154306",
+      "openalex:W4393965116",
+      "openalex:W4394599087",
+      "openalex:W4396717681",
+      "openalex:W4399747656",
+      "openalex:W4400647764",
+      "openalex:W4400906721",
+      "openalex:W4401843366",
+      "openalex:W4406271961",
+      "openalex:W4408790301",
+      "openalex:W4415327006",
+      "openalex:W6995601254"
+    ],
+    "related_works": [
+      "openalex:W7164884170",
+      "openalex:W2805142226",
+      "openalex:W4385933540",
+      "openalex:W3094387283",
+      "openalex:W3197236431",
+      "openalex:W4403977324",
+      "openalex:W4367182208",
+      "openalex:W3005933620",
+      "openalex:W4410939017",
+      "openalex:W4408790301"
+    ]
+  },
+  "ids": {
+    "arxiv": "2507.22252",
+    "doi": "10.1016/j.trip.2026.102403",
+    "openalex": "W4414930103",
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "whitelist-membership",
+    "collected_at": "2026-12-09T05:29:41Z",
+    "collectors": [
+      "openalex"
+    ],
+    "cost_usd": 0.005458,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2085,
+      "out": 259
+    }
+  },
+  "publication_status": {
+    "detected_at": "2026-12-09T05:29:41Z",
+    "doi": "10.1016/j.trip.2026.102403",
+    "journal": "Transportation Research Interdisciplinary Perspectives",
+    "source_id": "S4210230100",
+    "state": "published"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.2,
+      "novelty": 0.0,
+      "relevance": 1.0,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.44,
+    "relevance": 1.0
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "not_applicable"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": null,
+      "what": "Using a driving simulator experiment, the study analyzed driver takeover performance across response efficiency, user experience, and driving safety during conditionally automated driving transitions. XGBoost models evaluated the predictive power of Situation Awareness (SA) and Spare Capacity (SC)—measured via self-reports and eye-tracking—against baseline models built on driver characteristics alone. The models demonstrated that while higher SA speeds up initial driver response times, SC exerts a larger overall influence on takeover quality, yielding superior subjective ratings and safer physical execution trajectories.",
+      "why": "The findings isolate the distinct operational functions of situational awareness versus spare cognitive capacity during automated control handovers, proving that safety and takeover quality depend more heavily on a driver's available capacity than on their immediate awareness alone."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-07",
+  "work_key": "arxiv:2507.22252"
+}

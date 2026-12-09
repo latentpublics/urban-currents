@@ -4,13 +4,23 @@
     "abstract": null,
     "authors": [
       {
-        "institutions": [],
+        "institutions": [
+          {
+            "name": "Dalian University of Technology",
+            "ror": "023hj5876"
+          }
+        ],
         "name": "Hao Yin",
         "openalex": "A5058382891",
         "orcid": "https://orcid.org/0009-0004-0881-7346"
       },
       {
-        "institutions": [],
+        "institutions": [
+          {
+            "name": "Dalian University of Technology",
+            "ror": "023hj5876"
+          }
+        ],
         "name": "Mingyuan Zhang",
         "openalex": "A5166873329",
         "orcid": null
@@ -31,7 +41,7 @@
     "title": "Spatiotemporal Structural Evolution and Expansion Mechanisms of Heat Island Networks in Urban Agglomerations under Rapid Urban Expansion: A Case Study of the Chengdu-Chongqing Urban Agglomeration"
   },
   "cluster": {
-    "cluster_id": "clu_2026-12-06_10.1016/j.scs.20",
+    "cluster_id": "clu_2026-12-07_10.1016/j.scs.20",
     "members": [
       "doi:10.1016/j.scs.2026.108194"
     ],
@@ -40,7 +50,13 @@
   "entities": {
     "data": [],
     "methods": [],
-    "orgs": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:023hj5876",
+        "label": "Dalian University of Technology"
+      }
+    ],
     "people": [
       {
         "confidence": null,
@@ -62,24 +78,24 @@
         "id": "openalex:T10766",
         "is_primary": true,
         "label": "Urban Heat Island Mitigation",
-        "score": 0.9946,
+        "score": 0.9702,
         "subfield": "2305"
-      },
-      {
-        "confidence": null,
-        "id": "openalex:T10226",
-        "is_primary": false,
-        "label": "Land Use and Ecosystem Services",
-        "score": 0.0028,
-        "subfield": "2306"
       },
       {
         "confidence": null,
         "id": "openalex:T12325",
         "is_primary": false,
         "label": "Urban Design and Spatial Analysis",
-        "score": 0.0005,
+        "score": 0.0111,
         "subfield": "3322"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10226",
+        "is_primary": false,
+        "label": "Land Use and Ecosystem Services",
+        "score": 0.0089,
+        "subfield": "2306"
       }
     ]
   },
@@ -139,7 +155,18 @@
       "openalex:W7136375890",
       "openalex:W7137977989"
     ],
-    "related_works": []
+    "related_works": [
+      "openalex:W4244257042",
+      "openalex:W7223887120",
+      "openalex:W3195711484",
+      "openalex:W4313148880",
+      "openalex:W2334491780",
+      "openalex:W4402628250",
+      "openalex:W3192140829",
+      "openalex:W3126005087",
+      "openalex:W3029662760",
+      "openalex:W7131245119"
+    ]
   },
   "ids": {
     "arxiv": null,
@@ -150,7 +177,7 @@
   "provenance": {
     "abstract_source": "none",
     "classifier_version": "whitelist-membership",
-    "collected_at": "2026-12-08T07:05:59Z",
+    "collected_at": "2026-12-09T05:29:43Z",
     "collectors": [
       "openalex"
     ],
@@ -197,6 +224,6 @@
     "en": null
   },
   "track": "papers",
-  "updated": "2026-12-01",
+  "updated": "2026-12-08",
   "work_key": "doi:10.1016/j.scs.2026.108194"
 }

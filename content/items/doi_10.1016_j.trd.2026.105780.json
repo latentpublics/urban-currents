@@ -19,10 +19,15 @@
         "institutions": [],
         "name": "Jinjing Li",
         "openalex": "A5166700465",
-        "orcid": null
+        "orcid": "https://orcid.org/0009-0005-3079-7916"
       },
       {
-        "institutions": [],
+        "institutions": [
+          {
+            "name": "Beijing Jiaotong University",
+            "ror": "01yj56c84"
+          }
+        ],
         "name": "Kunbo Shi",
         "openalex": "A5047268037",
         "orcid": "https://orcid.org/0000-0001-6743-766X"
@@ -55,7 +60,7 @@
     "title": "Multimodal car use over time: A longitudinal event–process analysis in the Netherlands"
   },
   "cluster": {
-    "cluster_id": "clu_2026-12-06_10.1016/j.trd.20",
+    "cluster_id": "clu_2026-12-07_10.1016/j.trd.20",
     "members": [
       "doi:10.1016/j.trd.2026.105780"
     ],
@@ -64,7 +69,13 @@
   "entities": {
     "data": [],
     "methods": [],
-    "orgs": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:01yj56c84",
+        "label": "Beijing Jiaotong University"
+      }
+    ],
     "people": [
       {
         "confidence": null,
@@ -78,7 +89,7 @@
       },
       {
         "confidence": null,
-        "id": "openalex:A5166700465",
+        "id": "orcid:0009-0005-3079-7916",
         "label": "Jinjing Li"
       },
       {
@@ -103,10 +114,18 @@
     "topics": [
       {
         "confidence": null,
-        "id": "openalex:T10698",
+        "id": "openalex:T10298",
         "is_primary": true,
+        "label": "Urban Transport and Accessibility",
+        "score": 0.5845,
+        "subfield": "3313"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10698",
+        "is_primary": false,
         "label": "Transportation Planning and Optimization",
-        "score": 0.6758,
+        "score": 0.3518,
         "subfield": "3313"
       },
       {
@@ -114,15 +133,7 @@
         "id": "openalex:T11942",
         "is_primary": false,
         "label": "Transportation and Mobility Innovations",
-        "score": 0.2188,
-        "subfield": "3313"
-      },
-      {
-        "confidence": null,
-        "id": "openalex:T10298",
-        "is_primary": false,
-        "label": "Urban Transport and Accessibility",
-        "score": 0.0587,
+        "score": 0.051,
         "subfield": "3313"
       }
     ]
@@ -166,7 +177,18 @@
       "openalex:W7138897306",
       "openalex:W7164009471"
     ],
-    "related_works": []
+    "related_works": [
+      "openalex:W7020636150",
+      "openalex:W79330781",
+      "openalex:W7002162566",
+      "openalex:W2617787668",
+      "openalex:W7119069474",
+      "openalex:W2315227151",
+      "openalex:W7011085303",
+      "openalex:W1758191928",
+      "openalex:W6925593729",
+      "openalex:W2613946420"
+    ]
   },
   "ids": {
     "arxiv": null,
@@ -177,7 +199,7 @@
   "provenance": {
     "abstract_source": "none",
     "classifier_version": "whitelist-membership",
-    "collected_at": "2026-12-08T07:05:57Z",
+    "collected_at": "2026-12-09T05:29:41Z",
     "collectors": [
       "openalex"
     ],
@@ -224,6 +246,6 @@
     "en": null
   },
   "track": "papers",
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "work_key": "doi:10.1016/j.trd.2026.105780"
 }

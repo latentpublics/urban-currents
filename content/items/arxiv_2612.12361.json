@@ -1,0 +1,192 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Disaster recovery assessments often track whether everyday activity returns to pre-disaster levels. Activity levels alone, however, miss how far people travel and which neighborhoods they visit, leaving unclear which spatial shifts are shared across disasters and which diverge across communities. We develop a framework that jointly assesses activity levels, distances between consecutive non-home destinations (trip-distance distributions), and visited neighborhood incomes (visited socioeconomic contexts), scaling distances to each city's baseline percentiles for cross-city comparison. Grounded in the uncertain geographic context problem and the neighborhood effect averaging problem, we follow fixed resident panels to compare visited contexts across residential income groups. Across seven U.S. flood and hurricane events, activity levels within their normal range coexisted with shifts in trip-distance distributions and visited socioeconomic contexts. Although individual events shifted travel toward shorter or longer trips, a dominant redistribution pattern captured 71% of 28-day trip-distance redistribution after equalizing event magnitudes. Combining residence-workplace geography with a distance shift reproduced this pattern (squared pattern similarity: 0.92) and reduced mean city-level error by 40% relative to a distance shift alone. Yet this shared distance pattern did not imply uniform socioeconomic shifts across cities or income groups. Even where links between residential and visited contexts weakened most clearly, visited contexts converged toward the panel's residential mean in New Orleans but moved away from it in Detroit relative to preceding baseline changes. These findings separate shared spatial patterns from community-specific shifts to inform recovery monitoring and resilience planning.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Zhihang Liu",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Mei-Po Kwan",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Jinlin Wu",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Winston Yap",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Hao Li",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "physics.soc-ph"
+    ],
+    "comment": "Author's Original Manuscript. Submitted to the Annals of the American Association of Geographers (manuscript AN-2026-4064). Supplementary Information included as supplementary.pdf / supplementary.tex. 31 pages + 20-page supplement; 7 figures",
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.12361v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12361v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-08",
+    "repository_urls": [],
+    "title": "A dominant pattern of trip-distance redistribution during urban disaster recovery"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-08_2612.12361",
+    "members": [
+      "arxiv:2612.12361"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [
+      {
+        "confidence": 1.0,
+        "id": "data:census",
+        "label": "census data"
+      }
+    ],
+    "methods": [],
+    "orgs": [],
+    "people": [],
+    "places": [
+      {
+        "confidence": 0.9,
+        "id": "wikidata:Q30",
+        "label": "United States",
+        "role": "study_area"
+      }
+    ],
+    "places_status": "resolved",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-08",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.12361",
+    "doi": "10.48550/arxiv.2612.12361",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-10T09:22:13Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.005815,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2131,
+      "out": 291
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.9857,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3943,
+    "relevance": 0.9857
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "multi_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "The findings rely on mobility data from seven specific U.S. hurricane and flood events, which may not generalize to non-hydrological disasters or international contexts.",
+      "what": "A novel assessment framework evaluates post-disaster mobility changes across seven U.S. flood and hurricane events using fixed resident panels. Analysis shows that a single dominant redistribution pattern accounts for 71% of 28-day trip-distance shifts, and integrating residence-workplace geography with distance shifts reduces mean city-level prediction error by 40%. Despite this shared spatial pattern, visited socioeconomic contexts diverged across cities, with visited contexts converging toward the residential mean in New Orleans while moving away from it in Detroit.",
+      "why": "This framework proves that returning to pre-disaster activity levels masks critical spatial and socioeconomic disruptions, separating universal mobility shifts from highly site-specific impacts on community exposure."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-08",
+  "work_key": "arxiv:2612.12361"
+}

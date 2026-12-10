@@ -63,23 +63,138 @@
       }
     ],
     "methods": [],
-    "orgs": [],
-    "people": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:03taz7m60",
+        "label": "University of Southern California"
+      },
+      {
+        "confidence": null,
+        "id": "ror:05rrcem69",
+        "label": "University of California, Davis"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "openalex:A5165925814",
+        "label": "Lukai Li"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5104238766",
+        "label": "Mattia Solla"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5161139770",
+        "label": "Yueyue Fan"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0009-0003-3554-7305",
+        "label": "Johannes Ø. Røyset"
+      }
+    ],
     "places": [],
     "places_status": "not_applicable",
     "tools": [],
-    "topics": []
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T10698",
+        "is_primary": true,
+        "label": "Transportation Planning and Optimization",
+        "score": 0.9395,
+        "subfield": "3313"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10524",
+        "is_primary": false,
+        "label": "Traffic control and management",
+        "score": 0.0227,
+        "subfield": "2207"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T11413",
+        "is_primary": false,
+        "label": "Risk and Portfolio Optimization",
+        "score": 0.0035,
+        "subfield": "1803"
+      }
+    ]
   },
   "first_published": "2026-12-02",
   "graph": {
     "cited_by_count": 0,
-    "referenced_works": [],
-    "related_works": []
+    "referenced_works": [
+      "openalex:W1964213270",
+      "openalex:W1972872372",
+      "openalex:W1987437394",
+      "openalex:W2012714813",
+      "openalex:W2013365934",
+      "openalex:W2013750707",
+      "openalex:W2015176887",
+      "openalex:W2032092799",
+      "openalex:W2042439241",
+      "openalex:W2044739544",
+      "openalex:W2049181525",
+      "openalex:W2056624063",
+      "openalex:W2057383708",
+      "openalex:W2063670264",
+      "openalex:W2081698249",
+      "openalex:W2084635398",
+      "openalex:W2092659439",
+      "openalex:W2100140125",
+      "openalex:W2124657875",
+      "openalex:W2129095564",
+      "openalex:W2133182510",
+      "openalex:W2157683515",
+      "openalex:W2157719946",
+      "openalex:W2177295793",
+      "openalex:W2344497352",
+      "openalex:W2766236388",
+      "openalex:W2792104592",
+      "openalex:W2885532004",
+      "openalex:W2915117209",
+      "openalex:W2919239154",
+      "openalex:W2949429791",
+      "openalex:W3006586862",
+      "openalex:W3047908586",
+      "openalex:W4245681537",
+      "openalex:W4285384573",
+      "openalex:W4306317200",
+      "openalex:W4381544442",
+      "openalex:W4390905334",
+      "openalex:W4396842292",
+      "openalex:W4399201471",
+      "openalex:W4415050970",
+      "openalex:W7047431753",
+      "openalex:W7128010275",
+      "openalex:W7154224534",
+      "openalex:W7161171778",
+      "openalex:W7238650531"
+    ],
+    "related_works": [
+      "openalex:W2089074850",
+      "openalex:W6940231417",
+      "openalex:W2020885161",
+      "openalex:W2136429529",
+      "openalex:W2151720151",
+      "openalex:W7009122740",
+      "openalex:W604242404",
+      "openalex:W7101083725",
+      "openalex:W4414392452",
+      "openalex:W4406619381"
+    ]
   },
   "ids": {
     "arxiv": "2612.03205",
     "doi": "10.48550/arxiv.2612.03205",
-    "openalex": null,
+    "openalex": "W7242346424",
     "pmid": null
   },
   "provenance": {
@@ -87,7 +202,8 @@
     "classifier_version": "clf-v2-2026-08-13",
     "collected_at": "2026-12-06T02:14:08Z",
     "collectors": [
-      "arxiv"
+      "arxiv",
+      "openalex"
     ],
     "cost_usd": 0.004856,
     "llm": {
@@ -175,6 +291,6 @@
     }
   },
   "track": "papers",
-  "updated": "2026-12-02",
+  "updated": "2026-12-09",
   "work_key": "arxiv:2612.03205"
 }

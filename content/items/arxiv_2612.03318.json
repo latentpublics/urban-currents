@@ -46,23 +46,148 @@
   "entities": {
     "data": [],
     "methods": [],
-    "orgs": [],
-    "people": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:02zhqgq86",
+        "label": "University of Hong Kong"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "orcid:0009-0007-9787-9726",
+        "label": "Baiyue He"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0001-9966-0807",
+        "label": "Alec Kirkley"
+      }
+    ],
     "places": [],
     "places_status": "unspecified",
     "tools": [],
-    "topics": []
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T11963",
+        "is_primary": true,
+        "label": "Impact of Light on Environment and Health",
+        "score": 0.9863,
+        "subfield": "2306"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T11980",
+        "is_primary": false,
+        "label": "Human Mobility and Location-Based Analysis",
+        "score": 0.0045,
+        "subfield": "3313"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T11014",
+        "is_primary": false,
+        "label": "Agglomeration and Urban Systems",
+        "score": 0.0025,
+        "subfield": "2002"
+      }
+    ]
   },
   "first_published": "2026-12-02",
   "graph": {
     "cited_by_count": 0,
-    "referenced_works": [],
-    "related_works": []
+    "referenced_works": [
+      "openalex:W1982300822",
+      "openalex:W1989750313",
+      "openalex:W1990134753",
+      "openalex:W2004431368",
+      "openalex:W2009494091",
+      "openalex:W2015480405",
+      "openalex:W2023784368",
+      "openalex:W2038793346",
+      "openalex:W2054658115",
+      "openalex:W2055718260",
+      "openalex:W2064927380",
+      "openalex:W2066131315",
+      "openalex:W2069908974",
+      "openalex:W2087459024",
+      "openalex:W2097136605",
+      "openalex:W2101968928",
+      "openalex:W2103785998",
+      "openalex:W2111033946",
+      "openalex:W2116199452",
+      "openalex:W2117897510",
+      "openalex:W2118287286",
+      "openalex:W2120025875",
+      "openalex:W2124060768",
+      "openalex:W2126049444",
+      "openalex:W2126558190",
+      "openalex:W2126650951",
+      "openalex:W2129251738",
+      "openalex:W2129343844",
+      "openalex:W2131960889",
+      "openalex:W2132566161",
+      "openalex:W2142703753",
+      "openalex:W2154056116",
+      "openalex:W2155163959",
+      "openalex:W2159335826",
+      "openalex:W2161291053",
+      "openalex:W2161336494",
+      "openalex:W2260076163",
+      "openalex:W2260567607",
+      "openalex:W2403784626",
+      "openalex:W2765630225",
+      "openalex:W2789245956",
+      "openalex:W2911943116",
+      "openalex:W2923485613",
+      "openalex:W2954090318",
+      "openalex:W2965757567",
+      "openalex:W2990323597",
+      "openalex:W3002608077",
+      "openalex:W3005750056",
+      "openalex:W3023230042",
+      "openalex:W3047527465",
+      "openalex:W3092623783",
+      "openalex:W3094426276",
+      "openalex:W3121667116",
+      "openalex:W3124172690",
+      "openalex:W3125333792",
+      "openalex:W3131257615",
+      "openalex:W3131782308",
+      "openalex:W3165093051",
+      "openalex:W3190688137",
+      "openalex:W4226441847",
+      "openalex:W4240122295",
+      "openalex:W4304003163",
+      "openalex:W4316015648",
+      "openalex:W4381985370",
+      "openalex:W4383345515",
+      "openalex:W4387800351",
+      "openalex:W4392872715",
+      "openalex:W4402818603",
+      "openalex:W4408668209",
+      "openalex:W4415605348",
+      "openalex:W7092655082"
+    ],
+    "related_works": [
+      "openalex:W3026643993",
+      "openalex:W4388695564",
+      "openalex:W3012114191",
+      "openalex:W4316015648",
+      "openalex:W4313584821",
+      "openalex:W2932940028",
+      "openalex:W3137817591",
+      "openalex:W3113026794",
+      "openalex:W4394927434",
+      "openalex:W4205520123"
+    ]
   },
   "ids": {
     "arxiv": "2612.03318",
     "doi": "10.48550/arxiv.2612.03318",
-    "openalex": null,
+    "openalex": "W7242522728",
     "pmid": null
   },
   "provenance": {
@@ -70,7 +195,8 @@
     "classifier_version": "clf-v2-2026-08-13",
     "collected_at": "2026-12-07T02:25:10Z",
     "collectors": [
-      "arxiv"
+      "arxiv",
+      "openalex"
     ],
     "cost_usd": 0.004846,
     "llm": {
@@ -158,6 +284,6 @@
     }
   },
   "track": "papers",
-  "updated": "2026-12-02",
+  "updated": "2026-12-09",
   "work_key": "arxiv:2612.03318"
 }

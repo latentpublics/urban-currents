@@ -1,0 +1,174 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Knowing when households use electricity, and which everyday activities set that timing, matters for grid planning and demand-side management (DSM). This study reconstructs 191,740 household-day profiles of the activity-associated appliance load at 10-minute resolution from the at-home activities of all diarists in the Harmonised European Time-Use Survey (HETUS) for 15 countries. A global uncertainty and sensitivity analysis propagates 21 modelling choices through 4,096 runs of the pipeline, which decide which results hold. Clustered on power alone, the profiles differ above all in when demand peaks. A flat, low-demand archetype holds a third to three quarters of household-days, and peak times spread widely within every archetype in every run. Estonia, the Netherlands, Norway and the United Kingdom peak later than the other countries. On non-working days the sample-coincident peak, the maximum of the mean profile, rises in most countries, by an amount set mainly by lighting, which lies outside the activity-associated load. Sociodemographic characteristics are weak to moderate proxies for the profiles. The number of adults is their strongest correlate where several members kept a diary and negligible where only one did, an effect of adding up the diarists' activities, and single-diarist profiles hold half to three quarters of the energy of the others, a design effect that HETUS-based models must correct for. With lighting and a base load added, the reconstructed hourly shapes of Belgium and France correlate at about 0.9 with their standard load profiles and place the evening peak within two hours in every run.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Samuele Lo Piano",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "stat.AP"
+    ],
+    "comment": "75 pages (43 of the paper, 32 of the appended Supporting Information), 19 figures, 26 tables. Preprint submitted to Energy and Buildings. Code and outputs: https://doi.org/10.5281/zenodo.24983818",
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.15046v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15046v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-09",
+    "repository_urls": [],
+    "title": "Activity-Associated Appliance-Load Profiles of European Households from Time-Use Surveys: Multi-Level Clustering, Drivers and Robustness"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-09_2612.15046",
+    "members": [
+      "arxiv:2612.15046"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [
+      {
+        "confidence": 0.9677,
+        "id": "data:travel-survey",
+        "label": "travel survey"
+      }
+    ],
+    "methods": [],
+    "orgs": [],
+    "people": [],
+    "places": [
+      {
+        "confidence": 0.9,
+        "id": "wikidata:Q55",
+        "label": "Netherlands",
+        "role": "study_area"
+      },
+      {
+        "confidence": 0.9,
+        "id": "wikidata:Q145",
+        "label": "United Kingdom",
+        "role": "study_area"
+      }
+    ],
+    "places_status": "resolved",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-09",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.15046",
+    "doi": "10.48550/arxiv.2612.15046",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-11T10:51:53Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.006341,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2211,
+      "out": 336
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.9226,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.369,
+    "relevance": 0.9226
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "multi_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "The core reconstruction isolates activity-associated appliance load, omitting major components like background baseline usage and lighting that significantly dictate peak demand timing.",
+      "what": "The authors reconstructed 191,740 household-day profiles of activity-associated appliance electricity demand at a 10-minute resolution using harmonised time-use surveys across 15 European countries. Evaluating 21 modeling parameters across 4,096 pipeline runs revealed that household size is the strongest demographic correlate of these profiles, single-diarist survey samples undercount total household energy by 25% to 50%, and adding lighting and base loads yields hourly demand profiles that achieve a 0.9 correlation with official national benchmark shapes in France and Belgium.",
+      "why": "This provides a robust, multi-country methodology for disaggregating domestic load timing by daily human activities, exposing a major survey design bias in time-use data that researchers must correct when modeling residential demand."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-09",
+  "work_key": "arxiv:2612.15046"
+}

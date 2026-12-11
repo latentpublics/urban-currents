@@ -58,8 +58,25 @@
         "label": "random forest"
       }
     ],
-    "orgs": [],
-    "people": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:02p0gd045",
+        "label": "Universidad Complutense de Madrid"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "openalex:A5166128594",
+        "label": "Carlos Marigil Alba"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5166158277",
+        "label": "Gustavo Romanillos Arroyo"
+      }
+    ],
     "places": [
       {
         "confidence": 0.9,
@@ -70,18 +87,91 @@
     ],
     "places_status": "resolved",
     "tools": [],
-    "topics": []
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T10698",
+        "is_primary": true,
+        "label": "Transportation Planning and Optimization",
+        "score": 0.7065,
+        "subfield": "3313"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T11980",
+        "is_primary": false,
+        "label": "Human Mobility and Location-Based Analysis",
+        "score": 0.13,
+        "subfield": "3313"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10298",
+        "is_primary": false,
+        "label": "Urban Transport and Accessibility",
+        "score": 0.1295,
+        "subfield": "3313"
+      }
+    ]
   },
   "first_published": "2026-12-03",
   "graph": {
     "cited_by_count": 0,
-    "referenced_works": [],
-    "related_works": []
+    "referenced_works": [
+      "openalex:W573996028",
+      "openalex:W1550812296",
+      "openalex:W1973573843",
+      "openalex:W1987233492",
+      "openalex:W2032917993",
+      "openalex:W2042493333",
+      "openalex:W2069438351",
+      "openalex:W2101834443",
+      "openalex:W2144512297",
+      "openalex:W2156684490",
+      "openalex:W2157395790",
+      "openalex:W2513226432",
+      "openalex:W2608596745",
+      "openalex:W2911964244",
+      "openalex:W2918040195",
+      "openalex:W3036845322",
+      "openalex:W3048245313",
+      "openalex:W3122896559",
+      "openalex:W3135734842",
+      "openalex:W3172728706",
+      "openalex:W4292533788",
+      "openalex:W4317553501",
+      "openalex:W4321482416",
+      "openalex:W4367173253",
+      "openalex:W4386619306",
+      "openalex:W4387105121",
+      "openalex:W4391508880",
+      "openalex:W4392094355",
+      "openalex:W4404469678",
+      "openalex:W4408768257",
+      "openalex:W4409508274",
+      "openalex:W4411870091",
+      "openalex:W4413024625",
+      "openalex:W7046063147",
+      "openalex:W7118594271",
+      "openalex:W7124704810"
+    ],
+    "related_works": [
+      "openalex:W2974744584",
+      "openalex:W238949759",
+      "openalex:W4385692008",
+      "openalex:W2033866146",
+      "openalex:W3044414635",
+      "openalex:W6979771502",
+      "openalex:W4388131537",
+      "openalex:W2967122929",
+      "openalex:W2326515389",
+      "openalex:W2245174012"
+    ]
   },
   "ids": {
     "arxiv": "2612.05408",
     "doi": "10.48550/arxiv.2612.05408",
-    "openalex": null,
+    "openalex": "W7242542934",
     "pmid": null
   },
   "provenance": {
@@ -89,7 +179,8 @@
     "classifier_version": "clf-v2-2026-08-13",
     "collected_at": "2026-12-05T02:51:08Z",
     "collectors": [
-      "arxiv"
+      "arxiv",
+      "openalex"
     ],
     "cost_usd": 0.005945,
     "llm": {
@@ -177,6 +268,6 @@
     }
   },
   "track": "papers",
-  "updated": "2026-12-03",
+  "updated": "2026-12-10",
   "work_key": "arxiv:2612.05408"
 }

@@ -1,0 +1,196 @@
+{
+  "badges": [
+    "data",
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "High-density airborne LiDAR can support transportation digital twins by providing detailed three-dimensional measurements of road networks, pedestrian infrastructure, bridges, rail corridors, roadside assets, terrain, vegetation, and the surrounding built environment. We present $\\textbf{INSIGHTS}$, the $\\textbf{In}$frastructure $\\textbf{S}$ystems $\\textbf{I}$nsights through $\\textbf{G}$eospatial-sensing for $\\textbf{H}$olistic $\\textbf{T}$ransportation $\\textbf{S}$olutions dataset, a high-density airborne LiDAR resource developed by MIT Lincoln Laboratory and sponsored by the U.S. Department of Transportation Advanced Research Projects Agency - Infrastructure (ARPA-I). INSIGHTS covers approximately $1.6 \\times 10^3~\\text{km}^2$ across the Salt Lake City and Denver metropolitan regions and surrounding transportation corridors, with more than 140 billion points across 82,429 tiles. The release includes three complementary products: processed LiDAR point clouds with SpatioTemporal Asset Catalog (STAC) and GeoParquet indexes, GIS-derived surface labels for mapped transportation surfaces, and a 1.08$\\text{km}^2$ manually annotated semantic segmentation subset with transportation-oriented surface and roadside infrastructure classes. These products support geospatial analysis, weakly supervised learning, semantic segmentation, and transportation digital twin workflows. The LiDAR corpus is research-grade: local geometry is millimetric, but documented georegistration, inter-sortie consistency and noise limitations require user-side assessment.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Jeffrey Liu",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "James Kuczynski",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Richard Gervin",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Emma McDaniel",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "John Aldridge",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": null,
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.17098v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17098v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-10",
+    "repository_urls": [],
+    "title": "INSIGHTS: a High-Density, Multi-Metropolitan-Scale Aerial LiDAR Dataset for Transportation Digital Twins"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-10_2612.17098",
+    "members": [
+      "arxiv:2612.17098"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [
+      {
+        "confidence": 1.0,
+        "id": "method:remote-sensing-classification",
+        "label": "remote sensing classification"
+      },
+      {
+        "confidence": 1.0,
+        "id": "method:spatial-analysis",
+        "label": "spatial analysis"
+      },
+      {
+        "confidence": 0.88,
+        "id": "method:self-supervised",
+        "label": "self-supervised learning"
+      }
+    ],
+    "orgs": [],
+    "people": [],
+    "places": [],
+    "places_status": "unspecified",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-10",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.17098",
+    "doi": "10.48550/arxiv.2612.17098",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-12T10:57:46Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.005825,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2173,
+      "out": 285
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.4,
+      "novelty": 0.0,
+      "relevance": 0.899,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.4396,
+    "relevance": 0.899
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": true
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "multi_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": "140 billion points",
+      "url": null,
+      "value": true
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "The dataset suffers from known georegistration inconsistencies, inter-sortie variations, and sensor noise that require post-processing evaluation before use.",
+      "what": "The authors present INSIGHTS, an airborne LiDAR dataset covering approximately 1,600 square kilometers across the Salt Lake City and Denver metropolitan areas with over 140 billion points across 82,429 tiles. The release contains research-grade point clouds indexed via STAC and GeoParquet, GIS-derived transportation surface labels, and a 1.08 square kilometer subset manually labeled with semantic segmentation classes for road and roadside infrastructure.",
+      "why": "It fills a gap in public high-density multi-city spatial data, providing standard benchmark resources and pre-labeled transportation geometry required to build scale-ready digital twins of transportation networks."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-10",
+  "work_key": "arxiv:2612.17098"
+}

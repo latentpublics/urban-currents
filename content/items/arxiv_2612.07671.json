@@ -63,8 +63,50 @@
   "entities": {
     "data": [],
     "methods": [],
-    "orgs": [],
-    "people": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:021018s57",
+        "label": "Universitat de Barcelona"
+      },
+      {
+        "confidence": null,
+        "id": "ror:023yvt917",
+        "label": "EURECAT Centre Tecnològic de Catalunya"
+      },
+      {
+        "confidence": null,
+        "id": "ror:01bg62x04",
+        "label": "Generalitat de Catalunya"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "orcid:0000-0001-6251-6617",
+        "label": "Marc Sadurní"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5167032950",
+        "label": "Martín F. Díaz"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0003-0643-0469",
+        "label": "Julián Vicens"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-3221-1211",
+        "label": "Miquel Montero"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0001-8533-6539",
+        "label": "Josep Perelló"
+      }
+    ],
     "places": [
       {
         "confidence": 0.9,
@@ -75,18 +117,133 @@
     ],
     "places_status": "resolved",
     "tools": [],
-    "topics": []
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T10646",
+        "is_primary": true,
+        "label": "Experimental Behavioral Economics Studies",
+        "score": 0.9004,
+        "subfield": "2002"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T12259",
+        "is_primary": false,
+        "label": "Environmental Justice and Health Disparities",
+        "score": 0.0512,
+        "subfield": "3312"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T11252",
+        "is_primary": false,
+        "label": "Evolutionary Game Theory and Cooperation",
+        "score": 0.0166,
+        "subfield": "3312"
+      }
+    ]
   },
   "first_published": "2026-12-04",
   "graph": {
     "cited_by_count": 0,
-    "referenced_works": [],
-    "related_works": []
+    "referenced_works": [
+      "openalex:W1134140799",
+      "openalex:W1482339355",
+      "openalex:W1516354419",
+      "openalex:W1665219099",
+      "openalex:W1973016851",
+      "openalex:W1975732797",
+      "openalex:W1983611514",
+      "openalex:W2006012747",
+      "openalex:W2018468851",
+      "openalex:W2039656410",
+      "openalex:W2051864396",
+      "openalex:W2057171149",
+      "openalex:W2066336837",
+      "openalex:W2109851283",
+      "openalex:W2140493602",
+      "openalex:W2145126889",
+      "openalex:W2148962857",
+      "openalex:W2160414901",
+      "openalex:W2161169669",
+      "openalex:W2220987254",
+      "openalex:W2226396244",
+      "openalex:W2237733068",
+      "openalex:W2344006901",
+      "openalex:W2558054849",
+      "openalex:W2625518584",
+      "openalex:W2745379071",
+      "openalex:W2754877830",
+      "openalex:W2793171206",
+      "openalex:W2802324238",
+      "openalex:W2810036975",
+      "openalex:W2895320423",
+      "openalex:W2963985152",
+      "openalex:W2973100169",
+      "openalex:W2973855933",
+      "openalex:W3001757974",
+      "openalex:W3003186212",
+      "openalex:W3022808291",
+      "openalex:W3086088492",
+      "openalex:W3122122967",
+      "openalex:W3122867100",
+      "openalex:W3125314754",
+      "openalex:W3143580710",
+      "openalex:W3161190407",
+      "openalex:W3165634358",
+      "openalex:W3189682324",
+      "openalex:W3191104440",
+      "openalex:W3191373846",
+      "openalex:W3207791847",
+      "openalex:W4297042728",
+      "openalex:W4298370986",
+      "openalex:W4322422986",
+      "openalex:W4363677577",
+      "openalex:W4376958826",
+      "openalex:W4378417172",
+      "openalex:W4391677997",
+      "openalex:W4393344727",
+      "openalex:W4396847462",
+      "openalex:W4400229741",
+      "openalex:W4401014434",
+      "openalex:W4405222325",
+      "openalex:W4407029032",
+      "openalex:W4407640818",
+      "openalex:W4408164074",
+      "openalex:W4408407341",
+      "openalex:W4409451414",
+      "openalex:W4412683164",
+      "openalex:W4414845484",
+      "openalex:W4417442299",
+      "openalex:W7128800490",
+      "openalex:W7163610569",
+      "openalex:W7167026519",
+      "openalex:W7171498238",
+      "openalex:W7204496904",
+      "openalex:W7211934053",
+      "openalex:W7214361549",
+      "openalex:W7214797456",
+      "openalex:W7221556535",
+      "openalex:W7247761871"
+    ],
+    "related_works": [
+      "openalex:W7214797456",
+      "openalex:W2754877830",
+      "openalex:W4384819432",
+      "openalex:W4407111204",
+      "openalex:W4406115974",
+      "openalex:W7098619819",
+      "openalex:W2191634320",
+      "openalex:W7027292937",
+      "openalex:W6976734548",
+      "openalex:W2945527025"
+    ]
   },
   "ids": {
     "arxiv": "2612.07671",
     "doi": "10.48550/arxiv.2612.07671",
-    "openalex": null,
+    "openalex": "W7247724576",
     "pmid": null
   },
   "provenance": {
@@ -94,7 +251,8 @@
     "classifier_version": "clf-v2-2026-08-13",
     "collected_at": "2026-12-08T07:05:07Z",
     "collectors": [
-      "arxiv"
+      "arxiv",
+      "openalex"
     ],
     "cost_usd": 0.005524,
     "llm": {
@@ -182,6 +340,6 @@
     }
   },
   "track": "papers",
-  "updated": "2026-12-04",
+  "updated": "2026-12-11",
   "work_key": "arxiv:2612.07671"
 }

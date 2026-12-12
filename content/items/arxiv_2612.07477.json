@@ -56,8 +56,40 @@
   "entities": {
     "data": [],
     "methods": [],
-    "orgs": [],
-    "people": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:04qtj9h94",
+        "label": "Technical University of Denmark"
+      },
+      {
+        "confidence": null,
+        "id": "ror:006hf6230",
+        "label": "University of Twente"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "orcid:0009-0005-9010-6769",
+        "label": "Yunxuan Li"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5167221791",
+        "label": "Miguel Costa"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5167381180",
+        "label": "Serio Agriesti"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0001-5457-9909",
+        "label": "Francisco C. Pereira"
+      }
+    ],
     "places": [
       {
         "confidence": 0.9,
@@ -68,18 +100,88 @@
     ],
     "places_status": "resolved",
     "tools": [],
-    "topics": []
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T11502",
+        "is_primary": true,
+        "label": "Facility Location and Emergency Management",
+        "score": 0.9697,
+        "subfield": "1803"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T11807",
+        "is_primary": false,
+        "label": "Infrastructure Resilience and Vulnerability Analysis",
+        "score": 0.0119,
+        "subfield": "2205"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10567",
+        "is_primary": false,
+        "label": "Vehicle Routing Optimization Methods",
+        "score": 0.0025,
+        "subfield": "2209"
+      }
+    ]
   },
   "first_published": "2026-12-04",
   "graph": {
     "cited_by_count": 0,
-    "referenced_works": [],
-    "related_works": []
+    "referenced_works": [
+      "openalex:W1898464704",
+      "openalex:W1980641939",
+      "openalex:W2009930849",
+      "openalex:W2084761412",
+      "openalex:W2099478292",
+      "openalex:W2103634042",
+      "openalex:W2303083012",
+      "openalex:W2372914065",
+      "openalex:W2399834257",
+      "openalex:W2687996299",
+      "openalex:W2732516007",
+      "openalex:W2744637967",
+      "openalex:W2887584319",
+      "openalex:W2955829472",
+      "openalex:W2991494633",
+      "openalex:W3037499604",
+      "openalex:W3047501029",
+      "openalex:W3109144845",
+      "openalex:W3130828953",
+      "openalex:W4230800968",
+      "openalex:W4311105710",
+      "openalex:W4317038465",
+      "openalex:W4382724031",
+      "openalex:W4386098310",
+      "openalex:W4389817462",
+      "openalex:W4402066757",
+      "openalex:W4403798905",
+      "openalex:W4408811809",
+      "openalex:W4409337557",
+      "openalex:W4410059844",
+      "openalex:W4411947409",
+      "openalex:W7134248859",
+      "openalex:W7139943222"
+    ],
+    "related_works": [
+      "openalex:W4413050749",
+      "openalex:W4392455848",
+      "openalex:W7135087555",
+      "openalex:W4411947409",
+      "openalex:W4411172756",
+      "openalex:W3170045521",
+      "openalex:W2581588189",
+      "openalex:W7106131076",
+      "openalex:W4401779204",
+      "openalex:W4412164069"
+    ]
   },
   "ids": {
     "arxiv": "2612.07477",
     "doi": "10.48550/arxiv.2612.07477",
-    "openalex": null,
+    "openalex": "W7247808833",
     "pmid": null
   },
   "provenance": {
@@ -87,7 +189,8 @@
     "classifier_version": "clf-v2-2026-08-13",
     "collected_at": "2026-12-08T07:05:07Z",
     "collectors": [
-      "arxiv"
+      "arxiv",
+      "openalex"
     ],
     "cost_usd": 0.006104,
     "llm": {
@@ -175,6 +278,6 @@
     }
   },
   "track": "papers",
-  "updated": "2026-12-04",
+  "updated": "2026-12-11",
   "work_key": "arxiv:2612.07477"
 }

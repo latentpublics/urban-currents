@@ -4,19 +4,38 @@
     "abstract": null,
     "authors": [
       {
-        "institutions": [],
+        "institutions": [
+          {
+            "name": "O.M. Beketov National University of Urban Economy in Kharkiv",
+            "ror": "05ws31q32"
+          },
+          {
+            "name": "Massachusetts Institute of Technology",
+            "ror": "042nb2s44"
+          }
+        ],
         "name": "Andrii Galkin",
         "openalex": "A5144226778",
         "orcid": "https://orcid.org/0000-0003-3505-6170"
       },
       {
-        "institutions": [],
+        "institutions": [
+          {
+            "name": "Technical University of Munich",
+            "ror": "02kkvpp62"
+          }
+        ],
         "name": "David Durán-Rodas",
         "openalex": "A5029304299",
         "orcid": "https://orcid.org/0000-0003-4299-8844"
       },
       {
-        "institutions": [],
+        "institutions": [
+          {
+            "name": "Technical University of Munich",
+            "ror": "02kkvpp62"
+          }
+        ],
         "name": "Benjamin Büttner",
         "openalex": "A5109608885",
         "orcid": "https://orcid.org/0000-0003-4733-545X"
@@ -37,7 +56,7 @@
     "title": "Assessing public transport accessibility, equity and service survivability under human-made disaster conditions"
   },
   "cluster": {
-    "cluster_id": "clu_2026-12-09_10.1016/j.trd.20",
+    "cluster_id": "clu_2026-12-10_10.1016/j.trd.20",
     "members": [
       "doi:10.1016/j.trd.2026.105783"
     ],
@@ -46,7 +65,23 @@
   "entities": {
     "data": [],
     "methods": [],
-    "orgs": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:05ws31q32",
+        "label": "O.M. Beketov National University of Urban Economy in Kharkiv"
+      },
+      {
+        "confidence": null,
+        "id": "ror:042nb2s44",
+        "label": "Massachusetts Institute of Technology"
+      },
+      {
+        "confidence": null,
+        "id": "ror:02kkvpp62",
+        "label": "Technical University of Munich"
+      }
+    ],
     "people": [
       {
         "confidence": null,
@@ -73,23 +108,23 @@
         "id": "openalex:T11807",
         "is_primary": true,
         "label": "Infrastructure Resilience and Vulnerability Analysis",
-        "score": 0.8174,
+        "score": 0.9492,
         "subfield": "2205"
-      },
-      {
-        "confidence": null,
-        "id": "openalex:T10747",
-        "is_primary": false,
-        "label": "Disaster Management and Resilience",
-        "score": 0.0811,
-        "subfield": "3312"
       },
       {
         "confidence": null,
         "id": "openalex:T10698",
         "is_primary": false,
         "label": "Transportation Planning and Optimization",
-        "score": 0.0442,
+        "score": 0.0315,
+        "subfield": "3313"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10298",
+        "is_primary": false,
+        "label": "Urban Transport and Accessibility",
+        "score": 0.0071,
         "subfield": "3313"
       }
     ]
@@ -138,7 +173,18 @@
       "openalex:W7222984688",
       "openalex:W7237803329"
     ],
-    "related_works": []
+    "related_works": [
+      "openalex:W2601768543",
+      "openalex:W7160113220",
+      "openalex:W1529702313",
+      "openalex:W7017084332",
+      "openalex:W4411192512",
+      "openalex:W646909966",
+      "openalex:W7113401174",
+      "openalex:W7202086608",
+      "openalex:W7225125029",
+      "openalex:W7007580272"
+    ]
   },
   "ids": {
     "arxiv": null,
@@ -149,7 +195,7 @@
   "provenance": {
     "abstract_source": "none",
     "classifier_version": "whitelist-membership",
-    "collected_at": "2026-12-11T10:52:09Z",
+    "collected_at": "2026-12-12T10:58:01Z",
     "collectors": [
       "openalex"
     ],
@@ -196,6 +242,6 @@
     "en": null
   },
   "track": "papers",
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "work_key": "doi:10.1016/j.trd.2026.105783"
 }

@@ -1,0 +1,175 @@
+{
+  "badges": [
+    "code",
+    "data",
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "With the advancement of recent transportation technologies, our lives have become increasingly convenient. However, environmental pollution has also continued to grow more severely.Riding bicycles for commute or travel is not only environmentally friendly but beneficial to the physical health.During cycling, gear shifting is an important factor that affects both riding experience and moving speed.In this paper, we integrate the environmental information and physiological data of the cyclist to predict proper gear shifting of the ride.Unlike previous studies on the automatic vehicle transmission, bicycle's gear changes need to consider the human rider as the primary power source, which introduces more complexities to the problem.In this work, real-world cycling data are collected using a smart bicycle platform for model training.Machine learning techniques are applied to predict and analyze the gear shifting behavior.A two-stage training framework which incorporates the previous gear status is used to address the issue of frequent gear changes.Consequently, riding discomfort caused by incorrect gear shifting can be mitigated significantly.Experimental results demonstrate that the proposed technique can accurately predict bicycle gears, and is feasible for real-world applications.Code and datasets are available at https://github.com/Ella-neko/Smart-Bicycle.git.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Huei-Yung Lin",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Cheng-Hsueh Ho",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Chuan-Chi Chang",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "cs.LG"
+    ],
+    "comment": "10 pages, 11 figures, 2 tables. Code and dataset:https://github.com/Ella-neko/Smart-Bicycle.git",
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.16832v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.16832v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-10",
+    "repository_urls": [],
+    "title": "Learning Rider Habits for Automatic Gear Shift Prediction on Smart Bicycles with Environment Sensing"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-10_2612.16832",
+    "members": [
+      "arxiv:2612.16832"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [
+      {
+        "confidence": 1.0,
+        "id": "method:machine-learning",
+        "label": "machine learning"
+      }
+    ],
+    "orgs": [],
+    "people": [],
+    "places": [],
+    "places_status": "not_applicable",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-10",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.16832",
+    "doi": "10.48550/arxiv.2612.16832",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-12T10:57:46Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.004889,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 1993,
+      "out": 211
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.8,
+      "novelty": 0.0,
+      "relevance": 0.9504,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.5402,
+    "relevance": 0.9504
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": "https://github.com/Ella-neko/Smart-Bicycle.git",
+      "value": true
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": true
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "not_applicable"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": null,
+      "what": "A smart bicycle platform was developed to collect sensor data on cyclist physiology and surrounding environmental conditions to predict ideal gear selection. The system uses a two-stage machine learning training framework that includes the previous gear state to suppress erratic, frequent shifting caused by human pedaling dynamics. Experimental validation confirms that the model accurately anticipates gear changes under real-world riding conditions.",
+      "why": "It replaces rule-based automatic shifting mechanisms with a data-driven model tailored to human physical input, reducing physical strain and uncomfortable shift cycles during urban cycling commutes."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-10",
+  "work_key": "arxiv:2612.16832"
+}

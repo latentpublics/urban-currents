@@ -46,23 +46,98 @@
   "entities": {
     "data": [],
     "methods": [],
-    "orgs": [],
-    "people": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:04ds0jm32",
+        "label": "National Institute of Technology Durgapur"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "openalex:A5167209696",
+        "label": "P. Banerjee"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5167156583",
+        "label": "S. Choudhury"
+      }
+    ],
     "places": [],
     "places_status": "unspecified",
     "tools": [],
-    "topics": []
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T11810",
+        "is_primary": true,
+        "label": "Complex Systems and Decision Making",
+        "score": 0.9092,
+        "subfield": "1803"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10456",
+        "is_primary": false,
+        "label": "Multi-Agent Systems and Negotiation",
+        "score": 0.0234,
+        "subfield": "1702"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T12010",
+        "is_primary": false,
+        "label": "Evaluation and Performance Assessment",
+        "score": 0.018,
+        "subfield": "3321"
+      }
+    ]
   },
   "first_published": "2026-12-05",
   "graph": {
     "cited_by_count": 0,
-    "referenced_works": [],
-    "related_works": []
+    "referenced_works": [
+      "openalex:W197432415",
+      "openalex:W1525906804",
+      "openalex:W1568369874",
+      "openalex:W2006650073",
+      "openalex:W2092933199",
+      "openalex:W2101093922",
+      "openalex:W2103400599",
+      "openalex:W2143600447",
+      "openalex:W2143956675",
+      "openalex:W2165159570",
+      "openalex:W2171251197",
+      "openalex:W2276621897",
+      "openalex:W2322477609",
+      "openalex:W2514010371",
+      "openalex:W2611506591",
+      "openalex:W2790591682",
+      "openalex:W2955017040",
+      "openalex:W2989650660",
+      "openalex:W2990346675",
+      "openalex:W3198783604",
+      "openalex:W4313388062"
+    ],
+    "related_works": [
+      "openalex:W7096669563",
+      "openalex:W2355860858",
+      "openalex:W4387197769",
+      "openalex:W7245015274",
+      "openalex:W7239703783",
+      "openalex:W3044248674",
+      "openalex:W588283661",
+      "openalex:W2010377223",
+      "openalex:W2810035811",
+      "openalex:W61579799"
+    ]
   },
   "ids": {
     "arxiv": "2612.08533",
     "doi": "10.48550/arxiv.2612.08533",
-    "openalex": null,
+    "openalex": "W7247812499",
     "pmid": null
   },
   "provenance": {
@@ -70,7 +145,8 @@
     "classifier_version": "clf-v2-2026-08-13",
     "collected_at": "2026-12-09T05:29:30Z",
     "collectors": [
-      "arxiv"
+      "arxiv",
+      "openalex"
     ],
     "cost_usd": 0.004681,
     "llm": {
@@ -158,6 +234,6 @@
     }
   },
   "track": "papers",
-  "updated": "2026-12-05",
+  "updated": "2026-12-12",
   "work_key": "arxiv:2612.08533"
 }

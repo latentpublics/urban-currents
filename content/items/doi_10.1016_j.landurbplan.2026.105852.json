@@ -4,19 +4,34 @@
     "abstract": null,
     "authors": [
       {
-        "institutions": [],
+        "institutions": [
+          {
+            "name": "University of Nevada, Las Vegas",
+            "ror": "0406gha72"
+          }
+        ],
         "name": "Xiwei Shen",
         "openalex": "A5059804530",
         "orcid": "https://orcid.org/0000-0001-5714-8506"
       },
       {
-        "institutions": [],
+        "institutions": [
+          {
+            "name": "University of Nevada, Las Vegas",
+            "ror": "0406gha72"
+          }
+        ],
         "name": "Jie Kong",
         "openalex": "A5136987949",
         "orcid": "https://orcid.org/0009-0008-6503-2712"
       },
       {
-        "institutions": [],
+        "institutions": [
+          {
+            "name": "Wuhan University of Technology",
+            "ror": "03fe7t173"
+          }
+        ],
         "name": "Rui Wang",
         "openalex": "A5168563492",
         "orcid": null
@@ -37,7 +52,7 @@
     "title": "Urban park use and visitor-origin composition under extreme heat in the U.S. Sun Belt"
   },
   "cluster": {
-    "cluster_id": "clu_2026-12-11_10.1016/j.landur",
+    "cluster_id": "clu_2026-12-12_10.1016/j.landur",
     "members": [
       "doi:10.1016/j.landurbplan.2026.105852"
     ],
@@ -46,7 +61,18 @@
   "entities": {
     "data": [],
     "methods": [],
-    "orgs": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:0406gha72",
+        "label": "University of Nevada, Las Vegas"
+      },
+      {
+        "confidence": null,
+        "id": "ror:03fe7t173",
+        "label": "Wuhan University of Technology"
+      }
+    ],
     "people": [
       {
         "confidence": null,
@@ -73,24 +99,24 @@
         "id": "openalex:T10692",
         "is_primary": true,
         "label": "Urban Green Space and Health",
-        "score": 0.686,
+        "score": 0.7871,
         "subfield": "3322"
-      },
-      {
-        "confidence": null,
-        "id": "openalex:T10766",
-        "is_primary": false,
-        "label": "Urban Heat Island Mitigation",
-        "score": 0.224,
-        "subfield": "2305"
       },
       {
         "confidence": null,
         "id": "openalex:T11793",
         "is_primary": false,
         "label": "Recreation, Leisure, Wilderness Management",
-        "score": 0.0396,
+        "score": 0.0868,
         "subfield": "1409"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10766",
+        "is_primary": false,
+        "label": "Urban Heat Island Mitigation",
+        "score": 0.0531,
+        "subfield": "2305"
       }
     ]
   },
@@ -202,7 +228,7 @@
   "provenance": {
     "abstract_source": "none",
     "classifier_version": "whitelist-membership",
-    "collected_at": "2026-12-13T09:02:52Z",
+    "collected_at": "2026-12-14T09:27:56Z",
     "collectors": [
       "openalex"
     ],
@@ -249,6 +275,6 @@
     "en": null
   },
   "track": "papers",
-  "updated": "2026-12-11",
+  "updated": "2026-12-13",
   "work_key": "doi:10.1016/j.landurbplan.2026.105852"
 }

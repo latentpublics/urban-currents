@@ -1,0 +1,193 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Maintenance planning for networked infrastructure is often separated into two decisions: identifying assets in poor condition and deciding which interventions fit the available budget. This separation overlooks a practical consequence of maintenance: taking an asset out of service can alter flows throughout the network and impose losses on its users. We formulate a modular data-to-decision framework that links asset-condition observations, endogenous formation of implementable projects, counterfactual service-flow analysis, and budgeted portfolio selection. The framework is general at the level of interfaces. Its condition, intervention, flow, and loss modules are deliberately domain-specific, while the project-generation and portfolio-selection logic is retained across applications. The empirical specialization uses pavement measurements and an OpenStreetMap road graph in the Copenhagen area. Candidate workzones are generated from condition-derived hotspots, and their service consequences are estimated from multi-origin--destination rerouting under simulated closures. Accounting for disruption changes the preferred portfolio under the same budget. Across 30 independent OD samples, the three most disruptive projects retain their ranks in every replicate, while the automatically scaled disruption-aware model selects the same low-disruption project in 29 runs. The results show not only that service disruption can affect maintenance priorities, but also the budget and preference regimes in which the decision changes. The Copenhagen application establishes the usefulness of the architecture for a road network; transfer to other infrastructures requires replacement and validation of the corresponding physical service model.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Duc Trung Hoang",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Gonzalo de León",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Dimitrios Papageorgiou",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Roberto Galeazzi",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Asmus Skar Christiansen",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "cs.LG",
+      "math.OC"
+    ],
+    "comment": null,
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.18619v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.18619v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-11",
+    "repository_urls": [],
+    "title": "A Modular Framework for Disruption-Aware Infrastructure Maintenance Planning: Endogenous Project Formation, Counterfactual Service Loss, and Evidence from Copenhagen"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-12_2612.18619",
+    "members": [
+      "arxiv:2612.18619"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [
+      {
+        "confidence": 1.0,
+        "id": "data:street-network",
+        "label": "street network data"
+      }
+    ],
+    "methods": [],
+    "orgs": [],
+    "people": [],
+    "places": [
+      {
+        "confidence": 0.9,
+        "id": "wikidata:Q1748",
+        "label": "Copenhagen",
+        "role": "study_area"
+      }
+    ],
+    "places_status": "resolved",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-11",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.18619",
+    "doi": "10.48550/arxiv.2612.18619",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-14T09:27:38Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.005603,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2109,
+      "out": 271
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.9455,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3782,
+    "relevance": 0.9455
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "single_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "The specific findings reflect a single road network application, requiring new domain-specific service models to deploy the framework on other infrastructure types.",
+      "what": "The authors developed a data-to-decision framework that integrates asset condition metrics, counterfactual service-loss estimation from multi-origin-destination rerouting, and budget-constrained portfolio selection. Tested on pavement condition data and an OpenStreetMap road network in Copenhagen, the disruption-aware optimization model consistently selected lower-impact maintenance projects, identifying identical low-disruption candidate workzones across 29 out of 30 independent sample runs.",
+      "why": "It replaces the practice of prioritizing infrastructure repairs based solely on physical degradation and direct costs by quantifying how network closures re-route traffic and disrupt service."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-11",
+  "work_key": "arxiv:2612.18619"
+}

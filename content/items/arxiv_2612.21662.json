@@ -1,0 +1,192 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Bike-sharing, a key component of sustainable urban transport, is now embedded in everyday mobility, supporting short-distance trips and providing first- and last-mile connections to public transport. Systematically characterizing its spatiotemporal usage patterns is essential for revealing urban functions and activity rhythms and guiding bicycle deployment, return-space allocation and operational strategies across cities, yet overlapping travel demands across time and space obscure the underlying structures. Here we decompose time-varying origin-destination (OD) matrices of bike-sharing trips across five US cities (New York, Chicago, San Francisco, Boston and Washington, DC), identifying distinct temporal regimes---morning and evening peaks, work and leisure periods and special-event windows---and then spatially delineating corresponding functional zones, including employment and residential areas, leisure districts and special-event venues. Validation against real-world datasets---namely, office and residential land-use data, workplace job counts from LODES, and special-event locations and schedules---shows that the identified temporal regimes and functional zones agree well with observed urban activity patterns.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Hanbo Zhang",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Bo Yang",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "physics.soc-ph"
+    ],
+    "comment": null,
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.21662v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.21662v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-14",
+    "repository_urls": [],
+    "title": "Hidden patterns of urban bike-sharing across cities"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-14_2612.21662",
+    "members": [
+      "arxiv:2612.21662"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [
+      {
+        "confidence": 1.0,
+        "id": "data:land-use",
+        "label": "land use data"
+      }
+    ],
+    "methods": [],
+    "orgs": [],
+    "people": [],
+    "places": [
+      {
+        "confidence": 0.9,
+        "id": "wikidata:Q60",
+        "label": "New York City",
+        "role": "study_area"
+      },
+      {
+        "confidence": 0.9,
+        "id": "wikidata:Q1297",
+        "label": "Chicago",
+        "role": "study_area"
+      },
+      {
+        "confidence": 0.9,
+        "id": "wikidata:Q62",
+        "label": "San Francisco",
+        "role": "study_area"
+      },
+      {
+        "confidence": 0.9,
+        "id": "wikidata:Q100",
+        "label": "Boston",
+        "role": "study_area"
+      }
+    ],
+    "places_status": "resolved",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-14",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.21662",
+    "doi": "10.48550/arxiv.2612.21662",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-16T09:32:00Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.005563,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 1927,
+      "out": 297
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.9968,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3987,
+    "relevance": 0.9968
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "multi_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": null,
+      "what": "The authors decomposed time-varying origin-destination travel matrices across five US cities—New York, Chicago, San Francisco, Boston, and Washington, DC—to reveal hidden spatial and temporal bike-sharing usage patterns. The method isolated distinct temporal regimes like morning and evening peaks alongside special events, mapping them to spatial functional zones such as employment, residential, and leisure districts. The resulting zones and time windows were validated against land-use maps, LODES workplace job data, and actual event schedules.",
+      "why": "Instead of viewing bike-share demand as a tangled mix of overlapping trips, this approach isolates distinct functional zones and time windows, allowing operators to tailor bicycle deployment and dock rebalancing strategies to specific urban activity rhythms."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-14",
+  "work_key": "arxiv:2612.21662"
+}

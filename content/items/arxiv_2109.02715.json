@@ -1,0 +1,342 @@
+{
+  "badges": [
+    "published"
+  ],
+  "bibliography": {
+    "abstract": "Individual mobility prediction is a fundamental task for proactive transportation demand management and for optimizing urban transit systems. While individual destination and next-location prediction from location sequences have received considerable attention, the joint prediction of the complete trip triplet, namely the trip start time t, origin o, and destination d, in continuous time, including a calibrated density over the inter-trip time, has been comparatively underexplored. This triplet constitutes the basic unit of travel demand, yet its joint estimation is challenging because of the high-dimensional spatial output space (the S × S origin-destination pairs, whose size grows as S 2) and the irregular temporal rhythms of travel, namely the non-exponential, multi-modal, and sharply peaked distribution of observed inter-trip times. To address this, we propose Attentive Marked Temporal Point Processes (AMTPP), a novel framework that predicts complete trips (t, o, d) and models inter-trip time without assigning it an activity-duration or activity-purpose interpretation. AMTPP leverages a causal-attention mechanism to capture long-range historical dependencies and integrates a tailored positional embedding that encodes the daily and weekly periodicity inherent in individual travel schedules. To accurately characterize the peaked and asymmetric nature of observed inter-trip times, we introduce an asymmetric log-Laplace mixture distribution for modeling trip start times. Furthermore, AMTPP incorporates a dedicated origin-destination (OD) coupling module to explicitly capture the dynamic coupling between spatial points without requiring prior geographic knowledge. Across the evaluated models, AMTPP achieves the best overall performance in both cities.",
+    "authors": [
+      {
+        "institutions": [
+          {
+            "name": "McGill University",
+            "ror": "01pxwe438"
+          }
+        ],
+        "name": "Yihong Tang",
+        "openalex": "A5169132984",
+        "orcid": null
+      },
+      {
+        "institutions": [
+          {
+            "name": "Sichuan University",
+            "ror": "011ashp19"
+          },
+          {
+            "name": "McGill University",
+            "ror": "01pxwe438"
+          }
+        ],
+        "name": "Yuankai Wu",
+        "openalex": "A5100370856",
+        "orcid": "https://orcid.org/0000-0003-4435-9413"
+      },
+      {
+        "institutions": [
+          {
+            "name": "McGill University",
+            "ror": "01pxwe438"
+          },
+          {
+            "name": "Zhejiang University",
+            "ror": "00a2xv884"
+          }
+        ],
+        "name": "Zhanhong Cheng",
+        "openalex": "A5036909025",
+        "orcid": "https://orcid.org/0000-0003-4770-4702"
+      },
+      {
+        "institutions": [
+          {
+            "name": "Autorité régionale de transport métropolitain",
+            "ror": "00rz6vd65"
+          }
+        ],
+        "name": "Hamzeh Alizadeh",
+        "openalex": "A5071447637",
+        "orcid": "https://orcid.org/0000-0003-2425-5561"
+      },
+      {
+        "institutions": [
+          {
+            "name": "McGill University",
+            "ror": "01pxwe438"
+          }
+        ],
+        "name": "Lijun Sun",
+        "openalex": "A5058941074",
+        "orcid": "https://orcid.org/0000-0001-9488-0712"
+      }
+    ],
+    "categories": [],
+    "comment": null,
+    "primary_location": {
+      "landing_page_url": "https://doi.org/10.1016/j.trc.2026.106211",
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0968090X26006960/pdf",
+      "source_id": "S64511102",
+      "source_name": "Transportation Research Part C Emerging Technologies",
+      "type": "journal",
+      "version": "publishedVersion"
+    },
+    "publication_date": "2026-12-14",
+    "repository_urls": [],
+    "title": "AMTPP: Learning to predict individual mobility trips with attentive marked temporal point processes"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-14_2109.02715",
+    "members": [
+      "arxiv:2109.02715"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:01pxwe438",
+        "label": "McGill University"
+      },
+      {
+        "confidence": null,
+        "id": "ror:011ashp19",
+        "label": "Sichuan University"
+      },
+      {
+        "confidence": null,
+        "id": "ror:00a2xv884",
+        "label": "Zhejiang University"
+      },
+      {
+        "confidence": null,
+        "id": "ror:00rz6vd65",
+        "label": "Autorité régionale de transport métropolitain"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "openalex:A5169132984",
+        "label": "Yihong Tang"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0003-4435-9413",
+        "label": "Yuankai Wu"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0003-4770-4702",
+        "label": "Zhanhong Cheng"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0003-2425-5561",
+        "label": "Hamzeh Alizadeh"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0001-9488-0712",
+        "label": "Lijun Sun"
+      }
+    ],
+    "places": [],
+    "places_status": "unspecified",
+    "tools": [],
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T11344",
+        "is_primary": true,
+        "label": "Traffic Prediction and Management Techniques",
+        "score": 0.5352,
+        "subfield": "3313"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T11980",
+        "is_primary": false,
+        "label": "Human Mobility and Location-Based Analysis",
+        "score": 0.4324,
+        "subfield": "3313"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T11106",
+        "is_primary": false,
+        "label": "Data Management and Algorithms",
+        "score": 0.0155,
+        "subfield": "1710"
+      }
+    ]
+  },
+  "first_published": "2026-12-14",
+  "graph": {
+    "cited_by_count": 8,
+    "referenced_works": [
+      "openalex:W620038288",
+      "openalex:W1579853615",
+      "openalex:W1964461063",
+      "openalex:W1971380562",
+      "openalex:W1977555135",
+      "openalex:W1982300822",
+      "openalex:W1987228002",
+      "openalex:W2069849731",
+      "openalex:W2118829576",
+      "openalex:W2139153982",
+      "openalex:W2509830164",
+      "openalex:W2617955281",
+      "openalex:W2753027776",
+      "openalex:W2788114581",
+      "openalex:W2788849864",
+      "openalex:W2793443941",
+      "openalex:W2899663614",
+      "openalex:W2945319864",
+      "openalex:W2945799318",
+      "openalex:W2949732208",
+      "openalex:W2955358753",
+      "openalex:W2957988017",
+      "openalex:W2958975943",
+      "openalex:W2962718388",
+      "openalex:W2962817261",
+      "openalex:W2970392559",
+      "openalex:W2970971581",
+      "openalex:W2976949442",
+      "openalex:W3015108605",
+      "openalex:W3121309507",
+      "openalex:W3159416998",
+      "openalex:W3200329677",
+      "openalex:W4214928630",
+      "openalex:W4327662934",
+      "openalex:W4396529138",
+      "openalex:W4399554125",
+      "openalex:W4405600013",
+      "openalex:W4405741934",
+      "openalex:W4406840812",
+      "openalex:W4409150612",
+      "openalex:W4410351579",
+      "openalex:W4411093969",
+      "openalex:W4414071850",
+      "openalex:W4415147853",
+      "openalex:W4415249946",
+      "openalex:W4415796603",
+      "openalex:W6947839242",
+      "openalex:W7161914756"
+    ],
+    "related_works": [
+      "openalex:W4200028513",
+      "openalex:W4407138402",
+      "openalex:W2793443941",
+      "openalex:W3021364764",
+      "openalex:W3095419803",
+      "openalex:W4404852110",
+      "openalex:W3038256886",
+      "openalex:W3161756478",
+      "openalex:W4213140222",
+      "openalex:W4394994572"
+    ]
+  },
+  "ids": {
+    "arxiv": "2109.02715",
+    "doi": "10.1016/j.trc.2026.106211",
+    "openalex": "W3198292399",
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "whitelist-membership",
+    "collected_at": "2026-12-16T09:34:40Z",
+    "collectors": [
+      "openalex"
+    ],
+    "cost_usd": 0.005417,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2141,
+      "out": 245
+    }
+  },
+  "publication_status": {
+    "detected_at": "2026-12-16T09:34:40Z",
+    "doi": "10.1016/j.trc.2026.106211",
+    "journal": "Transportation Research Part C Emerging Technologies",
+    "source_id": "S64511102",
+    "state": "published"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.2,
+      "novelty": 0.0,
+      "relevance": 1.0,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.44,
+    "relevance": 1.0
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "multi_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": null,
+      "what": "The authors developed Attentive Marked Temporal Point Processes (AMTPP), a framework that jointly predicts the continuous start time, origin, and destination of individual mobility trips. The model uses a causal-attention mechanism with temporal positional embeddings alongside an asymmetric log-Laplace mixture distribution to capture multi-modal inter-trip times and an origin-destination coupling module to model spatial dependencies. Tested across two cities, the approach outperformed baseline models in forecasting complete trip triplets.",
+      "why": "This framework replaces separate or discrete predictions of trip timing and locations with a continuous, joint estimation of the full travel demand triplet without relying on predefined geographic priors or activity-duration labels."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-14",
+  "work_key": "arxiv:2109.02715"
+}

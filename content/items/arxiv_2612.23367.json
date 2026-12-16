@@ -1,0 +1,217 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Estimating network-wide traffic speed profiles in cities with limited or unavailable traffic measurements remains a challenge for transportation modeling and planning. However, the geographic transferability of map-based speed estimators remains insufficiently understood. This paper presents uTECH-Link, a transferable learning framework that integrates road-level attributes, spatial neighborhood characteristics, and graph-based learning to estimate typical hourly traffic speed profiles across cities. The framework is evaluated using August 2024 speed profiles from 20 U.S. cities, comprising 94.6 million observed road segment--hour pairs, through leave-one-city-out validation. Two information scenarios are investigated: estimation from static map attributes alone and next-hour endpoint profile prediction given 12 preceding local profile values. Under the static scenario, incorporating upstream and downstream neighborhood characteristics into gradient-boosted decision trees reduces city-averaged mean absolute error and root mean squared error (RMSE) by 21.4% and 19.5%, respectively, with consistent improvements across all 20 cities. A controlled comparison with equal tree counts and source-city weights retains a 14.8% RMSE reduction, indicating that neighborhood information primarily improves absolute speed estimation rather than within-day temporal variations. Under the second scenario, a residual graph attention network with long short-term memory achieves a city-averaged RMSE of 1.940 km/h on complete endpoint windows, compared with 1.946 km/h for persistence and 1.907 km/h for an exploratory linear correction. These findings clarify the predictive value and limitations of spatial and temporal information in transferable traffic speed modeling and establish a foundation for extending data-driven transportation modeling to cities without comprehensive traffic monitoring infrastructure.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Cafer Avci",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Yashwanth Vadlamudi",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Changlin Huang",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Gabriela Fite",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Dekai Huang",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Alireza Yazdiani",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Tianle Pang",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "H. Oliver Gao",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "cs.CE",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "comment": "25 Pages, 6 Tables, 5 Figures",
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.23367v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.23367v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-14",
+    "repository_urls": [],
+    "title": "uTECH-Link: Transferable Road-Link Speed Estimation Across Cities Using Spatial Neighborhood and Temporal Information"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-14_2612.23367",
+    "members": [
+      "arxiv:2612.23367"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [
+      {
+        "confidence": 1.0,
+        "id": "method:gnn",
+        "label": "graph neural network"
+      },
+      {
+        "confidence": 1.0,
+        "id": "method:rnn",
+        "label": "recurrent neural network"
+      }
+    ],
+    "orgs": [],
+    "people": [],
+    "places": [
+      {
+        "confidence": 0.9,
+        "id": "wikidata:Q30",
+        "label": "United States",
+        "role": "study_area"
+      }
+    ],
+    "places_status": "resolved",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-14",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.23367",
+    "doi": "10.48550/arxiv.2612.23367",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-16T09:32:00Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.006739,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2237,
+      "out": 376
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.9596,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3838,
+    "relevance": 0.9596
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "multi_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": "20 cities",
+      "url": null,
+      "value": true
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "Evaluating temporal predictions relied on complete local speed profile windows, which may not match deployment settings with sparser sensor coverage.",
+      "what": "The authors developed uTECH-Link, a transferable machine learning framework that predicts network-wide hourly traffic speeds across unmonitored cities by combining static map attributes, spatial neighborhood features, and graph-based temporal models. Evaluated via leave-one-city-out cross-validation across 20 U.S. cities using 94.6 million segment-hour observations from August 2024, adding spatial neighborhood features to gradient-boosted decision trees cut city-averaged mean absolute error by 21.4% and root mean squared error (RMSE) by 19.5%. For next-hour speed predictions using recent local data, a residual graph attention network with long short-term memory attained a city-averaged RMSE of 1.940 km/h, performing comparably to a simple persistence baseline (1.946 km/h).",
+      "why": "It demonstrates that spatial neighborhood context enables static map features to reliably estimate baseline traffic speeds in unmonitored cities, while showing that temporal deep learning models struggle to beat simple persistence when predicting immediate profile shifts across urban areas."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-14",
+  "work_key": "arxiv:2612.23367"
+}

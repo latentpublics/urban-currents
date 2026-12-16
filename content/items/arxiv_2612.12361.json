@@ -68,8 +68,55 @@
       }
     ],
     "methods": [],
-    "orgs": [],
-    "people": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:00t33hh48",
+        "label": "Chinese University of Hong Kong"
+      },
+      {
+        "confidence": null,
+        "id": "ror:050h0vm43",
+        "label": "The Hong Kong University of Science and Technology (Guangzhou)"
+      },
+      {
+        "confidence": null,
+        "id": "ror:05bnh6r87",
+        "label": "Cornell University"
+      },
+      {
+        "confidence": null,
+        "id": "ror:01tgyzw49",
+        "label": "National University of Singapore"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "orcid:0009-0000-6281-418X",
+        "label": "Zhihang Liu"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0001-8602-9258",
+        "label": "Mei‐Po Kwan"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5167417800",
+        "label": "Jinlin Wu"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-7736-3024",
+        "label": "Winston Yap"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5167556401",
+        "label": "Hao Li"
+      }
+    ],
     "places": [
       {
         "confidence": 0.9,
@@ -80,18 +127,98 @@
     ],
     "places_status": "resolved",
     "tools": [],
-    "topics": []
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T13800",
+        "is_primary": true,
+        "label": "Earthquake and Disaster Impact Studies",
+        "score": 0.5298,
+        "subfield": "3305"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10747",
+        "is_primary": false,
+        "label": "Disaster Management and Resilience",
+        "score": 0.4302,
+        "subfield": "3312"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T11807",
+        "is_primary": false,
+        "label": "Infrastructure Resilience and Vulnerability Analysis",
+        "score": 0.0126,
+        "subfield": "2205"
+      }
+    ]
   },
   "first_published": "2026-12-08",
   "graph": {
     "cited_by_count": 0,
-    "referenced_works": [],
-    "related_works": []
+    "referenced_works": [
+      "openalex:W630650518",
+      "openalex:W1973573843",
+      "openalex:W1987264627",
+      "openalex:W2004026774",
+      "openalex:W2013598124",
+      "openalex:W2042593386",
+      "openalex:W2057301737",
+      "openalex:W2090978188",
+      "openalex:W2097699073",
+      "openalex:W2102049274",
+      "openalex:W2110013894",
+      "openalex:W2120025297",
+      "openalex:W2165957666",
+      "openalex:W2220987254",
+      "openalex:W2888339775",
+      "openalex:W2963877230",
+      "openalex:W3007447469",
+      "openalex:W3016628571",
+      "openalex:W3021546829",
+      "openalex:W3094164743",
+      "openalex:W3106991655",
+      "openalex:W3116253252",
+      "openalex:W3136291449",
+      "openalex:W3157786111",
+      "openalex:W3186027345",
+      "openalex:W4212971261",
+      "openalex:W4221044382",
+      "openalex:W4290725159",
+      "openalex:W4389704299",
+      "openalex:W4389736390",
+      "openalex:W4391019486",
+      "openalex:W4405699969",
+      "openalex:W4407023398",
+      "openalex:W4415981562",
+      "openalex:W4416469193",
+      "openalex:W6948510724",
+      "openalex:W6959596301",
+      "openalex:W7143417088",
+      "openalex:W7151008518",
+      "openalex:W7160032851",
+      "openalex:W7202194221",
+      "openalex:W7221546529",
+      "openalex:W7221755543"
+    ],
+    "related_works": [
+      "openalex:W4365512523",
+      "openalex:W4225324983",
+      "openalex:W4400142099",
+      "openalex:W3007447469",
+      "openalex:W4410106692",
+      "openalex:W1861246741",
+      "openalex:W4396760498",
+      "openalex:W4410226289",
+      "openalex:W4388552038",
+      "openalex:W4221162809"
+    ]
   },
   "ids": {
     "arxiv": "2612.12361",
     "doi": "10.48550/arxiv.2612.12361",
-    "openalex": null,
+    "openalex": "W7248880126",
     "pmid": null
   },
   "provenance": {
@@ -99,7 +226,8 @@
     "classifier_version": "clf-v2-2026-08-13",
     "collected_at": "2026-12-10T09:22:13Z",
     "collectors": [
-      "arxiv"
+      "arxiv",
+      "openalex"
     ],
     "cost_usd": 0.005815,
     "llm": {
@@ -187,6 +315,6 @@
     }
   },
   "track": "papers",
-  "updated": "2026-12-08",
+  "updated": "2026-12-15",
   "work_key": "arxiv:2612.12361"
 }

@@ -1,0 +1,155 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Maps of land-surface temperature (LST) change are often used to communicate the warming of various areas, from agricultural fields to urban spaces. In this study, we use LST to approximate the extent of surface warming experienced by the local population. To achieve this, we difference summer-median Landsat 5-9 LST composites (2004-2008 and 2022-2026, 30 m) over Hungary and assign each of the 9.6 million residents of the 194,382 blocks of the 2022 census the change at their block centroid. Since sensor changes and clear-sky sampling make absolute differences unreliable, we foreground rank-based statistics. Our findings show that the fastest-warming 10% of the national area holds 0.7% of residents, the fastest-warming quarter 4.0%, and the faster-warming half 23.8% (23.2% of residents aged 65+). Within each of the ten largest cities, the city's own fastest-warming quarter by area holds 1-18% of residents instead of 25%, and the share of residents aged 65+ is lower still in every city. The 131 most extreme warming patches in these cities are mostly peripheral industrial sites and arable land, with 13-23 thousand residents within 500 m of them. Within the same ~1 km$^2$ block, mature tree canopy is about 2$^\\circ$C cooler at the surface than built-up land. A change map is not a targeting map; we outline what an exposure layer would require.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Milan Janosov",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "physics.soc-ph"
+    ],
+    "comment": "13 pages, 6 figures, 1 table. Data and code: https://doi.org/10.5281/zenodo.25244250; interactive map: https://milanjanosov.github.io/hungary-warming-map/",
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.24665v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.24665v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-15",
+    "repository_urls": [],
+    "title": "Where Hungary's land surface warmed most, few people live: Landsat summer surface warming 2004-2026 crossed with census blocks"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-15_2612.24665",
+    "members": [
+      "arxiv:2612.24665"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [],
+    "orgs": [],
+    "people": [],
+    "places": [],
+    "places_status": "unspecified",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-15",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.24665",
+    "doi": "10.48550/arxiv.2612.24665",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-17T01:45:17Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.006461,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2261,
+      "out": 341
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.9651,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.386,
+    "relevance": 0.9651
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "national"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": "2004-2026",
+      "url": null,
+      "value": true
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "The population exposure metrics rely on block centroids and surface temperatures rather than direct air temperature measurements or individual mobility patterns.",
+      "what": "Using 30 m summer-median surface temperature composites from Landsat 5-9 between 2004-2008 and 2022-2026, this study evaluated surface warming across Hungary by linking temperature changes at block centroids to 9.6 million residents in 194,382 census blocks. The 10% of national land area experiencing the most rapid surface warming contains only 0.7% of the population, while the top area-based warming quarter holds just 4.0% of residents. Within the country's ten largest cities, the fastest-warming quarter by area contains between 1% and 18% of residents, with extreme warming localized around suburban industrial zones and agricultural land.",
+      "why": "This work demonstrates that surface warming maps based purely on area severely misrepresent population heat exposure, undercutting the practice of using unweighted temperature change maps to target urban adaptation interventions."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-15",
+  "work_key": "arxiv:2612.24665"
+}

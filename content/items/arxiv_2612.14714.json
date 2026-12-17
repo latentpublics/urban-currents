@@ -64,23 +64,103 @@
         "label": "survey"
       }
     ],
-    "orgs": [],
-    "people": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:03a62bv60",
+        "label": "University of Malta"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-7836-9161",
+        "label": "Mark Bugeja"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0009-0006-3417-7260",
+        "label": "Matthew Kenely"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5153967392",
+        "label": "Matthew Mangion"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-2377-9833",
+        "label": "Dylan Seychell"
+      }
+    ],
     "places": [],
     "places_status": "unspecified",
     "tools": [],
-    "topics": []
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T12128",
+        "is_primary": true,
+        "label": "AI in Service Interactions",
+        "score": 0.9194,
+        "subfield": "1406"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10709",
+        "is_primary": false,
+        "label": "Social Robot Interaction and HRI",
+        "score": 0.018,
+        "subfield": "3207"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10803",
+        "is_primary": false,
+        "label": "Innovative Human-Technology Interaction",
+        "score": 0.0157,
+        "subfield": "1709"
+      }
+    ]
   },
   "first_published": "2026-12-09",
   "graph": {
     "cited_by_count": 0,
-    "referenced_works": [],
-    "related_works": []
+    "referenced_works": [
+      "openalex:W98746697",
+      "openalex:W1607052799",
+      "openalex:W1656810637",
+      "openalex:W2143545365",
+      "openalex:W2159306398",
+      "openalex:W2580712957",
+      "openalex:W2918214187",
+      "openalex:W2921422091",
+      "openalex:W3006615433",
+      "openalex:W3017187355",
+      "openalex:W4200295417",
+      "openalex:W4235809384",
+      "openalex:W4386976083",
+      "openalex:W4402703684",
+      "openalex:W4416205445",
+      "openalex:W7215090044"
+    ],
+    "related_works": [
+      "openalex:W7169586177",
+      "openalex:W7225747648",
+      "openalex:W7124144847",
+      "openalex:W7221042221",
+      "openalex:W4390415405",
+      "openalex:W7169721335",
+      "openalex:W4412531193",
+      "openalex:W7247655998",
+      "openalex:W7160842273",
+      "openalex:W7240560973"
+    ]
   },
   "ids": {
     "arxiv": "2612.14714",
     "doi": "10.48550/arxiv.2612.14714",
-    "openalex": null,
+    "openalex": "W7250234936",
     "pmid": null
   },
   "provenance": {
@@ -88,7 +168,8 @@
     "classifier_version": "clf-v2-2026-08-13",
     "collected_at": "2026-12-11T10:51:53Z",
     "collectors": [
-      "arxiv"
+      "arxiv",
+      "openalex"
     ],
     "cost_usd": 0.005377,
     "llm": {
@@ -176,6 +257,6 @@
     }
   },
   "track": "papers",
-  "updated": "2026-12-09",
+  "updated": "2026-12-16",
   "work_key": "arxiv:2612.14714"
 }

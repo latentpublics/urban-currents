@@ -1,0 +1,173 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Research on the segregation of immigrants in the US focuses on where people live, but people spend much of the day elsewhere. We examine whether daily mobility connects immigrant enclaves with native neighborhoods in King County, Washington. From the smartphone locations of about 75,000 residents, November 2018 to January 2019, we measure the connection from one census tract to another by the share of their time that its residents spend there. We compare enclave and native tracts, the top and bottom quartiles by foreign-born share, with network regressions, gravity models, and exposure measures. With distance and commuting held fixed, connections between enclave and native tracts are weaker than within each type, and the difference is statistically significant at the 5% level with 95% intervals that allow for spatial dependence. In point estimates, holding the tracts' racial and ethnic dissimilarity fixed removes a third to all of this difference. These data cannot separate nativity from race: neither the part related to the dissimilarity nor the remainder is statistically significant at the 5% level. Foreign-born residents live in tracts where 28.7% of residents are foreign-born, and native-born residents in tracts where 21.4% are. In the places that their tracts' residents visit away from home, these shares are 26.1% and 24.2%, a gap a quarter as large. In point estimates, this gap is a fifth to a third larger than a gravity benchmark based on distance, population, and jobs predicts, and the excess is statistically significant at the 5% level in the main analysis. The gap is smaller during weekday working hours than in evenings and on weekends. These results describe the residents of tracts, most of whom are native-born, not immigrants and natives as individuals. These data cannot tell whether residents of enclave or of native tracts produce the weaker connections.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Neal Marquez",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Sara Curran",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Adrian Dobra",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "stat.AP"
+    ],
+    "comment": "78 pages, 24 figure",
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.26979v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26979v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-16",
+    "repository_urls": [],
+    "title": "Beyond the immigrant enclave: Activity space segregation between immigrant and native neighborhoods in King County, Washington"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-16_2612.26979",
+    "members": [
+      "arxiv:2612.26979"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [
+      {
+        "confidence": 1.0,
+        "id": "data:census",
+        "label": "census data"
+      }
+    ],
+    "methods": [],
+    "orgs": [],
+    "people": [],
+    "places": [],
+    "places_status": "unspecified",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-16",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.26979",
+    "doi": "10.48550/arxiv.2612.26979",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-18T00:22:51Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.006344,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2303,
+      "out": 321
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.9867,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3947,
+    "relevance": 0.9867
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "single_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "The mobile location data aggregated to the tract level reflects the movement of all residents in an enclave rather than tracking foreign-born and native-born individuals directly.",
+      "what": "Using smartphone location data from roughly 75,000 residents across King County, Washington between November 2018 and January 2019, the study measures census-tract mobility connections based on time spent away from home. Controlling for distance and commuting patterns, spatial network regressions show that connections between immigrant enclaves and native-dominated tracts are significantly weaker than connections within the same tract type. Moving beyond residential locations narrows the exposure gap between foreign-born and native-born residents from 7.3 percentage points to 1.9 percentage points, though this remaining daily exposure gap is still 20% to 33% larger than predicted by a standard gravity model.",
+      "why": "It demonstrates that while daily mobility reduces residential isolation by three-quarters, non-work activity spaces remain significantly segregated by tract nativity status beyond what distance and job availability explain."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-16",
+  "work_key": "arxiv:2612.26979"
+}

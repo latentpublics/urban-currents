@@ -58,23 +58,121 @@
         "label": "machine learning"
       }
     ],
-    "orgs": [],
-    "people": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:0028v3876",
+        "label": "National Chung Cheng University"
+      },
+      {
+        "confidence": null,
+        "id": "ror:00cn92c09",
+        "label": "National Taipei University of Technology"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "openalex:A5168221304",
+        "label": "Huei-Yung Lin"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5001863403",
+        "label": "Cheng-Hsueh Ho"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5091512738",
+        "label": "Chuan-Chi Chang"
+      }
+    ],
     "places": [],
     "places_status": "not_applicable",
     "tools": [],
-    "topics": []
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T10444",
+        "is_primary": true,
+        "label": "Context-Aware Activity Recognition Systems",
+        "score": 0.6938,
+        "subfield": "1707"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10525",
+        "is_primary": false,
+        "label": "Human-Automation Interaction and Safety",
+        "score": 0.0661,
+        "subfield": "3307"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10298",
+        "is_primary": false,
+        "label": "Urban Transport and Accessibility",
+        "score": 0.0396,
+        "subfield": "3313"
+      }
+    ]
   },
   "first_published": "2026-12-10",
   "graph": {
     "cited_by_count": 0,
-    "referenced_works": [],
-    "related_works": []
+    "referenced_works": [
+      "openalex:W1592000861",
+      "openalex:W2117828761",
+      "openalex:W2123424571",
+      "openalex:W2158627410",
+      "openalex:W2194775991",
+      "openalex:W2295598076",
+      "openalex:W2754209466",
+      "openalex:W2768348081",
+      "openalex:W2796356406",
+      "openalex:W2898227265",
+      "openalex:W2911964244",
+      "openalex:W3000732362",
+      "openalex:W3012034104",
+      "openalex:W3162922280",
+      "openalex:W3194773957",
+      "openalex:W3204301277",
+      "openalex:W4225140195",
+      "openalex:W4232714830",
+      "openalex:W4244190327",
+      "openalex:W4281659292",
+      "openalex:W4285066415",
+      "openalex:W4289527123",
+      "openalex:W4292513233",
+      "openalex:W4307397913",
+      "openalex:W4323536505",
+      "openalex:W4387071926",
+      "openalex:W4389390230",
+      "openalex:W4402593096",
+      "openalex:W4404387915",
+      "openalex:W4408890783",
+      "openalex:W7065253621",
+      "openalex:W7160292907",
+      "openalex:W7164053922",
+      "openalex:W7165683921"
+    ],
+    "related_works": [
+      "openalex:W4321193253",
+      "openalex:W3204301277",
+      "openalex:W7164053922",
+      "openalex:W1997436191",
+      "openalex:W2271818248",
+      "openalex:W7052739126",
+      "openalex:W4307397913",
+      "openalex:W4408890783",
+      "openalex:W4310761755",
+      "openalex:W1968232024"
+    ]
   },
   "ids": {
     "arxiv": "2612.16832",
     "doi": "10.48550/arxiv.2612.16832",
-    "openalex": null,
+    "openalex": "W7250358745",
     "pmid": null
   },
   "provenance": {
@@ -82,7 +180,8 @@
     "classifier_version": "clf-v2-2026-08-13",
     "collected_at": "2026-12-12T10:57:46Z",
     "collectors": [
-      "arxiv"
+      "arxiv",
+      "openalex"
     ],
     "cost_usd": 0.004889,
     "llm": {
@@ -170,6 +269,6 @@
     }
   },
   "track": "papers",
-  "updated": "2026-12-10",
+  "updated": "2026-12-17",
   "work_key": "arxiv:2612.16832"
 }

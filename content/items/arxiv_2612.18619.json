@@ -70,7 +70,33 @@
     ],
     "methods": [],
     "orgs": [],
-    "people": [],
+    "people": [
+      {
+        "confidence": null,
+        "id": "openalex:A5168231167",
+        "label": "Duc Trung Hoang"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5159553064",
+        "label": "Gonzalo de León"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-4900-4083",
+        "label": "Dimitrios Papageorgiou"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-6047-7922",
+        "label": "Roberto Galeazzi"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5169088699",
+        "label": "Asmus Skar Christiansen"
+      }
+    ],
     "places": [
       {
         "confidence": 0.9,
@@ -81,18 +107,82 @@
     ],
     "places_status": "resolved",
     "tools": [],
-    "topics": []
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T11606",
+        "is_primary": true,
+        "label": "Infrastructure Maintenance and Monitoring",
+        "score": 0.5996,
+        "subfield": "2205"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T11807",
+        "is_primary": false,
+        "label": "Infrastructure Resilience and Vulnerability Analysis",
+        "score": 0.2524,
+        "subfield": "2205"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10780",
+        "is_primary": false,
+        "label": "Reliability and Maintenance Optimization",
+        "score": 0.1235,
+        "subfield": "2213"
+      }
+    ]
   },
   "first_published": "2026-12-11",
   "graph": {
     "cited_by_count": 0,
-    "referenced_works": [],
-    "related_works": []
+    "referenced_works": [
+      "openalex:W1682091427",
+      "openalex:W1970224963",
+      "openalex:W1984040899",
+      "openalex:W2000182187",
+      "openalex:W2019725509",
+      "openalex:W2020513308",
+      "openalex:W2030446194",
+      "openalex:W2030490025",
+      "openalex:W2053542299",
+      "openalex:W2072248818",
+      "openalex:W2073961180",
+      "openalex:W2097279435",
+      "openalex:W2113188272",
+      "openalex:W2175718272",
+      "openalex:W2293369029",
+      "openalex:W2474954173",
+      "openalex:W2549766072",
+      "openalex:W2562836854",
+      "openalex:W2975677389",
+      "openalex:W2989563212",
+      "openalex:W4213110861",
+      "openalex:W4226194837",
+      "openalex:W4323045962",
+      "openalex:W4383878483",
+      "openalex:W4384501928",
+      "openalex:W4389136306",
+      "openalex:W4416961873"
+    ],
+    "related_works": [
+      "openalex:W2940077805",
+      "openalex:W2885293068",
+      "openalex:W2740752720",
+      "openalex:W7204273915",
+      "openalex:W4392199699",
+      "openalex:W4251470037",
+      "openalex:W1974771634",
+      "openalex:W621792084",
+      "openalex:W2964653467",
+      "openalex:W2189172324"
+    ]
   },
   "ids": {
     "arxiv": "2612.18619",
     "doi": "10.48550/arxiv.2612.18619",
-    "openalex": null,
+    "openalex": "W7251974784",
     "pmid": null
   },
   "provenance": {
@@ -100,7 +190,8 @@
     "classifier_version": "clf-v2-2026-08-13",
     "collected_at": "2026-12-14T09:27:38Z",
     "collectors": [
-      "arxiv"
+      "arxiv",
+      "openalex"
     ],
     "cost_usd": 0.005603,
     "llm": {
@@ -188,6 +279,6 @@
     }
   },
   "track": "papers",
-  "updated": "2026-12-11",
+  "updated": "2026-12-18",
   "work_key": "arxiv:2612.18619"
 }

@@ -1,0 +1,175 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Cities evolve over long periods of time, and can be formed from top-down planning or organic bottom-up growth. With the increasing availability of mapping technologies, there is growing interest in addressing quantitatively the characterisation of urban street-networks, particularly the extent to which a city is highly planned or less. This work explores to what extent cities can be differentiated with varying degrees of regularity (as a proxy for plannedness) by leveraging work from urban planning (walking catchments), network science (graphlet counts) and information theory (entropy). To this end, the work proposes a street-network statistic called 'Walkinghood-entropy', which captures the regularity of street-networks via the frequency of small road-layout configurations at the scale of walkable catchments or walkinghoods. The ability of Walkinghood-Entropy to capture street-network regularity is illustrated via two novel synthetic benchmark models and a novel manually curated dataset of UK and French cities. Furthermore, a comparative analysis against existing metrics is provided. Results show that Walkinghood-Entropy provides a distinct signal to alternative statistics, offering a stronger and complementary characterisation of structural regularity in urban environments.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Andrew Elliott",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Stephen Law",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Luis Ospina-Forero",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "physics.soc-ph",
+      "stat.AP",
+      "stat.ME"
+    ],
+    "comment": "45 pages, 10 figures, 10 tables",
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.28438v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28438v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-17",
+    "repository_urls": [],
+    "title": "Walkinghood-Entropy"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-17_2612.28438",
+    "members": [
+      "arxiv:2612.28438"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [
+      {
+        "confidence": 1.0,
+        "id": "data:street-network",
+        "label": "street network data"
+      }
+    ],
+    "methods": [],
+    "orgs": [],
+    "people": [],
+    "places": [],
+    "places_status": "unspecified",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-17",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.28438",
+    "doi": "10.48550/arxiv.2612.28438",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-19T00:15:17Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.004907,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 1951,
+      "out": 220
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.994,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3976,
+    "relevance": 0.994
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "national"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": null,
+      "what": "This study introduces Walkinghood-Entropy, a structural statistic for street networks that quantifies urban regularity by counting local graphlet configurations within walkable catchments. The metric's ability to differentiate between planned and organic street layouts was tested using two synthetic network models alongside a curated real-world dataset of UK and French cities.",
+      "why": "It provides a scale-conscious metric that measures structural order at the pedestrian neighborhood level, delivering a complementary signal that existing street-network metrics fail to capture."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-17",
+  "work_key": "arxiv:2612.28438"
+}

@@ -62,8 +62,35 @@
         "label": "dimensionality reduction"
       }
     ],
-    "orgs": [],
-    "people": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:02sc3r913",
+        "label": "Griffith University"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "openalex:A5169060372",
+        "label": "Carol H. M. Wong"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0003-0382-952X",
+        "label": "Henry Y. T. Ngan"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5111714815",
+        "label": "N.H.C. Yung"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0001-6718-7584",
+        "label": "Alan Wee‐Chung Liew"
+      }
+    ],
     "places": [
       {
         "confidence": 0.9,
@@ -74,18 +101,84 @@
     ],
     "places_status": "resolved",
     "tools": [],
-    "topics": []
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T11512",
+        "is_primary": true,
+        "label": "Anomaly Detection Techniques and Applications",
+        "score": 0.9805,
+        "subfield": "1702"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T11106",
+        "is_primary": false,
+        "label": "Data Management and Algorithms",
+        "score": 0.0063,
+        "subfield": "1710"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T11344",
+        "is_primary": false,
+        "label": "Traffic Prediction and Management Techniques",
+        "score": 0.0045,
+        "subfield": "3313"
+      }
+    ]
   },
   "first_published": "2026-12-12",
   "graph": {
     "cited_by_count": 0,
-    "referenced_works": [],
-    "related_works": []
+    "referenced_works": [
+      "openalex:W572368116",
+      "openalex:W843551813",
+      "openalex:W1535259719",
+      "openalex:W1548161163",
+      "openalex:W1571935154",
+      "openalex:W1584412742",
+      "openalex:W1673227882",
+      "openalex:W1835936502",
+      "openalex:W1974476933",
+      "openalex:W1980453015",
+      "openalex:W1984401581",
+      "openalex:W1995443851",
+      "openalex:W2010254953",
+      "openalex:W2034851609",
+      "openalex:W2035227821",
+      "openalex:W2049500727",
+      "openalex:W2061240327",
+      "openalex:W2065567387",
+      "openalex:W2098166986",
+      "openalex:W2108511252",
+      "openalex:W2110784166",
+      "openalex:W2140413822",
+      "openalex:W2148610006",
+      "openalex:W2520998691",
+      "openalex:W2562495149",
+      "openalex:W2580695889",
+      "openalex:W2963536745",
+      "openalex:W4254182148",
+      "openalex:W7099285560"
+    ],
+    "related_works": [
+      "openalex:W1984401581",
+      "openalex:W1548161163",
+      "openalex:W3193809312",
+      "openalex:W2963536745",
+      "openalex:W1980453015",
+      "openalex:W2580695889",
+      "openalex:W2615783694",
+      "openalex:W6889874092",
+      "openalex:W2945683996",
+      "openalex:W2102176141"
+    ]
   },
   "ids": {
     "arxiv": "2612.19978",
     "doi": "10.48550/arxiv.2612.19978",
-    "openalex": null,
+    "openalex": "W7252308173",
     "pmid": null
   },
   "provenance": {
@@ -93,7 +186,8 @@
     "classifier_version": "clf-v2-2026-08-13",
     "collected_at": "2026-12-15T15:21:18Z",
     "collectors": [
-      "arxiv"
+      "arxiv",
+      "openalex"
     ],
     "cost_usd": 0.006209,
     "llm": {
@@ -181,6 +275,6 @@
     }
   },
   "track": "papers",
-  "updated": "2026-12-12",
+  "updated": "2026-12-19",
   "work_key": "arxiv:2612.19978"
 }

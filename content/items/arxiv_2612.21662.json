@@ -51,7 +51,18 @@
     ],
     "methods": [],
     "orgs": [],
-    "people": [],
+    "people": [
+      {
+        "confidence": null,
+        "id": "openalex:A5148587219",
+        "label": "Hanbo Zhang"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5169317171",
+        "label": "Bo Yang"
+      }
+    ],
     "places": [
       {
         "confidence": 0.9,
@@ -80,18 +91,93 @@
     ],
     "places_status": "resolved",
     "tools": [],
-    "topics": []
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T10298",
+        "is_primary": true,
+        "label": "Urban Transport and Accessibility",
+        "score": 0.9883,
+        "subfield": "3313"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T11980",
+        "is_primary": false,
+        "label": "Human Mobility and Location-Based Analysis",
+        "score": 0.0053,
+        "subfield": "3313"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10698",
+        "is_primary": false,
+        "label": "Transportation Planning and Optimization",
+        "score": 0.0026,
+        "subfield": "3313"
+      }
+    ]
   },
   "first_published": "2026-12-14",
   "graph": {
     "cited_by_count": 0,
-    "referenced_works": [],
-    "related_works": []
+    "referenced_works": [
+      "openalex:W2897789340",
+      "openalex:W2915145711",
+      "openalex:W2962786467",
+      "openalex:W3035816530",
+      "openalex:W3121772369",
+      "openalex:W3123777455",
+      "openalex:W3137268251",
+      "openalex:W3168249332",
+      "openalex:W3173227391",
+      "openalex:W4213137820",
+      "openalex:W4282972444",
+      "openalex:W4285085695",
+      "openalex:W4309624880",
+      "openalex:W4383652576",
+      "openalex:W4385576834",
+      "openalex:W4386331043",
+      "openalex:W4388817571",
+      "openalex:W4390880621",
+      "openalex:W4392769740",
+      "openalex:W4394727339",
+      "openalex:W4395444333",
+      "openalex:W4399039951",
+      "openalex:W4401066004",
+      "openalex:W4407763935",
+      "openalex:W4409358275",
+      "openalex:W4411043242",
+      "openalex:W4411476302",
+      "openalex:W4411964961",
+      "openalex:W4413944976",
+      "openalex:W7118067938",
+      "openalex:W7128774740",
+      "openalex:W7160051522",
+      "openalex:W7163340446",
+      "openalex:W7165380057",
+      "openalex:W7169834410",
+      "openalex:W7171947836",
+      "openalex:W7220401863",
+      "openalex:W7223554928"
+    ],
+    "related_works": [
+      "openalex:W2958840775",
+      "openalex:W4387047646",
+      "openalex:W6960226669",
+      "openalex:W4377087205",
+      "openalex:W2998649388",
+      "openalex:W4312086519",
+      "openalex:W4413733796",
+      "openalex:W4403589250",
+      "openalex:W4405902425",
+      "openalex:W4200075601"
+    ]
   },
   "ids": {
     "arxiv": "2612.21662",
     "doi": "10.48550/arxiv.2612.21662",
-    "openalex": null,
+    "openalex": "W7252488439",
     "pmid": null
   },
   "provenance": {
@@ -99,7 +185,8 @@
     "classifier_version": "clf-v2-2026-08-13",
     "collected_at": "2026-12-16T09:32:00Z",
     "collectors": [
-      "arxiv"
+      "arxiv",
+      "openalex"
     ],
     "cost_usd": 0.005563,
     "llm": {
@@ -187,6 +274,6 @@
     }
   },
   "track": "papers",
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "work_key": "arxiv:2612.21662"
 }

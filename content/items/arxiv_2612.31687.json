@@ -1,0 +1,182 @@
+{
+  "badges": [
+    "data",
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Point-of-interest (POI) data from location-based platforms are widely used to study cities but typically describe amenities rather than their cultural meanings. Scenes Theory provides a sociologically grounded framework for representing places through fifteen cultural dimensions, yet large-scale longitudinal implementations remain limited. We release annual Scenes profiles for all 50 U.S. states and the District of Columbia from 2015 to 2021. Previously established Yelp-based Scenes scores are transferred to 4.9 million Google Places venues through semantic mapping, and 658.6 million reviews are used to estimate venue activity periods. Venue-level Scenes vectors are aggregated into H3 cells at resolutions 6, 7, and 8, ZIP Code Tabulation Areas, and Census tracts. Each geography-year record includes fifteen Scenes dimensions plus venue and category counts. The release also provides the Google Places category-to-Scenes mapping, processing code, and a synthetic sample. Technical validation assesses geographic coverage, temporal stability, spatial-resolution sensitivity, and sensitivity to the choice of embedding model.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Gustavo H. Santos",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Daniel Silver",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Terry Clark",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Thiago H. Silva",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "cs.CY",
+      "cs.DB"
+    ],
+    "comment": null,
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.31687v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31687v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-18",
+    "repository_urls": [],
+    "title": "Spatiotemporal cultural scenes indicators for the United States from Google Places data"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-20_2612.31687",
+    "members": [
+      "arxiv:2612.31687"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [],
+    "orgs": [],
+    "people": [],
+    "places": [
+      {
+        "confidence": 0.9,
+        "id": "wikidata:Q30",
+        "label": "United States",
+        "role": "study_area"
+      }
+    ],
+    "places_status": "resolved",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-18",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.31687",
+    "doi": "10.48550/arxiv.2612.31687",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-22T02:37:42Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.005674,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 1953,
+      "out": 305
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.4,
+      "novelty": 0.0,
+      "relevance": 0.9631,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.4652,
+    "relevance": 0.9631
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": true
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "national"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": "2015 to 2021",
+      "url": null,
+      "value": true
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": null,
+      "what": "The authors created a spatiotemporal dataset of cultural scenes indicators across all 50 U.S. states and Washington, D.C. covering 2015 to 2021. They mapped established Yelp-based Scenes Theory profiles to 4.9 million Google Places venues using semantic embeddings, used 658.6 million reviews to trace venue activity over time, and aggregated venue-level vectors across 15 cultural dimensions to H3 spatial grid cells (resolutions 6–8), ZIP Code Tabulation Areas, and Census tracts.",
+      "why": "It scales Scenes Theory from static, cross-sectional snapshots into a standardized longitudinal dataset, allowing researchers to track neighborhood-level cultural shifts over time nationwide."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-18",
+  "work_key": "arxiv:2612.31687"
+}

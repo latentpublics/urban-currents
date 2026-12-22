@@ -1,0 +1,181 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "In this paper, we present a new open source adaptation of the eqasim pipeline for Switzerland, enabling the generation of a synthetic population and corresponding travel demand, its integration with MATSim, and subsequent calibration procedures to ensure a multi criteria goodness of fit. Building on an earlier implementation, we introduce several major improvements across all stages of the pipeline, including the incorporation of new data sources, enhanced modeling approaches, improved accuracy, forecasting capabilities, and automated calibration. In subsequent steps, the developed methodology will be applied to build region specific agent based transport models for Switzerland in collaboration with cantonal authorities, public transport operators, and cities, thereby directly linking state of the art methods with practical planning needs.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Abdelkader Dib",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Aurore Sallard",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Milos Balac",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "cs.MA",
+      "cs.CE",
+      "cs.CY"
+    ],
+    "comment": "26th Swiss Transport Research Conference (STRC 2026), Ascona, Switzerland, May 2026",
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.29648v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29648v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-17",
+    "repository_urls": [],
+    "title": "Agent-based transport model of Switzerland: A fully automated pipeline based on eqasim and MATSim"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-20_2612.29648",
+    "members": [
+      "arxiv:2612.29648"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [
+      {
+        "confidence": 1.0,
+        "id": "method:agent-based-model",
+        "label": "agent-based model"
+      }
+    ],
+    "orgs": [],
+    "people": [],
+    "places": [],
+    "places_status": "unspecified",
+    "tools": [
+      {
+        "confidence": 1.0,
+        "id": "github:matsim-org/matsim-libs",
+        "label": "MATSim"
+      }
+    ],
+    "topics": []
+  },
+  "first_published": "2026-12-17",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.29648",
+    "doi": "10.48550/arxiv.2612.29648",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-22T02:37:42Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.004702,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 1797,
+      "out": 223
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.9558,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3823,
+    "relevance": 0.9558
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "national"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": null,
+      "what": "This study introduces an updated, fully automated open-source pipeline adapting eqasim and MATSim to generate synthetic populations and travel demand for Switzerland. The workflow integrates new data sources, refined modeling methods, automated multi-criteria calibration, and forecasting features to build agent-based transport models.",
+      "why": "It streamlines the creation and calibration of national agent-based transport models, bridging open-source research tooling directly with regional planning workflows for cantons, cities, and transit agencies."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-17",
+  "work_key": "arxiv:2612.29648"
+}

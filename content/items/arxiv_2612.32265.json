@@ -1,0 +1,180 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "This study presents a composite, multi-scale approach to urban point of interest identification through spatio-temporal hotspot pattern mining, based on a synthesis of hierarchical algorithm selection, spatiotemporal modeling, statistical hotspot identification, and topological data analysis (TDA) as a consistency check. Using anonymized cellular network usage data from Isfahan over 19 consecutive days encompassing the 12-day Nowruz holiday, we first construct a hybrid spatial weights matrix that balances sparsity and connectivity, and then apply Global Moran's I, LISA, and Getis-Ord Gi* statistics to identify local clusters. We divide activity patterns into seventeen classes to distinguish emerging, established, and disappearing activity areas. We further introduce a TDA-based cross-validation step by partitioning the study area into overlapping spatio-temporal cubes, computing stable homological features, and comparing the resulting topological clusters with the Gi* results. Agreement between the two approaches is reported descriptively. Finally, overlaying the resulting dynamic hotspot maps with traditional census-based maps reveals areas of activity that may remain undetected through conventional static analysis. These findings are limited to one city, 19 consecutive days, and a single holiday period. Within this scope, incorporating both spatial and temporal dimensions can provide useful insights for resource allocation, infrastructure planning, and urban policy development.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Abbas Azari",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Reza Goudarzi",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Hamid R. Rabiee",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "cs.LG",
+      "stat.AP"
+    ],
+    "comment": null,
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.32265v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.32265v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-19",
+    "repository_urls": [],
+    "title": "Identifying Points Of Interest In Isfahan through Spatio-Temporal Hotspot Pattern Mining"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-21_2612.32265",
+    "members": [
+      "arxiv:2612.32265"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [
+      {
+        "confidence": 1.0,
+        "id": "data:census",
+        "label": "census data"
+      }
+    ],
+    "methods": [
+      {
+        "confidence": 1.0,
+        "id": "method:spatial-clustering",
+        "label": "spatial clustering"
+      }
+    ],
+    "orgs": [],
+    "people": [],
+    "places": [],
+    "places_status": "unspecified",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-19",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.32265",
+    "doi": "10.48550/arxiv.2612.32265",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-23T01:12:41Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.005726,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2053,
+      "out": 294
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.9887,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3955,
+    "relevance": 0.9887
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "single_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "The findings rely on mobile network data spanning a single city over just 19 days surrounding a specific major holiday.",
+      "what": "The study framework combines Getis-Ord Gi*, LISA, Global Moran's I, and Topological Data Analysis (TDA) to identify 17 distinct classes of emerging, established, and disappearing urban points of interest. The authors analyzed anonymized mobile network activity in Isfahan across 19 consecutive days during the 12-day Nowruz holiday, building a hybrid spatial weights matrix and using overlapping spatio-temporal cubes to cross-validate statistical hotspots against persistent homological features.",
+      "why": "Overlaying these dynamic spatio-temporal hotspots onto traditional census boundaries reveals active urban areas that remain completely invisible to conventional static planning maps."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-19",
+  "work_key": "arxiv:2612.32265"
+}

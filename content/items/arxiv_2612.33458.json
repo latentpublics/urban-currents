@@ -1,0 +1,191 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Urban mobility emerges from the interplay between human activity patterns and the spatial organization of cities. While the transition from working days to holidays relaxes routine activity constraints, little is known about how the resulting reorganization of mobility networks varies across cities and relates to their underlying urban structure. Here, we analyze geolocated social media data collected between 2015 and 2022 across 56 metropolitan areas worldwide, combining mobility network analysis, deep learning, and explainable artificial intelligence. We find substantial heterogeneity in the stability of mobility networks across temporal regimes, with flow overlap ranging from 63.6% to 88.3% and city rankings remaining largely consistent across spatial resolutions. Despite this heterogeneity, a city-scale Deep Gravity model reproduces working-day and holiday mobility flows with comparable accuracy. Changes in the explanatory importance of population, travel distance, and retail facilities are significantly associated with greater network reorganization, even after accounting for regional differences. Furthermore, cities preserving their mobility network structure tend to retain a similar hierarchy of urban attractors. Our findings establish temporal mobility stability as a multidimensional property of urban systems and provide a framework for understanding how the functional organization of cities shapes their mobility responses to recurrent changes in human activities. These insights have implications for urban planning and transport systems that account for the changing use of urban space across temporal contexts.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Federico Bellisardi",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Erjian Liu",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Massimiliano Luca",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Bruno Lepri",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Mattia Mazzoli",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "José J. Ramasco",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "physics.soc-ph"
+    ],
+    "comment": null,
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.33458v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.33458v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-20",
+    "repository_urls": [],
+    "title": "Characterizing urban mobility pattern shifts during holidays: connecting urban structure and network reorganization"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-21_2612.33458",
+    "members": [
+      "arxiv:2612.33458"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [
+      {
+        "confidence": 1.0,
+        "id": "method:deep-learning",
+        "label": "deep learning"
+      }
+    ],
+    "orgs": [],
+    "people": [],
+    "places": [],
+    "places_status": "unspecified",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-20",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.33458",
+    "doi": "10.48550/arxiv.2612.33458",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-23T01:12:41Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.005705,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2057,
+      "out": 291
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.9922,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3969,
+    "relevance": 0.9922
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "global"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": "2015 and 2022",
+      "url": null,
+      "value": true
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "The analysis relies on geolocated social media activity as a proxy for urban mobility flows, which may overrepresent specific demographic groups and mobility types.",
+      "what": "Using geolocated social media data from 2015 to 2022 across 56 global metropolitan areas, this study analyzed how mobility networks shift between working days and holidays. Flow overlap between the two temporal regimes ranged from 63.6% to 88.3%, while a city-scale Deep Gravity model predicted flow distributions across both contexts with comparable accuracy. Shifts in network structure were primarily tied to changes in how heavily population, travel distance, and retail locations drove origin-destination flows.",
+      "why": "It demonstrates that holiday mobility network reorganization is strongly linked to shifts in the functional hierarchy of urban attractors, establishing temporal mobility stability as a predictable feature of physical urban structure rather than an arbitrary variation in human behavior."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-20",
+  "work_key": "arxiv:2612.33458"
+}

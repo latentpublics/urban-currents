@@ -63,23 +63,135 @@
         "label": "gradient boosting"
       }
     ],
-    "orgs": [],
-    "people": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:01hhf7w52",
+        "label": "Indian Institute of Technology Indore"
+      },
+      {
+        "confidence": null,
+        "id": "ror:05h9q1g27",
+        "label": "Texas State University"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "orcid:0009-0003-7979-4607",
+        "label": "Sumit S. Shevtekar"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0003-3519-600X",
+        "label": "Chandresh Kumar Maurya"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-6930-4606",
+        "label": "Gourab Sil"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5169497864",
+        "label": "Subasish Das"
+      }
+    ],
     "places": [],
     "places_status": "not_applicable",
     "tools": [],
-    "topics": []
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T10370",
+        "is_primary": true,
+        "label": "Traffic and Road Safety",
+        "score": 0.999,
+        "subfield": "2213"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10525",
+        "is_primary": false,
+        "label": "Human-Automation Interaction and Safety",
+        "score": 0.0002,
+        "subfield": "3307"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10524",
+        "is_primary": false,
+        "label": "Traffic control and management",
+        "score": 0.0001,
+        "subfield": "2207"
+      }
+    ]
   },
   "first_published": "2026-12-16",
   "graph": {
     "cited_by_count": 0,
-    "referenced_works": [],
-    "related_works": []
+    "referenced_works": [
+      "openalex:W1900533012",
+      "openalex:W1987971958",
+      "openalex:W1994231679",
+      "openalex:W2012868696",
+      "openalex:W2163128056",
+      "openalex:W2164777277",
+      "openalex:W2371915244",
+      "openalex:W2532629823",
+      "openalex:W2562836854",
+      "openalex:W2607306082",
+      "openalex:W2900065625",
+      "openalex:W2939334764",
+      "openalex:W2943848335",
+      "openalex:W2969305541",
+      "openalex:W2997352570",
+      "openalex:W3027711958",
+      "openalex:W3088861163",
+      "openalex:W3116544037",
+      "openalex:W3170302048",
+      "openalex:W3204540388",
+      "openalex:W3214996070",
+      "openalex:W4220957759",
+      "openalex:W4225164725",
+      "openalex:W4254988089",
+      "openalex:W4286382577",
+      "openalex:W4293038485",
+      "openalex:W4385791159",
+      "openalex:W4388809189",
+      "openalex:W4389309929",
+      "openalex:W4389489380",
+      "openalex:W4396671327",
+      "openalex:W4399939387",
+      "openalex:W4399969588",
+      "openalex:W4401026180",
+      "openalex:W4404933210",
+      "openalex:W4406356813",
+      "openalex:W4406421532",
+      "openalex:W4407177389",
+      "openalex:W4412701117",
+      "openalex:W4415242755",
+      "openalex:W7124767071",
+      "openalex:W7140570755",
+      "openalex:W7212250772"
+    ],
+    "related_works": [
+      "openalex:W7212250772",
+      "openalex:W4383506356",
+      "openalex:W4376278725",
+      "openalex:W4403076532",
+      "openalex:W4395011347",
+      "openalex:W7225819688",
+      "openalex:W7220228154",
+      "openalex:W4402747314",
+      "openalex:W7119156372",
+      "openalex:W2912923646"
+    ]
   },
   "ids": {
     "arxiv": "2612.26288",
     "doi": "10.48550/arxiv.2612.26288",
-    "openalex": null,
+    "openalex": "W7252713487",
     "pmid": null
   },
   "provenance": {
@@ -87,7 +199,8 @@
     "classifier_version": "clf-v2-2026-08-13",
     "collected_at": "2026-12-18T00:22:51Z",
     "collectors": [
-      "arxiv"
+      "arxiv",
+      "openalex"
     ],
     "cost_usd": 0.006322,
     "llm": {
@@ -175,6 +288,6 @@
     }
   },
   "track": "papers",
-  "updated": "2026-12-16",
+  "updated": "2026-12-23",
   "work_key": "arxiv:2612.26288"
 }

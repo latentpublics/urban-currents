@@ -4,13 +4,23 @@
     "abstract": null,
     "authors": [
       {
-        "institutions": [],
+        "institutions": [
+          {
+            "name": "Southeast University",
+            "ror": "04ct4d772"
+          }
+        ],
         "name": "Yuchen Hu",
         "openalex": "A5101908623",
         "orcid": "https://orcid.org/0009-0009-7953-5588"
       },
       {
-        "institutions": [],
+        "institutions": [
+          {
+            "name": "Southeast University",
+            "ror": "04ct4d772"
+          }
+        ],
         "name": "Jian Chen",
         "openalex": "A5170292023",
         "orcid": null
@@ -31,7 +41,7 @@
     "title": "Free transit and cleaner air: evidence from two rounds of short-term fare-free public transport policies"
   },
   "cluster": {
-    "cluster_id": "clu_2026-12-21_10.1016/j.tra.20",
+    "cluster_id": "clu_2026-12-22_10.1016/j.tra.20",
     "members": [
       "doi:10.1016/j.tra.2026.105427"
     ],
@@ -40,7 +50,13 @@
   "entities": {
     "data": [],
     "methods": [],
-    "orgs": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:04ct4d772",
+        "label": "Southeast University"
+      }
+    ],
     "people": [
       {
         "confidence": null,
@@ -59,26 +75,26 @@
     "topics": [
       {
         "confidence": null,
-        "id": "openalex:T10698",
+        "id": "openalex:T10190",
         "is_primary": true,
+        "label": "Air Quality and Health Impacts",
+        "score": 0.3276,
+        "subfield": "2307"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T13148",
+        "is_primary": false,
+        "label": "Environmental and Air Quality Management",
+        "score": 0.2419,
+        "subfield": "2305"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10698",
+        "is_primary": false,
         "label": "Transportation Planning and Optimization",
-        "score": 0.8374,
-        "subfield": "3313"
-      },
-      {
-        "confidence": null,
-        "id": "openalex:T10298",
-        "is_primary": false,
-        "label": "Urban Transport and Accessibility",
-        "score": 0.1265,
-        "subfield": "3313"
-      },
-      {
-        "confidence": null,
-        "id": "openalex:T11942",
-        "is_primary": false,
-        "label": "Transportation and Mobility Innovations",
-        "score": 0.0121,
+        "score": 0.1887,
         "subfield": "3313"
       }
     ]
@@ -150,7 +166,7 @@
   "provenance": {
     "abstract_source": "none",
     "classifier_version": "whitelist-membership",
-    "collected_at": "2026-12-23T01:12:58Z",
+    "collected_at": "2026-12-24T01:22:06Z",
     "collectors": [
       "openalex"
     ],
@@ -197,6 +213,6 @@
     "en": null
   },
   "track": "papers",
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "work_key": "doi:10.1016/j.tra.2026.105427"
 }

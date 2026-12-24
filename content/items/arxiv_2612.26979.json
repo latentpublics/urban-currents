@@ -57,22 +57,157 @@
     ],
     "methods": [],
     "orgs": [],
-    "people": [],
+    "people": [
+      {
+        "confidence": null,
+        "id": "orcid:0000-0001-5542-4052",
+        "label": "Neal Marquez"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5142629113",
+        "label": "Sara Curran"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0001-7793-2197",
+        "label": "Adrian Dobra"
+      }
+    ],
     "places": [],
     "places_status": "unspecified",
     "tools": [],
-    "topics": []
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T11645",
+        "is_primary": true,
+        "label": "Urban, Neighborhood, and Segregation Studies",
+        "score": 0.9951,
+        "subfield": "3312"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T11980",
+        "is_primary": false,
+        "label": "Human Mobility and Location-Based Analysis",
+        "score": 0.0013,
+        "subfield": "3313"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10349",
+        "is_primary": false,
+        "label": "Migration and Labor Dynamics",
+        "score": 0.0011,
+        "subfield": "3312"
+      }
+    ]
   },
   "first_published": "2026-12-16",
   "graph": {
     "cited_by_count": 0,
-    "referenced_works": [],
-    "related_works": []
+    "referenced_works": [
+      "openalex:W100464260",
+      "openalex:W363897535",
+      "openalex:W1549853756",
+      "openalex:W1578330309",
+      "openalex:W1639814325",
+      "openalex:W1720642134",
+      "openalex:W1908790208",
+      "openalex:W1971837565",
+      "openalex:W1980163764",
+      "openalex:W1981229090",
+      "openalex:W1993173565",
+      "openalex:W1995945562",
+      "openalex:W1996013650",
+      "openalex:W2004014822",
+      "openalex:W2021051873",
+      "openalex:W2029575648",
+      "openalex:W2058527851",
+      "openalex:W2076922992",
+      "openalex:W2084647237",
+      "openalex:W2089980666",
+      "openalex:W2100130392",
+      "openalex:W2107318672",
+      "openalex:W2110568458",
+      "openalex:W2111325267",
+      "openalex:W2115240023",
+      "openalex:W2117796844",
+      "openalex:W2125705164",
+      "openalex:W2128385390",
+      "openalex:W2134291350",
+      "openalex:W2135221753",
+      "openalex:W2137527466",
+      "openalex:W2141079209",
+      "openalex:W2148929755",
+      "openalex:W2149860264",
+      "openalex:W2150515277",
+      "openalex:W2152977846",
+      "openalex:W2158930226",
+      "openalex:W2159200188",
+      "openalex:W2161015791",
+      "openalex:W2173631609",
+      "openalex:W2175559507",
+      "openalex:W2185464530",
+      "openalex:W2465940576",
+      "openalex:W2566484386",
+      "openalex:W2587814772",
+      "openalex:W2587978825",
+      "openalex:W2604743936",
+      "openalex:W2614409875",
+      "openalex:W2786358356",
+      "openalex:W2813703984",
+      "openalex:W2887089210",
+      "openalex:W2894874063",
+      "openalex:W2907760633",
+      "openalex:W2908045944",
+      "openalex:W2915256901",
+      "openalex:W2940962964",
+      "openalex:W2964060167",
+      "openalex:W3000141105",
+      "openalex:W3000588497",
+      "openalex:W3016288971",
+      "openalex:W3016628571",
+      "openalex:W3101729298",
+      "openalex:W3122207004",
+      "openalex:W3124617454",
+      "openalex:W3125777506",
+      "openalex:W3128811877",
+      "openalex:W3186027345",
+      "openalex:W3214435327",
+      "openalex:W3217050862",
+      "openalex:W4206497839",
+      "openalex:W4211177544",
+      "openalex:W4237581886",
+      "openalex:W4241590268",
+      "openalex:W4242461319",
+      "openalex:W4389132373",
+      "openalex:W4391019486",
+      "openalex:W4403128292",
+      "openalex:W4413330378",
+      "openalex:W7083203073",
+      "openalex:W7115588270",
+      "openalex:W7131088110",
+      "openalex:W7250710190"
+    ],
+    "related_works": [
+      "openalex:W2073149403",
+      "openalex:W4413330378",
+      "openalex:W3160291139",
+      "openalex:W4398782037",
+      "openalex:W4311156266",
+      "openalex:W4400274019",
+      "openalex:W2169784231",
+      "openalex:W1981229090",
+      "openalex:W2315057215",
+      "openalex:W3122207004"
+    ]
   },
   "ids": {
     "arxiv": "2612.26979",
     "doi": "10.48550/arxiv.2612.26979",
-    "openalex": null,
+    "openalex": "W7252746275",
     "pmid": null
   },
   "provenance": {
@@ -80,7 +215,8 @@
     "classifier_version": "clf-v2-2026-08-13",
     "collected_at": "2026-12-18T00:22:51Z",
     "collectors": [
-      "arxiv"
+      "arxiv",
+      "openalex"
     ],
     "cost_usd": 0.006344,
     "llm": {
@@ -168,6 +304,6 @@
     }
   },
   "track": "papers",
-  "updated": "2026-12-16",
+  "updated": "2026-12-23",
   "work_key": "arxiv:2612.26979"
 }

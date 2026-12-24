@@ -4,19 +4,34 @@
     "abstract": null,
     "authors": [
       {
-        "institutions": [],
+        "institutions": [
+          {
+            "name": "Wuhan University",
+            "ror": "033vjfk17"
+          }
+        ],
         "name": "Wenrui Wang",
         "openalex": "A5159508080",
         "orcid": "https://orcid.org/0009-0005-7970-6392"
       },
       {
-        "institutions": [],
+        "institutions": [
+          {
+            "name": "Yunnan Investment Group (China)",
+            "ror": "04zh2hd39"
+          }
+        ],
         "name": "Wenshu Li",
         "openalex": "A5086655207",
         "orcid": "https://orcid.org/0000-0001-8612-7907"
       },
       {
-        "institutions": [],
+        "institutions": [
+          {
+            "name": "Wuhan University",
+            "ror": "033vjfk17"
+          }
+        ],
         "name": "Yang Wang",
         "openalex": "A5170221681",
         "orcid": null
@@ -37,7 +52,7 @@
     "title": "Interpreting block-level urban resilience through flood-disrupted road network performance: Insights from an explainable graph-learning framework"
   },
   "cluster": {
-    "cluster_id": "clu_2026-12-21_10.1016/j.apgeog",
+    "cluster_id": "clu_2026-12-22_10.1016/j.apgeog",
     "members": [
       "doi:10.1016/j.apgeog.2026.104290"
     ],
@@ -46,7 +61,18 @@
   "entities": {
     "data": [],
     "methods": [],
-    "orgs": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:033vjfk17",
+        "label": "Wuhan University"
+      },
+      {
+        "confidence": null,
+        "id": "ror:04zh2hd39",
+        "label": "Yunnan Investment Group (China)"
+      }
+    ],
     "people": [
       {
         "confidence": null,
@@ -73,24 +99,24 @@
         "id": "openalex:T11807",
         "is_primary": true,
         "label": "Infrastructure Resilience and Vulnerability Analysis",
-        "score": 0.9429,
+        "score": 0.9712,
         "subfield": "2205"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10930",
+        "is_primary": false,
+        "label": "Flood Risk Assessment and Management",
+        "score": 0.0097,
+        "subfield": "2306"
       },
       {
         "confidence": null,
         "id": "openalex:T10747",
         "is_primary": false,
         "label": "Disaster Management and Resilience",
-        "score": 0.0135,
+        "score": 0.0094,
         "subfield": "3312"
-      },
-      {
-        "confidence": null,
-        "id": "openalex:T12325",
-        "is_primary": false,
-        "label": "Urban Design and Spatial Analysis",
-        "score": 0.012,
-        "subfield": "3322"
       }
     ]
   },
@@ -205,7 +231,7 @@
   "provenance": {
     "abstract_source": "none",
     "classifier_version": "whitelist-membership",
-    "collected_at": "2026-12-23T01:12:58Z",
+    "collected_at": "2026-12-24T01:22:06Z",
     "collectors": [
       "openalex"
     ],
@@ -252,6 +278,6 @@
     "en": null
   },
   "track": "papers",
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "work_key": "doi:10.1016/j.apgeog.2026.104290"
 }

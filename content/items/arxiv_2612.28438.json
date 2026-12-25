@@ -58,23 +58,144 @@
       }
     ],
     "methods": [],
-    "orgs": [],
-    "people": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:00vtgdb53",
+        "label": "University of Glasgow"
+      },
+      {
+        "confidence": null,
+        "id": "ror:00t33hh48",
+        "label": "Chinese University of Hong Kong"
+      },
+      {
+        "confidence": null,
+        "id": "ror:027m9bs27",
+        "label": "University of Manchester"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-4536-5244",
+        "label": "Andrew J. Elliott"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5169551102",
+        "label": "Stephen Law"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5169540295",
+        "label": "Luis Ospina-Forero"
+      }
+    ],
     "places": [],
     "places_status": "unspecified",
     "tools": [],
-    "topics": []
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T12325",
+        "is_primary": true,
+        "label": "Urban Design and Spatial Analysis",
+        "score": 1.0,
+        "subfield": "3322"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10064",
+        "is_primary": false,
+        "label": "Complex Network Analysis Techniques",
+        "score": 0.0,
+        "subfield": "3109"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10298",
+        "is_primary": false,
+        "label": "Urban Transport and Accessibility",
+        "score": 0.0,
+        "subfield": "3313"
+      }
+    ]
   },
   "first_published": "2026-12-17",
   "graph": {
     "cited_by_count": 0,
-    "referenced_works": [],
-    "related_works": []
+    "referenced_works": [
+      "openalex:W199492265",
+      "openalex:W1492723894",
+      "openalex:W1503549511",
+      "openalex:W1559753648",
+      "openalex:W1579767335",
+      "openalex:W1973573843",
+      "openalex:W1973630995",
+      "openalex:W1976668093",
+      "openalex:W1977108564",
+      "openalex:W1989742356",
+      "openalex:W2027656247",
+      "openalex:W2045737401",
+      "openalex:W2051684769",
+      "openalex:W2070862194",
+      "openalex:W2076922992",
+      "openalex:W2099685405",
+      "openalex:W2101834443",
+      "openalex:W2104812688",
+      "openalex:W2105411649",
+      "openalex:W2117218739",
+      "openalex:W2119616510",
+      "openalex:W2126116380",
+      "openalex:W2144512297",
+      "openalex:W2152058154",
+      "openalex:W2153154621",
+      "openalex:W2153624566",
+      "openalex:W2154841725",
+      "openalex:W2157312249",
+      "openalex:W2165098926",
+      "openalex:W2172061885",
+      "openalex:W2209833278",
+      "openalex:W2397094273",
+      "openalex:W2414070612",
+      "openalex:W2503647350",
+      "openalex:W2549766072",
+      "openalex:W2613959248",
+      "openalex:W2777437364",
+      "openalex:W2802190448",
+      "openalex:W2885593706",
+      "openalex:W2887229641",
+      "openalex:W2888699885",
+      "openalex:W3087067468",
+      "openalex:W3092340249",
+      "openalex:W4220700859",
+      "openalex:W4242716210",
+      "openalex:W4280625179",
+      "openalex:W4288101107",
+      "openalex:W4293550067",
+      "openalex:W4409957802",
+      "openalex:W6995738368",
+      "openalex:W7034502526",
+      "openalex:W7043575974"
+    ],
+    "related_works": [
+      "openalex:W2885593706",
+      "openalex:W1989742356",
+      "openalex:W3016198052",
+      "openalex:W815338131",
+      "openalex:W7052794126",
+      "openalex:W2958334988",
+      "openalex:W6885176651",
+      "openalex:W6885132889",
+      "openalex:W2090060115",
+      "openalex:W2767381433"
+    ]
   },
   "ids": {
     "arxiv": "2612.28438",
     "doi": "10.48550/arxiv.2612.28438",
-    "openalex": null,
+    "openalex": "W7252831764",
     "pmid": null
   },
   "provenance": {
@@ -82,7 +203,8 @@
     "classifier_version": "clf-v2-2026-08-13",
     "collected_at": "2026-12-19T00:15:17Z",
     "collectors": [
-      "arxiv"
+      "arxiv",
+      "openalex"
     ],
     "cost_usd": 0.004907,
     "llm": {
@@ -170,6 +292,6 @@
     }
   },
   "track": "papers",
-  "updated": "2026-12-17",
+  "updated": "2026-12-24",
   "work_key": "arxiv:2612.28438"
 }

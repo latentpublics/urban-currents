@@ -1,0 +1,179 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Many Global South cities rely on AI-derived population data for planning when census information is outdated or spatially coarse. These datasets differ in how they allocate people, which may affect planning decisions, particularly in Lebanon, where no census has been conducted since 1932. This chapter uses public transport accessibility levels (PTAL) and AI-derived population data to assess how dataset choice affects the estimated share of residents in the least- and best-served areas. First, PTAL values are calculated for Beirut's formal bus network on a 100 m grid. Second, four AI-derived population datasets, namely WorldPop 2020 (unconstrained), WorldPop 2025 (constrained), Meta's High Resolution Settlement Layer (HRSL) 2020 and the Global Human Settlement Population Grid (GHS-POP) 2020, are allocated to the same grid. Third, comparisons are conducted at two levels: (i) cell-level agreement, measured using pairwise Jaccard similarity for the most populated cells across different thresholds and (ii) neighbourhood-level comparisons of population shares in varying numbers of the least- and best-served neighbourhoods, ranked by their mean Access Index. At the cell level, spatial agreement is limited, although Meta HRSL and GHS-POP exhibit the highest Jaccard similarity at every threshold examined. At the neighbourhood level, estimated population shares differ less across datasets in the best-served neighbourhoods (Amlieh, Qobayat and Hôtel Dieu) than in the least-served (Horch, Tariq El-Jdideh and Mar Elias). Despite these differences, neighbourhood-level population patterns are more consistent across datasets. Cell-level planning decisions should therefore be checked against multiple datasets or local evidence.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "N. Sari Aslam",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "N. Tzivanakis",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "A. Agarwal",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "M. T. Kurbucz",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "C. Zhong",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "stat.AP"
+    ],
+    "comment": "10 pages, 5 figures, 2 tables",
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.41367v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41367v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-24",
+    "repository_urls": [],
+    "title": "Public Transport Accessibility Levels (PTAL) in Beirut and the Implications of Using Different AI-Derived Population Datasets"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-24_2612.41367",
+    "members": [
+      "arxiv:2612.41367"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [],
+    "orgs": [],
+    "people": [],
+    "places": [],
+    "places_status": "unspecified",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-24",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.41367",
+    "doi": "10.48550/arxiv.2612.41367",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-26T01:03:20Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.0068,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2259,
+      "out": 379
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.9881,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3952,
+    "relevance": 0.9881
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "single_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": "since 1932",
+      "url": null,
+      "value": true
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "The analysis is restricted to Beirut's formal bus network, excluding informal transit systems that carry a significant share of commuters in the city.",
+      "what": "This study evaluated public transport accessibility levels (PTAL) across Beirut's formal bus network on a 100 m grid using four AI-derived population datasets: WorldPop 2020 unconstrained, WorldPop 2025 constrained, Meta's HRSL 2020, and GHS-POP 2020. The spatial distribution of populations varied significantly across datasets at the grid-cell level, though Meta HRSL and GHS-POP demonstrated the highest pairwise Jaccard similarity. Estimates of local population shares proved more stable across datasets in high-accessibility neighborhoods like Amlieh, Qobayat, and Hôtel Dieu than in poorly served areas such as Horch, Tariq El-Jdideh, and Mar Elias.",
+      "why": "It shows that cell-level urban accessibility metrics in census-poor environments are highly sensitive to the choice of AI-derived population data, undercutting single-dataset spatial targeting for transport interventions."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-24",
+  "work_key": "arxiv:2612.41367"
+}

@@ -1,0 +1,194 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Bus agencies may know the endpoints of single-transfer journeys yet have few observations of where passengers change buses. We use origin-transfer-destination (OTD) coordinates to align journeys from other cities by bearing and pool second boarding locations conditional on origin--destination (OD) distance. A geographic model uses the same endpoints to learn how the spatial distribution varies with bearing. Alignment lowers expected log loss precisely when the saving in approximation and transfer error exceeds the information that bearing retains about aligned locations at a given distance. We reserved 1,294,233 of 3,942,562 journeys for evaluation, using two cities to predict the third in turn. Alignment reduced mean log loss by 0.091 nats per journey in Xi'an (China), 0.644 in Santiago (Chile) and 0.263 in Salvador (Brazil). The gains remained positive when the geographic model weighted mixture components by angular similarity. Even at equal discrepancies in bearing moments, the gain depended on which bearings became more frequent. When OD distance doubled at a fixed bearing, the fitted mean perpendicular distance from the second boarding to the OD line rose by 24--29%. At equal training sample sizes, alignment narrowed the loss gap between training elsewhere and locally. Calibrating the aligned forecast with 25 local journeys raised mean loss in all three cities. With 500 journeys it lowered loss in all 50 draws per city. Interactive figures show how gains from alignment and calibration vary with local sample size. The initial forecast lets agencies estimate second boardings near interchanges and assess the value of local revisions.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Yue Liu",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Yu Li",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Yajuan Deng",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Guohua Liang",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "cs.ET",
+      "physics.soc-ph",
+      "stat.ME"
+    ],
+    "comment": null,
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.40609v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40609v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-24",
+    "repository_urls": [],
+    "title": "When does aligning journeys by bearing improve cross-city prediction of bus transfer locations?"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-24_2612.40609",
+    "members": [
+      "arxiv:2612.40609"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [
+      {
+        "confidence": 1.0,
+        "id": "data:smart-card",
+        "label": "smart card data"
+      }
+    ],
+    "methods": [],
+    "orgs": [],
+    "people": [],
+    "places": [
+      {
+        "confidence": 0.9,
+        "id": "wikidata:Q2887",
+        "label": "Santiago",
+        "role": "study_area"
+      },
+      {
+        "confidence": 0.9,
+        "id": "wikidata:Q148",
+        "label": "China",
+        "role": "study_area"
+      }
+    ],
+    "places_status": "resolved",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-24",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.40609",
+    "doi": "10.48550/arxiv.2612.40609",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-26T01:03:20Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.005993,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2189,
+      "out": 301
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.9621,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3848,
+    "relevance": 0.9621
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "multi_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": null,
+      "what": "The study evaluated an origin-transfer-destination coordinate alignment method that standardizes travel journeys by bearing to predict bus transfer locations across cities. Evaluated on 1,294,233 reserved journeys across Xi'an, Santiago, and Salvador, cross-city alignment reduced mean log loss by 0.091, 0.644, and 0.263 nats per journey, respectively. Local calibration worsened prediction accuracy when using only 25 local journey observations, but consistently improved forecasts once local samples reached 500 journeys.",
+      "why": "Transit agencies lacking local transfer data can now accurately estimate interchange locations by transferring models from other cities, provided they possess simple origin-destination endpoints."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-24",
+  "work_key": "arxiv:2612.40609"
+}

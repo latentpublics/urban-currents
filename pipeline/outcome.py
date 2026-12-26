@@ -554,10 +554,34 @@ def silent_by_date() -> dict[str, list[str]]:
     per page would be 84 walks of the same directory for a fact that fits in a
     dict.
     """
-    return {
-        row["date"]: [source_label(s) for s in (row.get("silent_sources") or [])]
-        for row in all_logs()
-    }
+    return {row["date"]: _silent_labels(row) for row in all_logs()}
+
+
+def failed_by_date() -> dict[str, list[str]]:
+    """Every logged day's failed sources, as display labels (issue #2).
+
+    `silent_by_date`'s twin, for the other reason a source is missing."""
+    return {row["date"]: _failed_labels(row) for row in all_logs()}
+
+
+def _failed_labels(row: dict) -> list[str]:
+    return [source_label(s) for s in (row.get("failed_sources") or [])]
+
+
+def _silent_labels(row: dict) -> list[str]:
+    """The row's silent sources, minus any it also records as failed.
+
+    ★ **Failure wins (issue #2).** From 1L until issue #2 reached production a
+    failed source was written into both fields, and those rows are never
+    rewritten. Reading the fields independently would print *"answered and
+    returned nothing"* and *"did not answer us"* about one source on one page.
+    Resolved here, where every reader-facing surface gets its answer, rather
+    than in each renderer.
+    """
+    failed = row.get("failed_sources") or []
+    return [
+        source_label(s) for s in (row.get("silent_sources") or []) if s not in failed
+    ]
 
 
 def silent_for(d: date, table: Optional[dict[str, list[str]]] = None) -> list[str]:
@@ -581,13 +605,28 @@ def silent_for(d: date, table: Optional[dict[str, list[str]]] = None) -> list[st
     a backfill reads one. Those days already say `filled in later`, which is
     the honest mark for "nobody was watching"; adding a second mark that could
     only ever be blank would say less, not more.
+
+    A source the row also records as failed is not here: see `_silent_labels`.
     """
     if table is not None:
         return list(table.get(str(d), []))
     row = load_log(d)
-    if not row:
-        return []
-    return [source_label(s) for s in (row.get("silent_sources") or [])]
+    return _silent_labels(row) if row else []
+
+
+def failed_for(d: date, table: Optional[dict[str, list[str]]] = None) -> list[str]:
+    """Which sources failed every request on `d` (issue #2).
+
+    The same rule as `silent_for` in every respect — derived from the run log,
+    one answer for the single page and the whole-site build — about the other
+    fact. An empty list means "no failure recorded": rows from before 1L have
+    no such field, and 2026-09-07, 09-12 and 09-13 stay silence because nothing
+    on disk can say otherwise.
+    """
+    if table is not None:
+        return list(table.get(str(d), []))
+    row = load_log(d)
+    return _failed_labels(row) if row else []
 
 
 def silent_streak(source: str, upto: date, limit: int = 60) -> int:
@@ -642,12 +681,11 @@ def failed_streak(source: str, upto: date, limit: int = 60) -> int:
 #
 # `content/runs_log/2026-10-06.json` is the proof that `UNSEEN_BOTH` is a real
 # state and not a defensive branch: `collect.arxiv` is in `silent_sources` and
-# in `failed_sources` on that row. It is there because `silent_sources()`
-# checks `stages`, and L0 froze the stage at OK however badly a source failed,
-# so the check can never exclude anything. That is a defect in
-# `silent_sources()` and it is **not fixed here** — the fix needs display
-# wording that has not been decided. What is fixed here is that the alert no
-# longer depends on which of the two fields a day happens to land in.
+# in `failed_sources` on that row. It is there because `silent_sources()` used
+# to check only `stages`, and L0 froze the stage at OK however badly a source
+# failed. Issue #2 fixed that for rows written since; the older rows keep both
+# marks and are not rewritten, so the state stays reachable. The alert does not
+# depend on which of the two fields a day happens to land in.
 UNSEEN_SILENT = "silent"
 UNSEEN_FAILED = "failed"
 UNSEEN_BOTH = "both"

@@ -27,9 +27,11 @@
       exists to stop half a scope being presented as the whole one, and it was
       doing that in the verdict while the page undid it two lines later. So a
       silent source's clause is dropped rather than shown as zero: we did query
-      those categories, and what we cannot claim is that they contributed. -#}
+      those categories, and what we cannot claim is that they contributed.
+      A source that failed outright loses its clause too (issue #2): there we
+      did not even get an answer. -#}
   <p class="uc-scanmeta">
-    {% if 'arXiv' not in silent %}{{ scan_meta.arxiv_categories }} arXiv categories<span class="uc-scanmeta__sep">·</span>
+    {% if 'arXiv' not in absent_names %}{{ scan_meta.arxiv_categories }} arXiv categories<span class="uc-scanmeta__sep">·</span>
     {% endif %}
     {{ scan_meta.journals }} journals<span class="uc-scanmeta__sep">·</span>
     {{ scan_meta.candidates_scanned }} candidates —
@@ -42,15 +44,14 @@
   {#- And it says so in words, including what it does **not** mean. The mark
       stands beside `not seen`, `filled in later` and `no headline`: lowercase,
       short, and followed by one sentence that keeps a reader from reading it
-      as a retraction of the papers below. -#}
-  {% if silent %}
+      as a retraction of the papers below. One mark, two possible sentences —
+      silent or failed — written once in `preview.absence_notes`. -#}
+  {% if absent %}
   <p class="uc-silent">
-    {% for name in silent %}<span class="uc-chip uc-chip--silent">no {{ name }}</span>{% if not loop.last %} {% endif %}{% endfor %}
-    <span class="uc-silent__note">
-      {{ silent | join(' and ') }} answered and returned nothing this day, so this
-      issue covers the rest. The papers below are real — what is missing is the
-      other half of the scope, not the reading.
-    </span>
+    {%- for note in absent %}
+    {% for name in note.names %}<span class="uc-chip uc-chip--silent">no {{ name }}</span>{% if not loop.last %} {% endif %}{% endfor %}
+    <span class="uc-silent__note">{{ note.text }}</span>
+    {%- endfor %}
   </p>
   {% endif %}
 

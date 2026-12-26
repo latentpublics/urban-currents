@@ -62,13 +62,21 @@ def render_text(
     items: Iterable[Item],
     unreadable: Iterable[Item] = (),
     silent: list[str] | None = None,
+    failed: list[str] | None = None,
 ) -> str:
-    from .preview import build_card, build_synthesis, build_unreadable_row
+    from ..outcome import failed_for, silent_for
+    from .preview import (
+        absence_notes,
+        build_card,
+        build_synthesis,
+        build_unreadable_row,
+    )
 
     if silent is None:
-        from ..outcome import silent_for
-
         silent = silent_for(issue.date)
+    if failed is None:
+        failed = failed_for(issue.date)
+    absent = absence_notes(silent, failed)
     by_key = {it.work_key: it for it in items}
     ordered = [by_key[k] for k in issue.items if k in by_key]
     ordered.sort(
@@ -85,10 +93,10 @@ def render_text(
 
     scan = issue.scan_meta
     # ★ Only what answered (1E, A). Same rule as the HTML: a source that
-    # returned nothing does not get to contribute a number to the scope
-    # sentence. See `preview.html.j2`.
+    # returned nothing, or never answered, does not get to contribute a number
+    # to the scope sentence. See `preview.html.j2`.
     out.append(_wrap(
-        ("" if "arXiv" in silent else f"{scan.arxiv_categories} arXiv categories, ")
+        ("" if any("arXiv" in note["names"] for note in absent) else f"{scan.arxiv_categories} arXiv categories, ")
         + f"{scan.journals} journals, "
         f"{scan.candidates_scanned} candidates — {issue.published_count} worth "
         f"your time"
@@ -96,13 +104,9 @@ def render_text(
            if scan.unreadable_count else "")
     ))
     out.append("")
-    if silent:
-        out.append(_wrap(
-            f"no {', no '.join(silent)} — {' and '.join(silent)} answered and "
-            f"returned nothing this day, so this issue covers the rest. The "
-            f"papers below are real; what is missing is the other half of the "
-            f"scope, not the reading."
-        ))
+    # The page's own sentences, one paragraph per reason (issue #2).
+    for note in absent:
+        out.append(_wrap(f"no {', no '.join(note['names'])} — {note['text']}"))
         out.append("")
 
     # Derived, not read from the file (0Z, Z1): `quiet_day` on disk means "no

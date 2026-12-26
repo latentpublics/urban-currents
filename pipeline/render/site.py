@@ -131,7 +131,7 @@ def archive_rows(
     caught the half-empty scope in the verdict layer and nothing carried it to
     the screen. Like `withheld`, it is additive and never the row's kind.
     """
-    from ..outcome import NOT_PUBLISHED, all_logs, silent_by_date
+    from ..outcome import NOT_PUBLISHED, all_logs, failed_by_date, silent_by_date
 
     issues = load_issues() if issues is None else issues
     items = item_index() if items is None else items
@@ -140,6 +140,8 @@ def archive_rows(
     # run log for every date at once — see `outcome.silent_for` for why the
     # run log rather than the issue file, and for what an empty list means.
     silent = silent_by_date()
+    # Days every request to a source failed (issue #2). Beside it, never merged.
+    failed = failed_by_date()
 
     # Dates whose live run reached `not_published`, with the reason it gave.
     # Most backfilled dates have no run log at all — the pipeline was not
@@ -217,6 +219,9 @@ def archive_rows(
             # `runs_log.silent_sources`. Empty here still means "no mark", never
             # "both sources answered": see `outcome.silent_for`.
             "silent": silent.get(str(issue.date), []),
+            # The other reason a source is missing (issue #2). A source is in
+            # one of these two lists, never both: `outcome._silent_labels`.
+            "failed": failed.get(str(issue.date), []),
         })
 
     published_dates = {r["date"] for r in rows}
@@ -244,6 +249,7 @@ def archive_rows(
             # its own `reason`. Saying it twice, in two vocabularies, would
             # make one of them look like a second finding.
             "silent": [],
+            "failed": [],
         })
 
     # Recency is **additive**, not a fifth state (0Z, Z2). published / quiet /
@@ -438,7 +444,9 @@ def spark_bars(rows: list[dict], today: Optional[str] = None) -> list[dict]:
             kind, note = "published", f"{r['published']} items"
         if r.get("unranked"):
             note += ", no headline"
-        for name in r.get("silent") or []:
+        # The same mark for either reason (issue #2): the bar says which source
+        # is missing, the issue page says why.
+        for name in (r.get("failed") or []) + (r.get("silent") or []):
             note += f", no {name}"
         if r.get("recent"):
             note += "; more may follow"
@@ -785,7 +793,7 @@ def build_issue_pages(out_dir: Optional[Path] = None) -> list[Path]:
     component to keep in step with it.
     """
     from .. import synthesis
-    from ..outcome import silent_by_date
+    from ..outcome import failed_by_date, silent_by_date
     from .preview import render_issue
 
     items = item_index()
@@ -811,6 +819,7 @@ def build_issue_pages(out_dir: Optional[Path] = None) -> list[Path]:
     # ★ And the same shape for the silent sources (1E, A): one walk of
     # `content/runs_log/` for every page, rather than one per page.
     silent = silent_by_date()
+    failed = failed_by_date()
     # The same issue the home page leads with, so `Latest` cannot point at a
     # different day from the one the front page shows (0Z, Z4).
     lead = latest_issue(issues)
@@ -823,6 +832,7 @@ def build_issue_pages(out_dir: Optional[Path] = None) -> list[Path]:
             unreadable,
             tag_shift=shifts.get(issue.date),
             silent_table=silent,
+            failed_table=failed,
             shoulders=shoulders.get(issue.date),
             firsts=firsts.get(issue.date),
         )
@@ -1425,11 +1435,21 @@ API_FIELDS = (
                        "The issue was still published: the papers in it are "
                        "real, and withholding them would trade a partial day "
                        "for none. What is missing is the other half of the "
-                       "scope. Empty on a normal day, and empty on a day with "
-                       "no issue, where `withheld` carries the reason instead."),
+                       "scope. **A source that failed is never here** — it is "
+                       "in `failed_sources`. Empty on a normal day, and empty "
+                       "on a day with no issue, where `withheld` carries the "
+                       "reason instead."),
+    ("failed_sources", "★ Sources we promise to read that did not answer us on "
+                       "this day: every request failed, so we cannot say what "
+                       "they had. Same names and the same rules as "
+                       "`silent_sources`, and a source is in at most one of the "
+                       "two. The distinction was not recorded before "
+                       "2026-09-15, so an earlier failure may be listed as "
+                       "silence."),
     ("counts.arxiv_categories", "How many arXiv categories the run was "
                                 "configured to query. It does **not** say that "
-                                "arXiv answered — `silent_sources` says that, "
+                                "arXiv answered — `silent_sources` and "
+                                "`failed_sources` say that, "
                                 "and on 2026-09-07 this field reads 7 while "
                                 "arXiv contributed nothing."),
     ("counts.unreadable", "Papers we could see existed and could not read, "

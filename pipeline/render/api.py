@@ -134,6 +134,10 @@ def _issue_json(
         # field that says whether the query returned anything, not a first
         # field that quietly changes meaning.
         "silent_sources": list(row.get("silent") or []),
+        # ★ Sources whose every request failed (issue #2). A second field for
+        # the reason given above: without it, days leaving `silent_sources`
+        # would narrow that field's meaning with nothing to say so.
+        "failed_sources": list(row.get("failed") or []),
         "counts": {
             # ★ One definition, shared with the archive row, the home stat rail
             # and the issue page (1D). It counts what the issue published, not
@@ -142,8 +146,8 @@ def _issue_json(
             "published": issue.published_count,
             "candidates_scanned": scan.candidates_scanned,
             # How many categories the run was set to query. It says nothing
-            # about whether arXiv answered — `silent_sources` says that, and
-            # the field documentation says so too.
+            # about whether arXiv answered — `silent_sources` and
+            # `failed_sources` say that, and the field documentation says so too.
             "arxiv_categories": scan.arxiv_categories,
             "journals": scan.journals,
             # Papers we could see existed and could not read. The one blind
@@ -224,7 +228,7 @@ def build_api(out_dir: Optional[Path] = None) -> list[Path]:
                 k: body[k]
                 for k in (
                     "date", "url", "state", "backfilled", "withheld", "recent",
-                    "silent_sources",
+                    "silent_sources", "failed_sources",
                 )
             }
             | {"published": body["counts"]["published"], "headline": body["headline"]["line"]}
@@ -246,6 +250,7 @@ def build_api(out_dir: Optional[Path] = None) -> list[Path]:
                 # A day with no issue already carries its reason in `withheld`.
                 # Empty here rather than repeating it in a second vocabulary.
                 "silent_sources": [],
+                "failed_sources": [],
                 "published": 0,
                 "headline": None,
             })

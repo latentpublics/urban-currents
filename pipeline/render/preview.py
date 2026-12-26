@@ -595,6 +595,39 @@ def card_order(item: Item, headline_key: Optional[str]) -> tuple:
     )
 
 
+def absence_notes(silent: Iterable[str], failed: Iterable[str]) -> list[dict]:
+    """Why a promised source is missing from this issue: one entry per reason.
+
+    ★ The one home of the wording (issue #2), used by the page and by the
+    plain-text edition, so the two cannot describe a day differently. The mark
+    (`no arXiv`) is the same for both reasons; only the opening clause differs,
+    because *"answered and returned nothing"* is a claim about the source and on
+    a day every request failed we have no standing to make it.
+
+    Two reasons on one day are two sentences. Joined into one, each source
+    would borrow the other's reason. A source named in both lists has failed:
+    `outcome` already resolves that for recorded rows, and it is repeated here
+    for a caller that passes the lists itself.
+    """
+    failed = list(failed)
+    silent = [name for name in silent if name not in failed]
+    return [
+        {
+            "names": names,
+            "text": (
+                f"{' and '.join(names)} {clause} this day, so this issue covers "
+                f"the rest. The papers below are real — what is missing is the "
+                f"other half of the scope, not the reading."
+            ),
+        }
+        for names, clause in (
+            (failed, "did not answer us"),
+            (silent, "answered and returned nothing"),
+        )
+        if names
+    ]
+
+
 def render_issue(
     issue: Issue,
     items: Iterable[Item],
@@ -602,6 +635,8 @@ def render_issue(
     tag_shift: dict | None = None,
     silent: list[str] | None = None,
     silent_table: dict[str, list[str]] | None = None,
+    failed: list[str] | None = None,
+    failed_table: dict[str, list[str]] | None = None,
     shoulders: dict | None = None,
     firsts: dict | None = None,
 ) -> str:
@@ -622,11 +657,17 @@ def render_issue(
     build cannot disagree about a day. Nothing reads it from the issue file,
     because no issue file has it and giving it one would create the second home
     that D318 refused.
-    """
-    if silent is None:
-        from ..outcome import silent_for
 
+    `failed` and `failed_table` are the sources whose every request failed
+    (issue #2), by the same three ways in, ending at `outcome.failed_for`.
+    """
+    from ..outcome import failed_for, silent_for
+
+    if silent is None:
         silent = silent_for(issue.date, silent_table)
+    if failed is None:
+        failed = failed_for(issue.date, failed_table)
+    absent = absence_notes(silent, failed)
     by_key = {it.work_key: it for it in items}
     ordered = [by_key[k] for k in issue.items if k in by_key]
     ordered.sort(key=lambda it: card_order(it, issue.headline.work_key))
@@ -638,7 +679,8 @@ def render_issue(
         # ★ Derived, not `scan_meta.items_published` (1D). See
         # `Issue.published_count`.
         published_count=issue.published_count,
-        silent=silent,
+        absent=absent,
+        absent_names=[name for note in absent for name in note["names"]],
         cards=[build_card(it) for it in ordered],
         synthesis=build_synthesis(
             issue, ordered, tag_shift=tag_shift, shoulders=shoulders, firsts=firsts
@@ -683,13 +725,14 @@ def write_email(
     out_path: Path,
     unreadable: Iterable[Item] = (),
     silent: list[str] | None = None,
+    failed: list[str] | None = None,
 ) -> Path:
     """The email edition, derived from the same render — never a second template."""
     from .inline import to_email
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(
-        to_email(render_issue(issue, items, unreadable, silent=silent)),
+        to_email(render_issue(issue, items, unreadable, silent=silent, failed=failed)),
         encoding="utf-8",
         newline="\n",
     )
@@ -702,10 +745,11 @@ def write_preview(
     out_path: Path,
     unreadable: Iterable[Item] = (),
     silent: list[str] | None = None,
+    failed: list[str] | None = None,
 ) -> Path:
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(
-        render_issue(issue, items, unreadable, silent=silent),
+        render_issue(issue, items, unreadable, silent=silent, failed=failed),
         encoding="utf-8",
         newline="\n",
     )

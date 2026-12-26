@@ -1089,6 +1089,19 @@ def _silent_for_preview(run: Run, issue) -> Optional[list[str]]:
     return [source_label(s) for s in silent_sources(run, window_days)]
 
 
+def _failed_for_preview(run: Run) -> Optional[list[str]]:
+    """Which sources failed every request, for the same preview (issue #2).
+
+    `_silent_for_preview`'s twin, under the same condition and for the same
+    reason: the row does not exist yet, so a run that collected reports what it
+    measured and anything else lets the renderer look the date up."""
+    from .outcome import failed_sources, source_label
+
+    if run.metrics.stages.get("collect") not in ("OK", "EMPTY"):
+        return None
+    return [source_label(s) for s in failed_sources(run)]
+
+
 def stage_preview(run: Run, d: date):
     issue = store.load_issue(d)
     if issue is None:
@@ -1098,8 +1111,10 @@ def stage_preview(run: Run, d: date):
         it for it in (store.load_item(k) for k in issue.unreadable) if it is not None
     ]
     silent = _silent_for_preview(run, issue)
+    failed = _failed_for_preview(run)
     out = write_preview(
-        issue, items, run.dir / "preview.html", unreadable=unreadable, silent=silent
+        issue, items, run.dir / "preview.html", unreadable=unreadable,
+        silent=silent, failed=failed,
     )
     # The email edition, from the same render. Written beside the preview so
     # the two can never be produced from different inputs, and so a diff
@@ -1107,7 +1122,8 @@ def stage_preview(run: Run, d: date):
     from .render.preview import email_subject, write_email
 
     write_email(
-        issue, items, run.dir / "email.html", unreadable=unreadable, silent=silent
+        issue, items, run.dir / "email.html", unreadable=unreadable,
+        silent=silent, failed=failed,
     )
     run.metrics.timing.setdefault("email_subject", 0.0)
     setattr(run.metrics, "email_subject", email_subject(issue))

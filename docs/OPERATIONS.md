@@ -661,6 +661,27 @@ failed, whatever `silent_sources` says.** From 1Q on, a failed source is in
 > count it. The wording a reader should see, and whether failure should mail,
 > are open decisions; until they are made, read `failed_sources` in the row.
 
+**Both decisions in that box have since been made.** Failure does mail: the
+third-day mail counts silent and failed days together (issue #1). And the
+reader is told which of the two it was (issue #2). The `no arXiv` mark and the
+shortened scan line appear on both kinds of day; the sentence after the mark is
+what differs, on the issue page, in the email and in the plain text alike:
+
+| the day | what the page says |
+|---|---|
+| silent | *"arXiv **answered and returned nothing** this day, so this issue covers the rest. …"* |
+| failed | *"arXiv **did not answer us** this day, so this issue covers the rest. …"* |
+
+Two sources missing for different reasons get a sentence each. The archive
+bar's label says `no arXiv` for either. The API carries `failed_sources` beside
+`silent_sources`, and a source is in at most one of them.
+
+**On a row that has a source in both fields, the display says failed and only
+failed.** Those rows are 2026-09-17..27 and 10-06, and also 10-13, 10-19, 11-20
+and 12-02: the double entry continued until this fix reached production, so
+later rows may carry it too. None of them is rewritten. 2026-09-07, 09-12 and
+09-13 predate `failed_sources` and are still shown as silence.
+
 Three causes look identical from here and the alert says so rather than
 guessing: the source is down, our query stopped matching, or the window we ask
 for sits inside the source's indexing lag. `uc run --date <day> --dry-run`

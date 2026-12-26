@@ -1,0 +1,156 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Rural households in Nigeria depend on communal water points that fail often and are monitored rarely, yet planners lack estimates for each Local Government Area (LGA). We build a reproducible screening pipeline that combines the WPDx-Plus water point registry with WorldPop population grids, GRID3 settlement extents and CHIRPS rainfall. An XGBoost classifier trained on 86,685 points of known status estimates the probability that each point was functional when its status was recorded, with point age and rainfall aligned to that date. Most records after 2015 have an unknown status that the registry's cleaned label codes as non-functional, and we treat them as unknown. Under spatial block cross-validation the classifier reached an AUC of 0.747 (mean 0.722 with each state held out). Expected functional points per LGA are the sum of point probabilities, which we tested against ordinary kriging. We rank the 580 rural and peri-urban LGAs that meet a minimum record-count threshold of ten mapped points by a nominal capacity ratio, shown with an empirical residual range and the age of its records, and list 34 LGAs below the threshold for verification. The median ratio was 0.085. A low ratio may reflect incomplete mapping, sources outside the registry or a real shortage, and the analysis cannot distinguish these. Of the 53,015 points recorded as functional, 52,933 are labelled \"Functional, not in use\", all from one contributor. Water was recorded as present at almost all of them, but whether they were used could not be confirmed, so the rankings depend on how the label is read: when these points are counted as unavailable, only 12 of the 60 priority LGAs remain among the 60 lowest. Using only the dominant 2015 survey round, the spatial block AUC was 0.742. The outputs are screening indicators, not measures of access.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Rafiu Adekoya Badekale",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "cs.CY",
+      "cs.LG"
+    ],
+    "comment": "25 pages, 14 figures, 14 tables",
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2611.35761v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.35761v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-11-26",
+    "repository_urls": [],
+    "title": "Screening Communal Water Point Functionality and Nominal Capacity in Rural Nigeria: A Geospatial Machine Learning Approach Using an Open Water Point Registry"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-11-29_2611.35761",
+    "members": [
+      "arxiv:2611.35761"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [],
+    "orgs": [],
+    "people": [],
+    "places": [],
+    "places_status": "unspecified",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-11-26",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2611.35761",
+    "doi": "10.48550/arxiv.2611.35761",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-01T09:49:20Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.006722,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2363,
+      "out": 353
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.9196,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3678,
+    "relevance": 0.9196
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "national"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": "86,685 points",
+      "url": null,
+      "value": true
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "Rankings are highly sensitive to database data quality issues: reclassifying 52,933 points marked under a ambiguous 'Functional, not in use' label shifts 48 out of 60 top-priority LGAs out of the lowest rank tier.",
+      "what": "This study developed a geospatial machine learning pipeline combining the WPDx-Plus water point registry with WorldPop grid data, GRID3 settlement extents, and CHIRPS rainfall to estimate water point functionality across rural Nigeria. An XGBoost classifier trained on 86,685 points achieved a spatial block cross-validation AUC of 0.747, allowing the authors to rank 580 rural and peri-urban Local Government Areas (LGAs) by their nominal water capacity ratio. The median capacity ratio across evaluated LGAs was 0.085.",
+      "why": "It replaces sparse, localized field audits with an open, reproducible screening tool that allows planners to prioritize underserved administrative units across Nigeria."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-11-26",
+  "work_key": "arxiv:2611.35761"
+}

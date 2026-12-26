@@ -1,0 +1,346 @@
+{
+  "badges": [
+    "code",
+    "data",
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Understanding mobility dynamics and the effects of urban transportation management policies requires examining how individual travel decisions, traffic conditions, and policy interventions influence one another over time. We present AgenticMobility, an open-source experimental platform for studying how mobility AI agents and other AI agents interact, adapt through repeated experience, and collectively shape mobility outcomes. Persistent agents retain identities and relevant states across rounds, with explicit interfaces defining information access, admissible actions, and decision schedules; linked records trace decisions, execution, and feedback. In the current implementation, large language model (LLM) agents act as travelers choosing routes and departure times and as a manager periodically adjusting link charges within MATSim. A preliminary demonstration spans 100 simulated days in each of five configurations, with one run per configuration and a shared simulation seed. In the joint traveler--manager run, all 1,179,300 finalized target decisions satisfied action constraints; execution checks verified implementation of accepted choices and preservation of personal memories across days. Trajectories show stable route choices alongside departure-time adjustments and differences between controlled-trip and population-wide outcomes. The platform supports experiments on individual adaptation, collective outcomes, and management interventions by varying information access, retained experience, and management feedback. Source code is available at https://github.com/Agentic-City-Research/Agentic-Mobility",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Jiaheng Xiao",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Jiangtao Han",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Jiachen Wang",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Honghai Li",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Lijun Sun",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Kay Axhausen",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Chang Liu",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Zhengbing He",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "cs.MA",
+      "cs.AI",
+      "physics.soc-ph"
+    ],
+    "comment": null,
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2611.01918v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.01918v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-11-01",
+    "repository_urls": [],
+    "title": "AgenticMobility: An Open-Source Platform for Multi-AI-Agent Mobility Dynamics"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-11-03_2611.01918",
+    "members": [
+      "arxiv:2611.01918"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [
+      {
+        "confidence": 1.0,
+        "id": "method:agent-based-model",
+        "label": "agent-based model"
+      }
+    ],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:03y4dt428",
+        "label": "University of Nottingham Ningbo China"
+      },
+      {
+        "confidence": null,
+        "id": "ror:012tb2g32",
+        "label": "Tianjin University"
+      },
+      {
+        "confidence": null,
+        "id": "ror:037b1pp87",
+        "label": "Beijing University of Technology"
+      },
+      {
+        "confidence": null,
+        "id": "ror:031wq1t38",
+        "label": "Ministry of Transport"
+      },
+      {
+        "confidence": null,
+        "id": "ror:0335kqk33",
+        "label": "Research Institute of Highway"
+      },
+      {
+        "confidence": null,
+        "id": "ror:01pxwe438",
+        "label": "McGill University"
+      },
+      {
+        "confidence": null,
+        "id": "ror:05a28rw58",
+        "label": "ETH Zurich"
+      },
+      {
+        "confidence": null,
+        "id": "ror:025em6n98",
+        "label": "Institute for Transport Planning and Systems"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "orcid:0009-0009-4517-2651",
+        "label": "Jiaheng Xiao"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5140732622",
+        "label": "Jiangtao Han"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5160528853",
+        "label": "Jiachen Wang"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5160411796",
+        "label": "Honghai Li"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5160540148",
+        "label": "Lijun Sun"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5160447437",
+        "label": "Kay Axhausen"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5160459666",
+        "label": "Chang Liu"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5139716150",
+        "label": "Zhengbing He"
+      }
+    ],
+    "places": [],
+    "places_status": "not_applicable",
+    "tools": [
+      {
+        "confidence": 1.0,
+        "id": "github:matsim-org/matsim-libs",
+        "label": "MATSim"
+      }
+    ],
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T10698",
+        "is_primary": true,
+        "label": "Transportation Planning and Optimization",
+        "score": 0.9189,
+        "subfield": "3313"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T11942",
+        "is_primary": false,
+        "label": "Transportation and Mobility Innovations",
+        "score": 0.0295,
+        "subfield": "3313"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10524",
+        "is_primary": false,
+        "label": "Traffic control and management",
+        "score": 0.0256,
+        "subfield": "2207"
+      }
+    ]
+  },
+  "first_published": "2026-11-01",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [
+      "openalex:W2168251117",
+      "openalex:W3107713293",
+      "openalex:W4214928630",
+      "openalex:W4387835442",
+      "openalex:W4395063599",
+      "openalex:W4403571340",
+      "openalex:W4404340614",
+      "openalex:W4405254490",
+      "openalex:W4406443863",
+      "openalex:W4407806359",
+      "openalex:W4417068123",
+      "openalex:W7163168634",
+      "openalex:W7163207438"
+    ],
+    "related_works": [
+      "openalex:W4281684188",
+      "openalex:W4416733079",
+      "openalex:W7098404845",
+      "openalex:W4415736269",
+      "openalex:W7136339556",
+      "openalex:W7223073594",
+      "openalex:W7160941436",
+      "openalex:W4414259568",
+      "openalex:W7167590192",
+      "openalex:W2157328800"
+    ]
+  },
+  "ids": {
+    "arxiv": "2611.01918",
+    "doi": "10.48550/arxiv.2611.01918",
+    "openalex": "W7225161934",
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-11-05T01:25:05Z",
+    "collectors": [
+      "arxiv",
+      "openalex"
+    ],
+    "cost_usd": 0.00565,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2069,
+      "out": 283
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.8,
+      "novelty": 0.0,
+      "relevance": 0.9482,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.5393,
+    "relevance": 0.9482
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": "https://github.com/Agentic-City-Research/Agentic-Mobility",
+      "value": true
+    },
+    "data_available": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": true
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "not_applicable"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "The reported experimental findings reflect a single initial run per configuration designed primarily to demonstrate platform functionality rather than a comprehensive empirical study of policy impacts.",
+      "what": "The authors developed AgenticMobility, an open-source framework that integrates persistent large language model agents with the MATSim traffic simulator to model interactions between dynamic travelers and transport managers. In an initial test spanning five configurations over 100 simulated days, the system successfully executed 1,179,300 constraint-compliant travel decisions, demonstrating stable route preferences alongside adapting departure times in response to automated link-charge adjustments.",
+      "why": "It enables researchers to test how self-directed, LLM-based agents adapt through repeated exposure to policy interventions, moving beyond static rule-based behavioral models in multi-agent traffic simulations."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-11-08",
+  "work_key": "arxiv:2611.01918"
+}

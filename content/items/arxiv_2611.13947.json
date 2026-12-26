@@ -1,0 +1,338 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Regional traffic simulators increasingly combine mobile-phone, road-sensor and GPS data, but what each source contributes is rarely clear. We present an agent-based simulator of daily traffic in Emilia-Romagna, Italy: phone data give trips and their timing, half of the road sensors set the traffic level, all sensors correct it locally, and GPS traces guide route choice. We measure what each source adds against predictors without simulation, on sensors kept out of parameter calibration in winter 2020 and partly shared with it in summer 2021; as these sensors informed some modelling choices, the evaluation is not fully independent. Total traffic is within 1% of observations in winter and 10% in summer, and the simulator ranks roads better than a road-type predictor (Spearman 0.67-0.68 against 0.41-0.48, winter). GPS improves this ranking, sensors improve local estimates, and timing comes mostly from the demand. Single-road errors remain similar to those of simple predictors, and the test of specific origin-destination pairings was underpowered and inconclusive. These findings provide a practical framework for assessing the contribution and limitations of heterogeneous data sources in regional traffic simulation.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Federico Bellisardi",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Chiara Mizzi",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Alessandro Fabbri",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Davide Micheli",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Aldo Vannelli",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Armando Bazzani",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "physics.soc-ph"
+    ],
+    "comment": null,
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2611.13947v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.13947v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-11-10",
+    "repository_urls": [],
+    "title": "Data-driven regional traffic simulation from heterogeneous mobility sources"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-11-10_2611.13947",
+    "members": [
+      "arxiv:2611.13947"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [
+      {
+        "confidence": 1.0,
+        "id": "data:mobile-phone",
+        "label": "mobile phone data"
+      }
+    ],
+    "methods": [
+      {
+        "confidence": 1.0,
+        "id": "method:agent-based-model",
+        "label": "agent-based model"
+      }
+    ],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:00pfxsh56",
+        "label": "Institute for Cross-Disciplinary Physics and Complex Systems"
+      },
+      {
+        "confidence": null,
+        "id": "ror:00xmwgm53",
+        "label": "Telecom Italia (Italy)"
+      },
+      {
+        "confidence": null,
+        "id": "ror:04j0x0h93",
+        "label": "Istituto Nazionale di Fisica Nucleare, Sezione di Bologna"
+      },
+      {
+        "confidence": null,
+        "id": "ror:01111rn36",
+        "label": "University of Bologna"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "openalex:A5098921352",
+        "label": "Federico Bellisardi"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5066891524",
+        "label": "Chiara Mizzi"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0001-5987-8086",
+        "label": "Alessandro Fabbri"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-7851-0532",
+        "label": "Davide Micheli"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5079986396",
+        "label": "Aldo Vannelli"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-9633-0017",
+        "label": "Armando Bazzani"
+      }
+    ],
+    "places": [],
+    "places_status": "unspecified",
+    "tools": [],
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T11344",
+        "is_primary": true,
+        "label": "Traffic Prediction and Management Techniques",
+        "score": 0.4312,
+        "subfield": "3313"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T11980",
+        "is_primary": false,
+        "label": "Human Mobility and Location-Based Analysis",
+        "score": 0.2297,
+        "subfield": "3313"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10698",
+        "is_primary": false,
+        "label": "Transportation Planning and Optimization",
+        "score": 0.1876,
+        "subfield": "3313"
+      }
+    ]
+  },
+  "first_published": "2026-11-10",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [
+      "openalex:W609233983",
+      "openalex:W924558455",
+      "openalex:W994344872",
+      "openalex:W1657732787",
+      "openalex:W1970238092",
+      "openalex:W1976710047",
+      "openalex:W1979236986",
+      "openalex:W1982300822",
+      "openalex:W1982978808",
+      "openalex:W1990898695",
+      "openalex:W1998277768",
+      "openalex:W2004080457",
+      "openalex:W2011504567",
+      "openalex:W2019663200",
+      "openalex:W2020281294",
+      "openalex:W2030525099",
+      "openalex:W2037585618",
+      "openalex:W2040297119",
+      "openalex:W2042493333",
+      "openalex:W2056188798",
+      "openalex:W2064770479",
+      "openalex:W2081120846",
+      "openalex:W2097699073",
+      "openalex:W2103968250",
+      "openalex:W2108658848",
+      "openalex:W2112738128",
+      "openalex:W2114092915",
+      "openalex:W2147457766",
+      "openalex:W2164768649",
+      "openalex:W2167598958",
+      "openalex:W2169528473",
+      "openalex:W2177295793",
+      "openalex:W2261655856",
+      "openalex:W2299288249",
+      "openalex:W2345172924",
+      "openalex:W2584179300",
+      "openalex:W2605264395",
+      "openalex:W2744637967",
+      "openalex:W2793759487",
+      "openalex:W2896374819",
+      "openalex:W2903709398",
+      "openalex:W2962917186",
+      "openalex:W4214928630",
+      "openalex:W4283709591",
+      "openalex:W4293222181",
+      "openalex:W4389480022",
+      "openalex:W4396844099",
+      "openalex:W4401253958",
+      "openalex:W4402836232",
+      "openalex:W4410061366",
+      "openalex:W4411339489"
+    ],
+    "related_works": [
+      "openalex:W2931990412",
+      "openalex:W4225922169",
+      "openalex:W764867131",
+      "openalex:W2941436443",
+      "openalex:W4408699870",
+      "openalex:W820534734",
+      "openalex:W3006913050",
+      "openalex:W4379795879",
+      "openalex:W2341789454",
+      "openalex:W4362496724"
+    ]
+  },
+  "ids": {
+    "arxiv": "2611.13947",
+    "doi": "10.48550/arxiv.2611.13947",
+    "openalex": "W7225800247",
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-11-12T02:12:49Z",
+    "collectors": [
+      "arxiv",
+      "openalex"
+    ],
+    "cost_usd": 0.005768,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2009,
+      "out": 306
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.9768,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3907,
+    "relevance": 0.9768
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "national"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "Individual road-level volume errors remain as large as simple baseline predictors, and out-of-calibration sensors were still partially used to inform preliminary modeling decisions.",
+      "what": "Researchers built an agent-based regional traffic simulator for Emilia-Romagna, Italy, combining mobile phone records for trip demand, loop detectors for volume calibration, and GPS traces for route choices. Evaluated on out-of-calibration sensors, the model tracked total regional traffic volume within 1% in winter 2020 and 10% in summer 2021. Integrating GPS traces improved relative road traffic ranking performance to a Spearman correlation of 0.67–0.68, outperforming static road-type predictors (0.41–0.48).",
+      "why": "It isolates the specific, additive value of distinct spatial data streams in regional transport models, demonstrating that GPS improves route choice rankings while mobile phone data primarily governs temporal demand patterns."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-11-17",
+  "work_key": "arxiv:2611.13947"
+}

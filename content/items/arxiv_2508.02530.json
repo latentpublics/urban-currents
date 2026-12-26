@@ -1,0 +1,275 @@
+{
+  "badges": [
+    "published"
+  ],
+  "bibliography": {
+    "abstract": "Artistic crosswalks featuring asphalt art, introduced by different organizations in recent years, aim to enhance the visibility and safety of pedestrians. However, their visual complexity may interfere with surveillance systems that rely on vision-based object detection models. In this study, we investigate the impact of asphalt art on the pedestrian detection performance of a pretrained vision-based object detection model. We construct realistic crosswalk scenarios by compositing various street art patterns into a fixed surveillance scene and evaluate the model’s performance in detecting pedestrians on crosswalks containing asphalt art under both benign and adversarial conditions. A benign case refers to pedestrian crosswalks painted with existing normal asphalt art designs, whereas an adversarial case involves asphalt art digitally crafted or altered by an attacker. Our results show that while simple, color-based designs have little effect, complex artistic patterns, particularly those with high visual salience, can significantly degrade pedestrian detection performance. Furthermore, we demonstrate that adversarially crafted asphalt art can be exploited to deliberately obscure real pedestrians or generate nonexistent pedestrian detections. These findings highlight a potential vulnerability in urban vision-based pedestrian surveillance systems, and underscore the importance of accounting for visual variability in the environment when designing robust pedestrian perception models.",
+    "authors": [
+      {
+        "institutions": [
+          {
+            "name": "Clemson University",
+            "ror": "037s24f05"
+          }
+        ],
+        "name": "Jin Ma",
+        "openalex": null,
+        "orcid": "https://orcid.org/0000-0002-4089-6898"
+      },
+      {
+        "institutions": [
+          {
+            "name": "Clemson University",
+            "ror": "037s24f05"
+          }
+        ],
+        "name": "Abyad Enan",
+        "openalex": "A5093400150",
+        "orcid": "https://orcid.org/0000-0002-1599-5472"
+      },
+      {
+        "institutions": [
+          {
+            "name": "Clemson University",
+            "ror": "037s24f05"
+          }
+        ],
+        "name": "Long Cheng",
+        "openalex": "A5101731002",
+        "orcid": "https://orcid.org/0000-0003-1736-0873"
+      },
+      {
+        "institutions": [
+          {
+            "name": "Clemson University",
+            "ror": "037s24f05"
+          }
+        ],
+        "name": "Mashrur Chowdhury",
+        "openalex": "A5023953462",
+        "orcid": "https://orcid.org/0000-0002-3275-6983"
+      }
+    ],
+    "categories": [],
+    "comment": null,
+    "primary_location": {
+      "landing_page_url": "https://doi.org/10.1177/03611981261481822",
+      "pdf_url": null,
+      "source_id": "S145575934",
+      "source_name": "Transportation Research Record Journal of the Transportation Research Board",
+      "type": "journal",
+      "version": "publishedVersion"
+    },
+    "publication_date": "2026-11-27",
+    "repository_urls": [],
+    "title": "Understanding the Risks of Asphalt Art to the Reliability of Vision-Based Perception Systems"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-11-27_2508.02530",
+    "members": [
+      "arxiv:2508.02530"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:037s24f05",
+        "label": "Clemson University"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-4089-6898",
+        "label": "Jin Ma"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-1599-5472",
+        "label": "Abyad Enan"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0003-1736-0873",
+        "label": "Long Cheng"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-3275-6983",
+        "label": "Mashrur Chowdhury"
+      }
+    ],
+    "places": [],
+    "places_status": "not_applicable",
+    "tools": [],
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T11689",
+        "is_primary": true,
+        "label": "Adversarial Robustness in Machine Learning",
+        "score": 0.6177,
+        "subfield": "1702"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10036",
+        "is_primary": false,
+        "label": "Advanced Neural Network Applications",
+        "score": 0.2286,
+        "subfield": "1707"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10331",
+        "is_primary": false,
+        "label": "Video Surveillance and Tracking Methods",
+        "score": 0.1,
+        "subfield": "1707"
+      }
+    ]
+  },
+  "first_published": "2026-11-27",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [
+      "openalex:W1483870316",
+      "openalex:W2117596558",
+      "openalex:W2193145675",
+      "openalex:W2778844418",
+      "openalex:W2895922401",
+      "openalex:W2938470389",
+      "openalex:W2962700793",
+      "openalex:W3012427447",
+      "openalex:W3037844834",
+      "openalex:W3094984771",
+      "openalex:W3204155906",
+      "openalex:W3210232381",
+      "openalex:W4320002812",
+      "openalex:W4386062475",
+      "openalex:W4386076325",
+      "openalex:W4387459849",
+      "openalex:W4391387765",
+      "openalex:W4391697017",
+      "openalex:W4401307635",
+      "openalex:W7057295321"
+    ],
+    "related_works": [
+      "openalex:W4416677505",
+      "openalex:W2089398337",
+      "openalex:W4409170815",
+      "openalex:W7164928233",
+      "openalex:W7222957392",
+      "openalex:W4409367032",
+      "openalex:W1526992564",
+      "openalex:W4402883290",
+      "openalex:W1734706808",
+      "openalex:W2414134369"
+    ]
+  },
+  "ids": {
+    "arxiv": "2508.02530",
+    "doi": "10.1177/03611981261481822",
+    "openalex": "W4417105771",
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "whitelist-membership",
+    "collected_at": "2026-11-29T01:57:26Z",
+    "collectors": [
+      "openalex"
+    ],
+    "cost_usd": 0.005234,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 1995,
+      "out": 249
+    }
+  },
+  "publication_status": {
+    "detected_at": "2026-11-29T01:57:26Z",
+    "doi": "10.1177/03611981261481822",
+    "journal": "Transportation Research Record Journal of the Transportation Research Board",
+    "source_id": "S145575934",
+    "state": "published"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.2,
+      "novelty": 0.0,
+      "relevance": 1.0,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.44,
+    "relevance": 1.0
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "not_applicable"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "The evaluation relies entirely on synthetic image compositions overlaid onto a single fixed surveillance scene rather than real-world physical installations or dynamic multi-angle camera feeds.",
+      "what": "This study evaluated how artistic crosswalk designs affect a pretrained vision-based object detection model by compositing real and digitally altered street art patterns into a fixed surveillance scene. The experiment showed that while simple color-based designs maintain accuracy, visually salient complex patterns degrade pedestrian detection, and adversarially crafted patterns can either hide actual pedestrians or trigger false-positive detections.",
+      "why": "It identifies a technical trade-off in physical urban design, proving that decorative street art initiatives intended to improve pedestrian safety can unintentionally compromise automated computer-vision surveillance models."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-11-27",
+  "work_key": "arxiv:2508.02530"
+}

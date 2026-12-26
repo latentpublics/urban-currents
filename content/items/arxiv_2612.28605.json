@@ -1,0 +1,174 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Accurate models of bike sharing demand are extremely important for their operation, as rebalancing represents the most significant operational cost for modern bike sharing systems. Most rebalancing algorithms in the literature rely on simple stochastic models based on the assumption that pick-ups and drop-offs follow independent Poisson processes, but demand bursts may occur due to multi-modal travel, leisure trips, commercial activities, or groups of users traveling together. These patterns may produce batches of closely spaced pick-ups or drop-offs, which are highly problematic for current rebalancing approaches. In this work, we consider batch arrival models that characterize this process, statistically validating that they are a better match than legacy models for demand patterns for up to $7\\%$ of New York City bike sharing stations through the Kolmogorov-Smirnov test, and that a more accurate modeling may yield much better estimates of the needed number of bikes, avoiding a $30\\%$ inventory shortfall in one case study, reducing rebalancing costs by improving the foresightedness of the algorithms.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Matteo Peri",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Federico Chiariotti",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Andrea Zanella",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "stat.AP"
+    ],
+    "comment": "Submitted for consideration to the IEEE Transactions on Intelligent Transportation Systems (T-ITS)",
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.28605v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28605v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-17",
+    "repository_urls": [],
+    "title": "Modeling Demand Bursts for the Optimization of Bike Sharing System Rebalancing"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-18_2612.28605",
+    "members": [
+      "arxiv:2612.28605"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [],
+    "orgs": [],
+    "people": [],
+    "places": [
+      {
+        "confidence": 0.9,
+        "id": "wikidata:Q60",
+        "label": "New York City",
+        "role": "study_area"
+      }
+    ],
+    "places_status": "resolved",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-17",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.28605",
+    "doi": "10.48550/arxiv.2612.28605",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-19T23:49:11Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.005294,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 1921,
+      "out": 268
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.9238,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3695,
+    "relevance": 0.9238
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "single_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "The statistical improvement over standard models was established for up to 7% of system stations, meaning the approach primarily targets specific high-burst locations rather than network-wide dynamics.",
+      "what": "The authors evaluated batch arrival models to capture sudden demand bursts in bike sharing, using Kolmogorov-Smirnov tests to demonstrate that these models better fit historical trip patterns than independent Poisson processes for up to 7% of stations in New York City. A case study showed that incorporating batch modeling corrected inventory estimations, preventing a 30% bike deficit at high-burst locations.",
+      "why": "It replaces standard Poisson-based demand assumptions with a framework that explicitly accounts for group travel and multi-modal spikes, preventing severe underestimation of inventory needs during peak events."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-17",
+  "work_key": "arxiv:2612.28605"
+}

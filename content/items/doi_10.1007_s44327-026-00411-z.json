@@ -1,0 +1,348 @@
+{
+  "badges": [
+    "published"
+  ],
+  "bibliography": {
+    "abstract": "Urban Heat Islands (UHIs) elevate temperatures in cities relative to their surroundings, with consequences for energy demand, public health, and environmental justice. This study examines whether Land Surface Temperature (LST) in Tehran is systematically associated with socio-housing disadvantage across the city’s 116 districts. LST was derived from Landsat 8 imagery using Google Earth Engine, and eight social (population density, literacy rate, immigrant population rate, employment rate) and housing (housing price, compact urban fabric, homeownership rate, rental rate) indicators were compiled from census and housing-market data. Bivariate Spearman correlations and simple linear regressions showed that six of the eight indicators were significantly associated with LST, with the strongest relationships for housing price (ρ = -0.761, R² = 0.546) and homeownership rate (ρ = -0.622, R² = 0.355); immigrant population rate and employment rate were not significant. Principal Component Analysis was then applied to combine these indicators into a single Socio-Housing Disadvantage Index (KMO = 0.712; PC1 eigenvalue = 3.418, 42.7% of variance explained), which explained more LST variance (R² = 0.369) than any individual indicator except housing price. A hierarchical multiple regression controlling for the Normalized Difference Vegetation Index (NDVI), the Normalized Difference Built-up Index (NDBI), and elevation showed that these physical characteristics accounted for 70.8% of LST variance, but the Disadvantage Index remained a significant, independent predictor (β = +0.361, p < 0.001), raising explained variance to 80.1% with no evidence of multicollinearity (VIF < 2.1). Overlay mapping confirmed that multiple socio-housing disadvantages tend to co-occur spatially with elevated LST, concentrated in Tehran’s southern and western districts. These findings show that socio-housing disadvantage is associated with elevated LST in Tehran beyond what land cover and topography alone explain, reinforcing patterns of environmental injustice in a rapidly urbanizing megacity. The results support integrating housing quality and socioeconomic conditions into UHI mitigation planning, and provide a transferable composite-index approach for prioritizing heat-adaptation investment in cities with similarly uneven socio-housing landscapes.",
+    "authors": [
+      {
+        "institutions": [
+          {
+            "name": "Allameh Tabataba'i University",
+            "ror": "02cc4gc68"
+          }
+        ],
+        "name": "Milad Borna",
+        "openalex": "A5119179875",
+        "orcid": "https://orcid.org/0009-0004-6716-5122"
+      },
+      {
+        "institutions": [
+          {
+            "name": "University of Guilan",
+            "ror": "01bdr6121"
+          }
+        ],
+        "name": "Mohammad Abbaspour Kalmarzi",
+        "openalex": "A5087373412",
+        "orcid": "https://orcid.org/0000-0003-0262-2316"
+      },
+      {
+        "institutions": [
+          {
+            "name": "University of Guilan",
+            "ror": "01bdr6121"
+          }
+        ],
+        "name": "Sajjad Shabani Kolachahi",
+        "openalex": "A5161494566",
+        "orcid": "https://orcid.org/0009-0000-9588-2541"
+      },
+      {
+        "institutions": [
+          {
+            "name": "University of Tehran",
+            "ror": "05vf56z40"
+          }
+        ],
+        "name": "Seyyed Alireza Mousavi Nezhad",
+        "openalex": "A5161494053",
+        "orcid": "https://orcid.org/0000-0002-8824-3853"
+      },
+      {
+        "institutions": [
+          {
+            "name": "University of Tehran",
+            "ror": "05vf56z40"
+          }
+        ],
+        "name": "Pedram Shadmoghaddam",
+        "openalex": "A5161494628",
+        "orcid": "https://orcid.org/0009-0008-8936-7402"
+      }
+    ],
+    "categories": [],
+    "comment": null,
+    "primary_location": {
+      "landing_page_url": "https://doi.org/10.1007/s44327-026-00411-z",
+      "pdf_url": null,
+      "source_id": "S5407042847",
+      "source_name": "Discover Cities",
+      "type": "journal",
+      "version": "publishedVersion"
+    },
+    "publication_date": "2026-11-11",
+    "repository_urls": [],
+    "title": "Mapping urban heat vulnerability using a socio-housing disadvantage index in Tehran, Iran"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-11-11_10.1007/s44327-0",
+    "members": [
+      "doi:10.1007/s44327-026-00411-z"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [
+      {
+        "confidence": 1.0,
+        "id": "data:census",
+        "label": "census data"
+      }
+    ],
+    "methods": [
+      {
+        "confidence": 1.0,
+        "id": "method:dimensionality-reduction",
+        "label": "dimensionality reduction"
+      }
+    ],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:02cc4gc68",
+        "label": "Allameh Tabataba'i University"
+      },
+      {
+        "confidence": null,
+        "id": "ror:01bdr6121",
+        "label": "University of Guilan"
+      },
+      {
+        "confidence": null,
+        "id": "ror:05vf56z40",
+        "label": "University of Tehran"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "orcid:0009-0004-6716-5122",
+        "label": "Milad Borna"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0003-0262-2316",
+        "label": "Mohammad Abbaspour Kalmarzi"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0009-0000-9588-2541",
+        "label": "Sajjad Shabani Kolachahi"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-8824-3853",
+        "label": "Seyyed Alireza Mousavi Nezhad"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0009-0008-8936-7402",
+        "label": "Pedram Shadmoghaddam"
+      }
+    ],
+    "places": [],
+    "places_status": "unspecified",
+    "tools": [
+      {
+        "confidence": 1.0,
+        "id": "github:giswqs/geemap",
+        "label": "geemap"
+      }
+    ],
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T10766",
+        "is_primary": true,
+        "label": "Urban Heat Island Mitigation",
+        "score": 0.7622,
+        "subfield": "2305"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T12259",
+        "is_primary": false,
+        "label": "Environmental Justice and Health Disparities",
+        "score": 0.1461,
+        "subfield": "3312"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T11244",
+        "is_primary": false,
+        "label": "Climate Change and Health Impacts",
+        "score": 0.0538,
+        "subfield": "2307"
+      }
+    ]
+  },
+  "first_published": "2026-11-11",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [
+      "openalex:W2004557329",
+      "openalex:W2013531215",
+      "openalex:W2017627992",
+      "openalex:W2026337749",
+      "openalex:W2047052831",
+      "openalex:W2047990244",
+      "openalex:W2055422463",
+      "openalex:W2079296361",
+      "openalex:W2093938910",
+      "openalex:W2199809556",
+      "openalex:W2298346024",
+      "openalex:W2488167377",
+      "openalex:W2597002124",
+      "openalex:W2788570166",
+      "openalex:W2810002995",
+      "openalex:W2898383173",
+      "openalex:W2941060156",
+      "openalex:W2956349161",
+      "openalex:W2968473890",
+      "openalex:W3035606500",
+      "openalex:W3092338300",
+      "openalex:W3118996298",
+      "openalex:W3129669303",
+      "openalex:W3157658149",
+      "openalex:W3164760838",
+      "openalex:W3168970880",
+      "openalex:W3191820197",
+      "openalex:W3202113811",
+      "openalex:W3207838292",
+      "openalex:W4205748680",
+      "openalex:W4297486048",
+      "openalex:W4311621301",
+      "openalex:W4312105423",
+      "openalex:W4322503570",
+      "openalex:W4361268275",
+      "openalex:W4387138120",
+      "openalex:W4389136361",
+      "openalex:W4390371796",
+      "openalex:W4390403529",
+      "openalex:W4391907073",
+      "openalex:W4396835900",
+      "openalex:W4400849959",
+      "openalex:W4403471254",
+      "openalex:W4408908372",
+      "openalex:W4409250748",
+      "openalex:W4411275204",
+      "openalex:W4416055477",
+      "openalex:W7117118597",
+      "openalex:W7119168892"
+    ],
+    "related_works": [
+      "openalex:W4220885029",
+      "openalex:W4313446519",
+      "openalex:W2298346024",
+      "openalex:W2904806488",
+      "openalex:W7204691786",
+      "openalex:W4416980525",
+      "openalex:W3157694543",
+      "openalex:W2969716483",
+      "openalex:W4293062249",
+      "openalex:W7133342611"
+    ]
+  },
+  "ids": {
+    "arxiv": null,
+    "doi": "10.1007/s44327-026-00411-z",
+    "openalex": "W7225789042",
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "whitelist-membership",
+    "collected_at": "2026-11-13T01:46:15Z",
+    "collectors": [
+      "openalex"
+    ],
+    "cost_usd": 0.0,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 0,
+      "out": 0
+    }
+  },
+  "publication_status": {
+    "detected_at": "2026-11-13T01:46:15Z",
+    "doi": "10.1007/s44327-026-00411-z",
+    "journal": "Discover Cities",
+    "source_id": "S5407042847",
+    "state": "published"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.2,
+      "novelty": 0.0,
+      "relevance": 1.0,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.44,
+    "relevance": 1.0
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "single_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "The study relies on Land Surface Temperature derived from satellite imagery as a proxy for human heat exposure rather than ambient air temperature or microclimate sensor measurements.",
+      "what": "Using Landsat 8 thermal imagery alongside census and housing market data across Tehran's 116 districts, this study constructed a Socio-Housing Disadvantage Index using Principal Component Analysis of eight social and residential indicators. Simple regressions showed housing prices (R² = 0.546) and homeownership rates (R² = 0.355) had the strongest individual correlations with Land Surface Temperature (LST). In a hierarchical multiple regression, the composite disadvantage index contributed a statistically significant independent effect (β = +0.361), increasing total explained LST variance from 70.8% (based on elevation, vegetation, and built-up indices alone) to 80.1%.",
+      "why": "The study demonstrates that socioeconomic and housing disadvantage independently exacerbates urban surface heat exposure beyond what physical land cover and topography account for, offering a transferable index method to target heat-mitigation interventions in megacities with pronounced spatial inequalities."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-11-15",
+  "work_key": "doi:10.1007/s44327-026-00411-z"
+}

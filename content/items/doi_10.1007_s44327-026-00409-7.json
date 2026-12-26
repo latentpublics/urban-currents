@@ -1,0 +1,357 @@
+{
+  "badges": [
+    "published"
+  ],
+  "bibliography": {
+    "abstract": "Land Use and Land Cover (LULC) dynamics play a crucial role in shaping environmental processes and flood risk, particularly the vulnerable coastal regions that experiences rapid urbanisation and climate-induced hazards. Therefore, the study examines spatio-temporal dynamics of LULC change and simulate future LULC pattern for a study area encompassing Jagatsinghpur district and its surrounding perimeter in Odisha, India. Three LULC classification workflows were assessed using multi-temporal and multi-source datasets with different classification algorithms: Approach 1 employed Maximum Likelihood Classification (MLC) on Landsat imagery; Approach 2 applied a Random Forest (RF) classifier to Sentinel-2 imagery; and Approach 3 employed the pre-classified ESRI Global LULC product. Accuracy assessment revealed overall agreement of the predicted maps of 45.06% (κ: 0.31), 78.08% (κ: 0.65), and 87.44% (κ: 0.79) for Approaches 1, 2, and 3 respectively, with the ESRI Global LULC product representing the highest agreement. The workflow showing highest agreement was selected as the basis for LULC projections for 2030, 2040, and 2050 using hybrid CA–ANN–Markov model. The projections reveal a 2.2-fold increase in built-up area, growing from approximately 298 km² in 2017 to 655 km² by 2050, driven predominantly at the expense of cropland, which declines from approximately 2128 km² to 1677 km² over the same period. Tree cover exhibits a gradual decline, rangeland expands progressively, bareland remains marginally stable and water bodies remain relatively stable throughout the projection horizon. The projected increase in built-up and decline in cropland by 2050 highlight the need to consider compact urban growth and agricultural land conservation in future planning. The projected LULC patterns provide a spatial basis for future hydrological and coastal flood risk assessments in the study area.",
+    "authors": [
+      {
+        "institutions": [
+          {
+            "name": "Indian Institute of Technology Roorkee",
+            "ror": "00582g326"
+          }
+        ],
+        "name": "Avinash Kaur",
+        "openalex": "A5161585398",
+        "orcid": "https://orcid.org/0009-0009-5087-157X"
+      },
+      {
+        "institutions": [
+          {
+            "name": "Indian Institute of Technology Roorkee",
+            "ror": "00582g326"
+          },
+          {
+            "name": "University of Michigan",
+            "ror": "00jmfr291"
+          }
+        ],
+        "name": "Harshit Sosan Lakra",
+        "openalex": "A5077035902",
+        "orcid": "https://orcid.org/0000-0002-2462-0285"
+      },
+      {
+        "institutions": [
+          {
+            "name": "National Institute of Hydrology",
+            "ror": "03f394x19"
+          }
+        ],
+        "name": "Ajay Ahirwar",
+        "openalex": "A5029734331",
+        "orcid": "https://orcid.org/0000-0002-8659-4924"
+      },
+      {
+        "institutions": [
+          {
+            "name": "Indian Institute of Technology Roorkee",
+            "ror": "00582g326"
+          }
+        ],
+        "name": "Sameer Ali",
+        "openalex": "A5087130961",
+        "orcid": "https://orcid.org/0000-0002-3966-5240"
+      },
+      {
+        "institutions": [
+          {
+            "name": "Keio University",
+            "ror": "02kn6nx58"
+          },
+          {
+            "name": "Keio University Shonan Fujisawa",
+            "ror": "047khpn70"
+          }
+        ],
+        "name": "Rajib Shaw",
+        "openalex": "A5063853867",
+        "orcid": "https://orcid.org/0000-0003-3153-1800"
+      }
+    ],
+    "categories": [],
+    "comment": null,
+    "primary_location": {
+      "landing_page_url": "https://doi.org/10.1007/s44327-026-00409-7",
+      "pdf_url": null,
+      "source_id": "S5407042847",
+      "source_name": "Discover Cities",
+      "type": "journal",
+      "version": "publishedVersion"
+    },
+    "publication_date": "2026-11-12",
+    "repository_urls": [],
+    "title": "Comparative evaluation of LULC classification workflows for future LULC projections in an Indian coastal landscape"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-11-12_10.1007/s44327-0",
+    "members": [
+      "doi:10.1007/s44327-026-00409-7"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [
+      {
+        "confidence": 1.0,
+        "id": "method:random-forest",
+        "label": "random forest"
+      }
+    ],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:00582g326",
+        "label": "Indian Institute of Technology Roorkee"
+      },
+      {
+        "confidence": null,
+        "id": "ror:00jmfr291",
+        "label": "University of Michigan"
+      },
+      {
+        "confidence": null,
+        "id": "ror:03f394x19",
+        "label": "National Institute of Hydrology"
+      },
+      {
+        "confidence": null,
+        "id": "ror:02kn6nx58",
+        "label": "Keio University"
+      },
+      {
+        "confidence": null,
+        "id": "ror:047khpn70",
+        "label": "Keio University Shonan Fujisawa"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "orcid:0009-0009-5087-157X",
+        "label": "Avinash Kaur"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-2462-0285",
+        "label": "Harshit Sosan Lakra"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5029734331",
+        "label": "Ajay Ahirwar"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-3966-5240",
+        "label": "Sameer Ali"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0003-3153-1800",
+        "label": "Rajib Shaw"
+      }
+    ],
+    "places": [],
+    "places_status": "unspecified",
+    "tools": [],
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T10689",
+        "is_primary": true,
+        "label": "Remote-Sensing Image Classification",
+        "score": 0.6699,
+        "subfield": "1707"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T13890",
+        "is_primary": false,
+        "label": "Remote Sensing and Land Use",
+        "score": 0.2356,
+        "subfield": "3305"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10226",
+        "is_primary": false,
+        "label": "Land Use and Ecosystem Services",
+        "score": 0.0858,
+        "subfield": "2306"
+      }
+    ]
+  },
+  "first_published": "2026-11-12",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [
+      "openalex:W2053154970",
+      "openalex:W2104896032",
+      "openalex:W2164777277",
+      "openalex:W2558569868",
+      "openalex:W2899133944",
+      "openalex:W2954591257",
+      "openalex:W3016261468",
+      "openalex:W3043693520",
+      "openalex:W3047453711",
+      "openalex:W3090239699",
+      "openalex:W3186478549",
+      "openalex:W4285595129",
+      "openalex:W4293119331",
+      "openalex:W4295350358",
+      "openalex:W4295883582",
+      "openalex:W4309927995",
+      "openalex:W4309951214",
+      "openalex:W4310223467",
+      "openalex:W4379260457",
+      "openalex:W4384501993",
+      "openalex:W4385352706",
+      "openalex:W4386286083",
+      "openalex:W4386835444",
+      "openalex:W4387232012",
+      "openalex:W4388441266",
+      "openalex:W4389060630",
+      "openalex:W4389446918",
+      "openalex:W4390991596",
+      "openalex:W4391470502",
+      "openalex:W4392594526",
+      "openalex:W4399361816",
+      "openalex:W4400107532",
+      "openalex:W4400664264",
+      "openalex:W4400983654",
+      "openalex:W4401721583",
+      "openalex:W4402469225",
+      "openalex:W4403008702",
+      "openalex:W4405740907",
+      "openalex:W4407215062",
+      "openalex:W4411021013",
+      "openalex:W4411779291",
+      "openalex:W4413054685",
+      "openalex:W4413638650",
+      "openalex:W4414097490",
+      "openalex:W4414166377",
+      "openalex:W4414499530",
+      "openalex:W4416979186",
+      "openalex:W4417528054",
+      "openalex:W7155491440",
+      "openalex:W7159799836",
+      "openalex:W7162135681",
+      "openalex:W7167674700"
+    ],
+    "related_works": [
+      "openalex:W7169628022",
+      "openalex:W4292790988",
+      "openalex:W7162776786",
+      "openalex:W4281765896",
+      "openalex:W4213020874",
+      "openalex:W4367173901",
+      "openalex:W7160709976",
+      "openalex:W7203608992",
+      "openalex:W7225194960",
+      "openalex:W7212312979"
+    ]
+  },
+  "ids": {
+    "arxiv": null,
+    "doi": "10.1007/s44327-026-00409-7",
+    "openalex": "W7225919361",
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "whitelist-membership",
+    "collected_at": "2026-11-14T01:24:52Z",
+    "collectors": [
+      "openalex"
+    ],
+    "cost_usd": 0.0,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 0,
+      "out": 0
+    }
+  },
+  "publication_status": {
+    "detected_at": "2026-11-14T01:24:52Z",
+    "doi": "10.1007/s44327-026-00409-7",
+    "journal": "Discover Cities",
+    "source_id": "S5407042847",
+    "state": "published"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.2,
+      "novelty": 0.0,
+      "relevance": 1.0,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.44,
+    "relevance": 1.0
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "single_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": null,
+      "what": "The authors evaluated three land use and land cover (LULC) classification workflows for Jagatsinghpur district and its surrounding area in Odisha, India, and used the top-performing workflow to project LULC changes through 2050. Using a hybrid CA-ANN-Markov model, the study shows that built-up areas will expand 2.2-fold from approximately 298 km² in 2017 to 655 km² by 2050, primarily consuming cropland, which drops from 2128 km² to 1677 km². Among the tested methods, the pre-classified ESRI Global LULC product achieved the highest agreement at 87.44% (κ: 0.79), outperforming Random Forest on Sentinel-2 (78.08%, κ: 0.65) and Maximum Likelihood Classification on Landsat (45.06%, κ: 0.31).",
+      "why": "The study quantifies the substantial gap in classification accuracy between off-the-shelf global LULC products and standard remote sensing workflows for local projection modeling in coastal India. It also provides specific spatial projections of cropland loss and urban expansion to support future coastal flood risk and hydrological assessments."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-11-15",
+  "work_key": "doi:10.1007/s44327-026-00409-7"
+}

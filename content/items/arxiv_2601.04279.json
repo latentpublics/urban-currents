@@ -1,0 +1,342 @@
+{
+  "badges": [
+    "data",
+    "published"
+  ],
+  "bibliography": {
+    "abstract": "The generation of synthetic data is receiving increasing attention from the scientific community, thanks to its ability to solve problems like data scarcity and privacy, and is starting to find applications in air transport. We here tackle the problem of generating synthetic, yet realistic, time series of delays at airports, starting from large collections of operations in Europe and the US. We specifically compare four models, three of them based on state of the art Deep Learning algorithms, and one based on an iterative discriminative refinement approach. We show how both a diffusion-based Deep Learning model and the iterative refinement one can generate time series that are almost indistinguishable from real ones, while maintaining a high variability. We further validate the resulting time series in a problem of detecting delay propagations between airports. We finally make the synthetic data available to the scientific community.",
+    "authors": [
+      {
+        "institutions": [
+          {
+            "name": "Consejo Superior de Investigaciones Científicas",
+            "ror": "02gfc7t72"
+          },
+          {
+            "name": "Institute for Cross-Disciplinary Physics and Complex Systems",
+            "ror": "00pfxsh56"
+          },
+          {
+            "name": "Universitat de les Illes Balears",
+            "ror": "03e10x626"
+          }
+        ],
+        "name": "Pau Esteve",
+        "openalex": "A5120500106",
+        "orcid": "https://orcid.org/0000-0001-7300-3104"
+      },
+      {
+        "institutions": [
+          {
+            "name": "Consejo Superior de Investigaciones Científicas",
+            "ror": "02gfc7t72"
+          },
+          {
+            "name": "Institute for Cross-Disciplinary Physics and Complex Systems",
+            "ror": "00pfxsh56"
+          },
+          {
+            "name": "Universitat de les Illes Balears",
+            "ror": "03e10x626"
+          }
+        ],
+        "name": "Massimiliano Zanin",
+        "openalex": "A5031146559",
+        "orcid": "https://orcid.org/0000-0002-5839-0393"
+      }
+    ],
+    "categories": [],
+    "comment": null,
+    "primary_location": {
+      "landing_page_url": "https://doi.org/10.1016/j.trip.2026.102446",
+      "pdf_url": null,
+      "source_id": "S4210230100",
+      "source_name": "Transportation Research Interdisciplinary Perspectives",
+      "type": "journal",
+      "version": "publishedVersion"
+    },
+    "publication_date": "2026-12-24",
+    "repository_urls": [],
+    "title": "Generation of synthetic delay time series for air transport applications"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-24_2601.04279",
+    "members": [
+      "arxiv:2601.04279"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [
+      {
+        "confidence": 1.0,
+        "id": "method:deep-learning",
+        "label": "deep learning"
+      }
+    ],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:02gfc7t72",
+        "label": "Consejo Superior de Investigaciones Científicas"
+      },
+      {
+        "confidence": null,
+        "id": "ror:00pfxsh56",
+        "label": "Institute for Cross-Disciplinary Physics and Complex Systems"
+      },
+      {
+        "confidence": null,
+        "id": "ror:03e10x626",
+        "label": "Universitat de les Illes Balears"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "orcid:0000-0001-7300-3104",
+        "label": "Pau Esteve"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-5839-0393",
+        "label": "Massimiliano Zanin"
+      }
+    ],
+    "places": [
+      {
+        "confidence": 0.9,
+        "id": "wikidata:Q30",
+        "label": "United States",
+        "role": "study_area"
+      }
+    ],
+    "places_status": "resolved",
+    "tools": [],
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T11489",
+        "is_primary": true,
+        "label": "Air Traffic Management and Optimization",
+        "score": 0.999,
+        "subfield": "2202"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T11344",
+        "is_primary": false,
+        "label": "Traffic Prediction and Management Techniques",
+        "score": 0.0003,
+        "subfield": "3313"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T11568",
+        "is_primary": false,
+        "label": "Railway Systems and Energy Efficiency",
+        "score": 0.0002,
+        "subfield": "3313"
+      }
+    ]
+  },
+  "first_published": "2026-12-24",
+  "graph": {
+    "cited_by_count": 1,
+    "referenced_works": [
+      "openalex:W1959608418",
+      "openalex:W1965549775",
+      "openalex:W1979691156",
+      "openalex:W2015444745",
+      "openalex:W2047694274",
+      "openalex:W2097571405",
+      "openalex:W2108598243",
+      "openalex:W2146292423",
+      "openalex:W2159797329",
+      "openalex:W2178225550",
+      "openalex:W2187089797",
+      "openalex:W2194775991",
+      "openalex:W2321106551",
+      "openalex:W2507242350",
+      "openalex:W2588142080",
+      "openalex:W2622068151",
+      "openalex:W2768348081",
+      "openalex:W2789582486",
+      "openalex:W2891776610",
+      "openalex:W2908109788",
+      "openalex:W2911964244",
+      "openalex:W2950635152",
+      "openalex:W2963518130",
+      "openalex:W2970360512",
+      "openalex:W3007636763",
+      "openalex:W3008872739",
+      "openalex:W3035965352",
+      "openalex:W3036167779",
+      "openalex:W3043292192",
+      "openalex:W3046847600",
+      "openalex:W3088157974",
+      "openalex:W3110257065",
+      "openalex:W3120913658",
+      "openalex:W3122315731",
+      "openalex:W3169768609",
+      "openalex:W3181975995",
+      "openalex:W3206959254",
+      "openalex:W3211470795",
+      "openalex:W4200227622",
+      "openalex:W4200295417",
+      "openalex:W4206507899",
+      "openalex:W4206636269",
+      "openalex:W4206946420",
+      "openalex:W4214813689",
+      "openalex:W4225936430",
+      "openalex:W4241976118",
+      "openalex:W4244777963",
+      "openalex:W4250503569",
+      "openalex:W4254460084",
+      "openalex:W4293762926",
+      "openalex:W4309028162",
+      "openalex:W4310917402",
+      "openalex:W4312075150",
+      "openalex:W4313252624",
+      "openalex:W4323718951",
+      "openalex:W4360860566",
+      "openalex:W4382237561",
+      "openalex:W4382317555",
+      "openalex:W4383897934",
+      "openalex:W4391054870",
+      "openalex:W4391799258",
+      "openalex:W4392488335",
+      "openalex:W4394951268",
+      "openalex:W4396962699",
+      "openalex:W4399528911",
+      "openalex:W4401219537",
+      "openalex:W4401512478",
+      "openalex:W4401876961",
+      "openalex:W4407877013",
+      "openalex:W4410115320",
+      "openalex:W4410115940",
+      "openalex:W4412978967",
+      "openalex:W4415795213",
+      "openalex:W4417285558",
+      "openalex:W6960209454",
+      "openalex:W7133207336",
+      "openalex:W7133230697",
+      "openalex:W7133250524",
+      "openalex:W7160628331"
+    ],
+    "related_works": [
+      "openalex:W4414854849",
+      "openalex:W4410115320",
+      "openalex:W7127397763",
+      "openalex:W7202382023",
+      "openalex:W7133506978",
+      "openalex:W7213977994",
+      "openalex:W7155693093",
+      "openalex:W4376854260",
+      "openalex:W4402999220",
+      "openalex:W2975063902"
+    ]
+  },
+  "ids": {
+    "arxiv": "2601.04279",
+    "doi": "10.1016/j.trip.2026.102446",
+    "openalex": "W7120200718",
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "whitelist-membership",
+    "collected_at": "2026-12-26T01:03:45Z",
+    "collectors": [
+      "openalex"
+    ],
+    "cost_usd": 0.004609,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 1831,
+      "out": 207
+    }
+  },
+  "publication_status": {
+    "detected_at": "2026-12-26T01:03:45Z",
+    "doi": "10.1016/j.trip.2026.102446",
+    "journal": "Transportation Research Interdisciplinary Perspectives",
+    "source_id": "S4210230100",
+    "state": "published"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.6,
+      "novelty": 0.0,
+      "relevance": 1.0,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.52,
+    "relevance": 1.0
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": true
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "global"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": null,
+      "what": "This study evaluates four models—three deep learning architectures and one based on iterative discriminative refinement—to generate realistic flight delay time series using large operational datasets from Europe and the United States. A diffusion-based model and the iterative refinement technique produced synthetic series that closely mirrored real delay dynamics while preserving high variability. The generated time series were further validated through a application detecting delay propagation across airports.",
+      "why": "Researchers can now benchmark delay propagation algorithms using high-fidelity operational patterns without relying on sensitive or proprietary commercial aviation data."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-24",
+  "work_key": "arxiv:2601.04279"
+}

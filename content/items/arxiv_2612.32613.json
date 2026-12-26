@@ -1,0 +1,188 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "In this paper, we present a pipeline that builds a traffic microsimulation model of a signalized intersection with roadside Light Detection and Ranging (LiDAR) and Signal Phase and Timing (SPaT) data. The proposed pipeline is implemented in Simulation of Urban Mobility (SUMO), where the traffic model of the intersection is constructed and observed traffic movements are replayed in the simulation. The road geometry, junction center, lane configuration, and stop bar positions are extracted from vehicle detections. The filtered vehicle tracks are translated into simulated vehicles, and observed signal states are mapped to the corresponding vehicle trajectories. The proposed pipeline works as a digital shadow of the physical intersection, with data flowing in one direction from the intersection to the simulation model in an offline manner. Six recordings of 30 minutes were used to assess the performance of the pipeline at the intersection of East Market and Dudley Streets, Greensboro, NC, USA. 99.4% of the trajectories were completed with a position root mean squared error (RMSE) between 0.76 meters (m) and 0.99 m across recordings. The pipeline was able to produce 3,032 vehicle trajectories on a single reconstructed network from the recordings. 95% of the trajectories were within 1.9 m of their observed position. The accuracy of the vehicle count estimates from the LiDAR data against manual vehicle count estimates from camera recordings was 93.7% on average across three recordings. The Waiting times from the replay matched the waiting times in the recordings. In one recording, an approach with 21% green time had an average waiting time of 14.0, seconds (s), compared to 2.0-2.3 s for approaches that had 64% green time. These results demonstrate that fixed roadside sensing can anchor a simulation network and its demand with limited manual adjustments.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Justice Adjei Owusu",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Ali H. A. Al-dabbagh",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Bijoy Bhowmik",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Gurcan Comert",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Ali Karimoddini",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "eess.SY",
+      "cs.CV",
+      "cs.ET",
+      "cs.HC"
+    ],
+    "comment": "12 pages, 3 figures",
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.32613v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.32613v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-19",
+    "repository_urls": [],
+    "title": "Developing Traffic Signal Digital Shadows from Roadside LiDAR and SPaT Data: Automated Network Reconstruction and Vehicle Trajectory Replay"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-21_2612.32613",
+    "members": [
+      "arxiv:2612.32613"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [],
+    "orgs": [],
+    "people": [],
+    "places": [],
+    "places_status": "unspecified",
+    "tools": [
+      {
+        "confidence": 1.0,
+        "id": "github:eclipse-sumo/sumo",
+        "label": "SUMO"
+      }
+    ],
+    "topics": []
+  },
+  "first_published": "2026-12-19",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.32613",
+    "doi": "10.48550/arxiv.2612.32613",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-23T01:12:41Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.006841,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2299,
+      "out": 377
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.9729,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3892,
+    "relevance": 0.9729
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "single_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "The system was evaluated at only a single intersection using short 30-minute data captures.",
+      "what": "The authors developed a pipeline in SUMO that constructs digital shadows of signalized intersections by combining roadside LiDAR and Signal Phase and Timing (SPaT) data. Evaluated on six 30-minute recordings in Greensboro, NC, the automated process reconstructed the intersection network and replayed 3,032 vehicle trajectories with a spatial accuracy where 95% of trajectories remained within 1.9 m of observed positions (RMSE of 0.76 to 0.99 m). Vehicle counting reached 93.7% accuracy compared to manual camera counts, while replayed delay metrics accurately reflected real-world signal allocations, showing 14.0 s of waiting time for an approach with 21% green time versus 2.0-2.3 s for approaches with 64% green time.",
+      "why": "This approach automates the setup of traffic microsimulations from fixed roadside sensors, replacing labor-intensive manual intersection modeling and calibration with real-world sensor streams."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-19",
+  "work_key": "arxiv:2612.32613"
+}

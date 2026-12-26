@@ -1,0 +1,168 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Can the traffic around a vehicle help to identify it across cameras? Vehicle re-identification finds the same vehicle in different cameras, mostly by how it looks, and this often fails when many vehicles look alike. The vehicles that travel next to it, its neighbors, can help: two sightings that have the same neighbors, in similar positions, likely show the same vehicle. We introduce PEAT, which adds two cues to an existing appearance encoder: the transit time between two cameras, and the neighbors. PEAT finds which neighbors in the two cameras are the same vehicle, lets some remain unmatched, and scores how much each match supports or weakens the candidate, using how the neighbors look and how they move relative to the vehicle. Standard benchmarks keep each vehicle and not the vehicles around it, so we build evaluations from multi-camera traffic video that keep them. PEAT improves all twelve appearance encoders that we test, on all four evaluation sets. The gains are large where vehicles keep the same neighbors across cameras and small where they rarely do. Neighbors help most when a vehicle has look-alikes, and the gain grows with the number of neighbors seen in both cameras.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Seungjin Kim",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Roger Figueroa Quintero",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Vinit Katariya",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "comment": null,
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.25573v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25573v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-15",
+    "repository_urls": [],
+    "title": "When Does Surrounding Traffic Help Vehicle Re-Identification?"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-18_2612.25573",
+    "members": [
+      "arxiv:2612.25573"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [],
+    "orgs": [],
+    "people": [],
+    "places": [],
+    "places_status": "not_applicable",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-15",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.25573",
+    "doi": "10.48550/arxiv.2612.25573",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-19T23:49:15Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.005266,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 1969,
+      "out": 257
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.9186,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3674,
+    "relevance": 0.9186
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "not_applicable"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "The performance improvements depend heavily on traffic persistence, yielding substantial gains when vehicles maintain the same neighbors between cameras but minimal benefits when neighbor overlap is rare.",
+      "what": "The authors developed PEAT, a framework that augments existing vehicle appearance encoders with transit times and neighboring traffic cues to improve vehicle re-identification across cameras. Using multi-camera traffic video evaluations designed to preserve surrounding vehicles, the method matches candidate neighbors based on appearance and relative movement to adjust matching scores. Tested across four evaluation sets, PEAT consistently improved re-identification performance for all 12 baseline appearance encoders.",
+      "why": "This approach overcomes a major failure mode in standard vehicle re-identification where visual similarity causes misidentification, demonstrating that spatial-temporal context from surrounding traffic provides critical discriminative signal when visual features alone are ambiguous."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-15",
+  "work_key": "arxiv:2612.25573"
+}

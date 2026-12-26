@@ -1,0 +1,168 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "London has placed blanket 20 mph limits on over half its roads and now proposes tying 70% of borough road-safety grants to a 25% coverage quota. Yet policy debate focuses almost entirely on safety aspirations while leaving recurring economic costs uncounted. Using official UK government appraisal values, traffic counts, and 14 years of bus records across all 33 boroughs, three findings emerge. First, blanket 20 mph limits cost London £1.0 billion to £5.9 billion a year in lost time and fuel, with commercial vans, lorries, and buses bearing over half of main-road losses. Second, bus speeds have hit a 14-year low of 9.11 mph, costing £56.7 million a year per 0.25 mph drop just to maintain frequencies. Third, lower-paid working-class boroughs pay 1.9 times the income share of affluent inner London. Ten-year benefit-cost simulations reveal an Enforcement Paradox: stricter cameras on main roads destroy far more value than they save in crashes. Targeted residential calming and school-hours crossing engineering pass government value-for-money rules; blanket main-road quotas do not.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Stylianos Kampakis",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "stat.AP"
+    ],
+    "comment": "21 pages, 6 figures, 11 tables. Companion economic and distributional appraisal to arXiv:2609.37266",
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.38775v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.38775v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-23",
+    "repository_urls": [],
+    "title": "The Regressive Drag: Quantifying the Economic Cost and Distributional Impact of Blanket 20 mph Regimes and LTNs in London"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-23_2612.38775",
+    "members": [
+      "arxiv:2612.38775"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [
+      {
+        "confidence": 1.0,
+        "id": "data:traffic-sensor",
+        "label": "traffic sensor data"
+      }
+    ],
+    "methods": [],
+    "orgs": [],
+    "people": [],
+    "places": [
+      {
+        "confidence": 0.9,
+        "id": "wikidata:Q84",
+        "label": "London",
+        "role": "study_area"
+      }
+    ],
+    "places_status": "resolved",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-23",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.38775",
+    "doi": "10.48550/arxiv.2612.38775",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-25T01:15:09Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.005738,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2037,
+      "out": 298
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.9737,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3895,
+    "relevance": 0.9737
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "single_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": "14 years of",
+      "url": null,
+      "value": true
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": null,
+      "what": "Using official UK appraisal parameters, traffic counts, and 14 years of bus records across London's 33 boroughs, this study evaluated the economic and equity impacts of citywide 20 mph speed limits and Low Traffic Neighborhoods. Blanket 20 mph rules generate annual losses of £1.0 billion to £5.9 billion in extra travel time and fuel consumption, while bus speeds fell to a 14-year low of 9.11 mph, incurring £56.7 million in annual operator costs per 0.25 mph drop to sustain schedules. The resulting economic burden relative to income is 1.9 times higher in lower-income working-class boroughs than in wealthy inner-London areas.",
+      "why": "It demonstrates that blanket speed reductions on major urban corridors fail cost-benefit tests and disproportionately tax lower-income populations, whereas targeted interventions near schools and residential areas remain cost-effective."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-23",
+  "work_key": "arxiv:2612.38775"
+}

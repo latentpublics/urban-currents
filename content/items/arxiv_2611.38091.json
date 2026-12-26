@@ -1,0 +1,198 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Bike-sharing operators rely on short-term demand forecasts to rebalance fleets around metro stations, and cities rely on them to manage parking at station entrances. Deep learning models that combine metro ridership with bike activity are increasingly proposed for this task, but the evidence behind them rarely separates the value of the metro data from the value of the model and seldom includes a well-tuned statistical baseline. Operators and transit agencies therefore have little basis for deciding which forecasting system to build or whether to share metro data. Using 20 days of metro fare-collection records and 18.06 million dockless-bike records for 342 stations in Shanghai, we compare a transparent statistical pipeline, three deep learning models with and without metro inputs, and combinations, under one evaluation protocol with held-out test days. Metro data reduce forecast error by 1-3% at station level but by 10-34% for the network total. The choice among deep learning models changes station-level error by at most 3%. The statistical pipeline is as accurate as the best deep learning model at station level, has the lowest mean error for the network total and alone provides calibrated prediction intervals; its error is also 16-41% below the published scores of a graph-based model for the same raw data. For operators, a transparent statistical pipeline is a sufficient default, with deep learning as a complement at the busiest stations. For transit agencies and cities, metro data are valuable mainly for forecasting demand across the whole fleet. Accuracy claims for forecasting tools should be tested against a tuned statistical baseline.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Shuxia Pang",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Di Zhu",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Wenxiang Li",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Qiuyu Liao",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Maolin Wang",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Tianyi Li",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "cs.LG"
+    ],
+    "comment": null,
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2611.38091v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38091v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-11-26",
+    "repository_urls": [],
+    "title": "Do operators need deep learning to forecast shared-bike demand around metro stations? Evidence from Shanghai"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-11-29_2611.38091",
+    "members": [
+      "arxiv:2611.38091"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [
+      {
+        "confidence": 1.0,
+        "id": "method:deep-learning",
+        "label": "deep learning"
+      }
+    ],
+    "orgs": [],
+    "people": [],
+    "places": [
+      {
+        "confidence": 0.9,
+        "id": "wikidata:Q8686",
+        "label": "Shanghai",
+        "role": "study_area"
+      }
+    ],
+    "places_status": "resolved",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-11-26",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2611.38091",
+    "doi": "10.48550/arxiv.2611.38091",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-01T09:49:20Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.00607,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2169,
+      "out": 313
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.9761,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3904,
+    "relevance": 0.9761
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "single_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": "342 stations",
+      "url": null,
+      "value": true
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "The findings are based on a 20-day dataset from a single megacity and may not reflect performance in cities with lower transit integration or different bike-sharing usage patterns.",
+      "what": "Using 18.06 million dockless-bike trip records and 20 days of metro fare-card data across 342 stations in Shanghai, this study evaluated short-term bike-sharing demand around transit hubs. Incorporating metro data reduces network-level demand forecast errors by 10-34% while reducing station-level errors by only 1-3%. A simple, transparent statistical pipeline performed on par with complex deep learning architectures at the station level, achieved the lowest total network error, and outperformed published graph neural network benchmarks on the same dataset by 16-41%.",
+      "why": "It challenges the prevailing assumption that deep learning is necessary for dockless-bike demand prediction, demonstrating that traditional statistical models offer equivalent accuracy and better-calibrated prediction intervals with lower operational complexity."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-11-26",
+  "work_key": "arxiv:2611.38091"
+}

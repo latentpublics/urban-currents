@@ -1,0 +1,337 @@
+{
+  "badges": [
+    "code",
+    "data",
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Accurate forecasts of traffic flow, occupancy, and speed are essential for congestion management and travel planning. These variables exhibit distinct spatiotemporal patterns, and their coupled dynamics characterize the evolution of traffic conditions, such as the onset and dissipation of congestion. Existing methods often either neglect this coupling or struggle to capture the distinct dynamics of all three variables within a unified model. In this paper, we propose DeCo, a decoupled traffic state modeling framework with cross-variable coordination for forecasting flow, occupancy, and speed. Specifically, DeCo first trains a dedicated forecaster for each variable to specialize in its unique spatiotemporal dynamics. It then estimates a residual correction for each forecast by jointly leveraging the predicted trajectories and recent observations of all three variables, thereby exploiting cross-variable coupling and mitigating systematic prediction errors. We extend the flow-only PeMS03 and PeMS07 benchmarks to all three variables on their original sensors and release the aligned data. Experiments on PeMS03, PeMS04, PeMS07, and PeMS08 show that DeCo achieves the lowest mean absolute error for every variable on every dataset, up to 4.9% below RAGC, the strongest baseline. Code is available at https://github.com/lixus7/DeCo.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Du Yin",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Lindong Xie",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Xiachong Lin",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Ruiyi Yang",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Yifan Duan",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Hao Xue",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Flora Salim",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "comment": null,
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2611.28685v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.28685v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-11-21",
+    "repository_urls": [],
+    "title": "DeCo: Decoupled Traffic State Modeling with Cross-Variable Coordination"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-11-27_2611.28685",
+    "members": [
+      "arxiv:2611.28685"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:0030zas98",
+        "label": "Hong Kong Polytechnic University"
+      },
+      {
+        "confidence": null,
+        "id": "ror:03r8z3t63",
+        "label": "UNSW Sydney"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-2345-0683",
+        "label": "Du Yin"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0009-0004-2497-2338",
+        "label": "Lindong Xie"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0009-0009-6762-8365",
+        "label": "Xiachong Lin"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0009-0005-2324-6593",
+        "label": "Ruiyi Yang"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5164193004",
+        "label": "Yifan Duan"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5164113573",
+        "label": "Hao Xue"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5157970601",
+        "label": "Flora Salim"
+      }
+    ],
+    "places": [],
+    "places_status": "unspecified",
+    "tools": [],
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T11344",
+        "is_primary": true,
+        "label": "Traffic Prediction and Management Techniques",
+        "score": 1.0,
+        "subfield": "3313"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10524",
+        "is_primary": false,
+        "label": "Traffic control and management",
+        "score": 0.0001,
+        "subfield": "2207"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10698",
+        "is_primary": false,
+        "label": "Transportation Planning and Optimization",
+        "score": 0.0,
+        "subfield": "3313"
+      }
+    ]
+  },
+  "first_published": "2026-11-21",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [
+      "openalex:W28412257",
+      "openalex:W1983883318",
+      "openalex:W1986528915",
+      "openalex:W2017506082",
+      "openalex:W2283039974",
+      "openalex:W2607045400",
+      "openalex:W2756203131",
+      "openalex:W2768348081",
+      "openalex:W2903871660",
+      "openalex:W2946709941",
+      "openalex:W2962743139",
+      "openalex:W2963677766",
+      "openalex:W2965341826",
+      "openalex:W2996847713",
+      "openalex:W2997359900",
+      "openalex:W3080253043",
+      "openalex:W3123191313",
+      "openalex:W3128461917",
+      "openalex:W3170140111",
+      "openalex:W3171958173",
+      "openalex:W3193281533",
+      "openalex:W4224436100",
+      "openalex:W4285302049",
+      "openalex:W4289533938",
+      "openalex:W4297812087",
+      "openalex:W4306317966",
+      "openalex:W4308080213",
+      "openalex:W4310416691",
+      "openalex:W4312703862",
+      "openalex:W4382024637",
+      "openalex:W4382239890",
+      "openalex:W4385270240",
+      "openalex:W4385654234",
+      "openalex:W4387846860",
+      "openalex:W4391987728",
+      "openalex:W4392397350",
+      "openalex:W4395443660",
+      "openalex:W4396571445",
+      "openalex:W4396877909",
+      "openalex:W4401024533",
+      "openalex:W4401353384",
+      "openalex:W4401864135",
+      "openalex:W4403754466",
+      "openalex:W4404612021",
+      "openalex:W4409366094",
+      "openalex:W4414431948",
+      "openalex:W4415796916",
+      "openalex:W4415799108",
+      "openalex:W4416016017",
+      "openalex:W4416748959",
+      "openalex:W4417127553",
+      "openalex:W4417283702",
+      "openalex:W4417399483",
+      "openalex:W7138637845",
+      "openalex:W7138864172",
+      "openalex:W7162778778",
+      "openalex:W7171686797",
+      "openalex:W7204082559"
+    ],
+    "related_works": [
+      "openalex:W7204082559",
+      "openalex:W7127090254",
+      "openalex:W7169652157",
+      "openalex:W7138864172",
+      "openalex:W7215119440",
+      "openalex:W4366287497",
+      "openalex:W4416748959",
+      "openalex:W4406032347",
+      "openalex:W4412644156",
+      "openalex:W7169841758"
+    ]
+  },
+  "ids": {
+    "arxiv": "2611.28685",
+    "doi": "10.48550/arxiv.2611.28685",
+    "openalex": "W7239404025",
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-11-29T01:57:25Z",
+    "collectors": [
+      "arxiv",
+      "openalex"
+    ],
+    "cost_usd": 0.006077,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2035,
+      "out": 336
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.8,
+      "novelty": 0.0,
+      "relevance": 0.8617,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.5047,
+    "relevance": 0.8617
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": "https://github.com/lixus7/DeCo",
+      "value": true
+    },
+    "data_available": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": true
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "national"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": null,
+      "what": "The authors developed DeCo, a framework that forecasts traffic flow, occupancy, and speed by first training separate models for each variable's distinct spatiotemporal patterns, then applying residual corrections using cross-variable observations. Evaluation across four Caltrans Performance Measurement System datasets (PeMS03, PeMS04, PeMS07, and PeMS08) showed DeCo achieved the lowest mean absolute error across all metrics and datasets, outperforming the top baseline RAGC by up to 4.9%. The study also expanded the PeMS03 and PeMS07 benchmarks to incorporate aligned speed, flow, and occupancy data from their original sensors.",
+      "why": "Traffic forecasting models typically isolate single variables or fail to balance multi-variable interactions; DeCo provides a practical strategy to capture cross-variable dependencies without sacrificing the specific dynamics of individual traffic metrics."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-11-21",
+  "work_key": "arxiv:2611.28685"
+}

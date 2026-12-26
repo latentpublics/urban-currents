@@ -1,0 +1,166 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "We show that Generative Flow Networks (GFlowNets) recover the exact logit route choice distribution under link-additive costs and the Boltzmann reward. By combining the established GFlowNet-MaxEnt RL equivalence with the known MaxEnt RL-Recursive Logit connection, we consolidate a three-way equivalence linking generative modeling, reinforcement learning, and transportation science. Each GFlowNet training objective maps to a classical traffic assignment counterpart at matched mathematical granularity: Flow Matching to flow conservation, Detailed Balance to Dial's STOCH, Trajectory Balance to path-based logit loading. Beyond the additive case, GFlowNet supports non-additive reward functions that capture route-level features. Eight controlled experiments validate the theoretical findings and applicability of GFlowNet for route choice modeling.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Seongjin Choi",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "cs.LG"
+    ],
+    "comment": null,
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.12346v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12346v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-08",
+    "repository_urls": [],
+    "title": "Route Choice as Generative Modeling: On the Equivalence and Generalization of Logit Route Choice via Generative Flow Networks"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-11_2612.12346",
+    "members": [
+      "arxiv:2612.12346"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [
+      {
+        "confidence": 1.0,
+        "id": "method:reinforcement-learning",
+        "label": "reinforcement learning"
+      },
+      {
+        "confidence": 1.0,
+        "id": "method:traffic-assignment",
+        "label": "traffic assignment"
+      }
+    ],
+    "orgs": [],
+    "people": [],
+    "places": [],
+    "places_status": "not_applicable",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-08",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.12346",
+    "doi": "10.48550/arxiv.2612.12346",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-13T09:02:41Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.004999,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 1845,
+      "out": 248
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.8599,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.344,
+    "relevance": 0.8599
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "not_applicable"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": null,
+      "what": "This study establishes a three-way theoretical equivalence between Generative Flow Networks (GFlowNets), maximum entropy reinforcement learning, and logit-based route choice models. The authors map GFlowNet training objectives directly to classical traffic assignment techniques, showing that Flow Matching corresponds to flow conservation, Detailed Balance to Dial's STOCH algorithm, and Trajectory Balance to path-based logit loading. The theoretical framework was validated across eight controlled experiments, demonstrating GFlowNet's ability to accommodate non-additive path features.",
+      "why": "It brings modern generative modeling techniques into travel demand forecasting, enabling path choice models to incorporate complex, non-additive route preferences that traditional link-additive logit formulations cannot capture."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-08",
+  "work_key": "arxiv:2612.12346"
+}

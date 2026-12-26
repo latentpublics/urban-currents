@@ -1,0 +1,285 @@
+{
+  "badges": [
+    "published"
+  ],
+  "bibliography": {
+    "abstract": "Urban traffic management and infrastructure planning depend on network-wide knowledge of link flows, yet instrumenting every link of a road network is prohibitively expensive for most cities. This study addresses two distinct problems. The first is the Sensor Location Problem: given a limited budget, where should a small number of counting sensors be placed? The second is link flow estimation: given readings from those sensors, what are the flows on the remaining, unobserved links? We introduce CountClusterNN, a two-step framework that answers both questions using GPS trajectories from floating cars, that is, probe vehicles that report their position as they travel and therefore require no fixed roadside hardware. The first step selects sensor locations by clustering trajectory-derived link counts with the K-Medoids algorithm and placing a sensor at each cluster medoid. The second step trains a neural network to map counts at the selected links to counts on the full network. The two steps are deliberately decoupled: placement is decided once from probe data alone, and the estimator is then fitted to that fixed sensor set. Because the estimator is trained entirely on probe-derived counts, no ground-truth flow data are required at any training stage, and the placement stage can be performed before any fixed sensors are installed. Evaluation on a calibrated microscopic simulation of Tartu, Estonia, validated to within 10% of real-world hourly counts, shows that 20 sensors (0.42% of the network’s 4,718 links) at a 25% probe penetration rate estimate link-level flows on a held-out day with a mean absolute error of 5.0 vehicles per hour, or 12.8% in weighted absolute percentage terms against a mean link-hour flow of 39.1 vehicles per hour. In this network, estimation quality is only mildly sensitive to the placement rule within the resolution of the observed training variability, and, at the network-aggregate level, total daily trip counts are recovered to within 0.03%. Requiring only aggregated link counts, the framework offers cities a low-cost route to network-wide flow monitoring from partial sensor coverage.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Novin Shahroudi",
+        "openalex": "A5040524631",
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Kaveh Khoshkhah",
+        "openalex": "A5030271195",
+        "orcid": "https://orcid.org/0000-0003-4777-804X"
+      },
+      {
+        "institutions": [],
+        "name": "Mozhgan Pourmoradnasseri",
+        "openalex": "A5010119890",
+        "orcid": "https://orcid.org/0000-0002-2092-816X"
+      },
+      {
+        "institutions": [],
+        "name": "Sacha Baclet",
+        "openalex": "A5066212279",
+        "orcid": "https://orcid.org/0000-0003-2114-8680"
+      },
+      {
+        "institutions": [],
+        "name": "Romain Rumpler",
+        "openalex": "A5064589409",
+        "orcid": "https://orcid.org/0000-0002-6555-531X"
+      }
+    ],
+    "categories": [],
+    "comment": null,
+    "primary_location": {
+      "landing_page_url": "https://doi.org/10.1007/s44327-026-00417-7",
+      "pdf_url": null,
+      "source_id": "S5407042847",
+      "source_name": "Discover Cities",
+      "type": "journal",
+      "version": "publishedVersion"
+    },
+    "publication_date": "2026-11-21",
+    "repository_urls": [],
+    "title": "Data-driven sensor placement and link flow estimation for urban traffic monitoring from floating car trajectories"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-11-23_10.1007/s44327-0",
+    "members": [
+      "doi:10.1007/s44327-026-00417-7"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [
+      {
+        "confidence": 1.0,
+        "id": "method:deep-learning",
+        "label": "deep learning"
+      }
+    ],
+    "orgs": [],
+    "people": [
+      {
+        "confidence": null,
+        "id": "openalex:A5040524631",
+        "label": "Novin Shahroudi"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0003-4777-804X",
+        "label": "Kaveh Khoshkhah"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-2092-816X",
+        "label": "Mozhgan Pourmoradnasseri"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0003-2114-8680",
+        "label": "Sacha Baclet"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-6555-531X",
+        "label": "Romain Rumpler"
+      }
+    ],
+    "places": [],
+    "places_status": "unspecified",
+    "tools": [],
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T11344",
+        "is_primary": true,
+        "label": "Traffic Prediction and Management Techniques",
+        "score": 0.7202,
+        "subfield": "3313"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10524",
+        "is_primary": false,
+        "label": "Traffic control and management",
+        "score": 0.2291,
+        "subfield": "2207"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10698",
+        "is_primary": false,
+        "label": "Transportation Planning and Optimization",
+        "score": 0.012,
+        "subfield": "3313"
+      }
+    ]
+  },
+  "first_published": "2026-11-21",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [
+      "openalex:W1498436455",
+      "openalex:W1689711448",
+      "openalex:W1999220758",
+      "openalex:W2081120846",
+      "openalex:W2083620785",
+      "openalex:W2085602300",
+      "openalex:W2108658848",
+      "openalex:W2542482265",
+      "openalex:W2790813695",
+      "openalex:W2894692710",
+      "openalex:W2907492528",
+      "openalex:W2908710887",
+      "openalex:W2914639497",
+      "openalex:W2964121744",
+      "openalex:W3009536125",
+      "openalex:W3022070552",
+      "openalex:W3109602317",
+      "openalex:W3209449522",
+      "openalex:W3211519864",
+      "openalex:W4224249431",
+      "openalex:W4285405251",
+      "openalex:W4289884368",
+      "openalex:W4307810831",
+      "openalex:W4308068707",
+      "openalex:W4385248750",
+      "openalex:W4386069542",
+      "openalex:W4388136151",
+      "openalex:W4388482943",
+      "openalex:W4390492410",
+      "openalex:W4393445892",
+      "openalex:W4396695389",
+      "openalex:W4402438362",
+      "openalex:W4403608874",
+      "openalex:W4404914668",
+      "openalex:W4406195478",
+      "openalex:W4407554305",
+      "openalex:W4407714091",
+      "openalex:W4407978515",
+      "openalex:W4410357252"
+    ],
+    "related_works": [
+      "openalex:W1775963386",
+      "openalex:W3011075795",
+      "openalex:W2579194258",
+      "openalex:W6980988745",
+      "openalex:W2997156326",
+      "openalex:W7006598526",
+      "openalex:W2571912382",
+      "openalex:W7233674838",
+      "openalex:W117569534",
+      "openalex:W7062828776"
+    ]
+  },
+  "ids": {
+    "arxiv": null,
+    "doi": "10.1007/s44327-026-00417-7",
+    "openalex": "W7237338366",
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "whitelist-membership",
+    "collected_at": "2026-11-25T04:04:32Z",
+    "collectors": [
+      "openalex"
+    ],
+    "cost_usd": 0.0,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 0,
+      "out": 0
+    }
+  },
+  "publication_status": {
+    "detected_at": "2026-11-23T01:40:51Z",
+    "doi": "10.1007/s44327-026-00417-7",
+    "journal": "Discover Cities",
+    "source_id": "S5407042847",
+    "state": "published"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.2,
+      "novelty": 0.0,
+      "relevance": 1.0,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.44,
+    "relevance": 1.0
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "single_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": "20 sensors",
+      "url": null,
+      "value": true
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "The system was evaluated on a microscopic traffic simulation of a single city rather than empirical physical sensor deployments.",
+      "what": "CountClusterNN uses GPS probe vehicle trajectories to select optimal roadside sensor locations via K-Medoids clustering and subsequently train a neural network that reconstructs traffic flows across unobserved roads. Evaluated on a calibrated simulation of Tartu, Estonia (4,718 links), placing just 20 sensors (0.42% network coverage) with a 25% probe penetration rate estimated link flows on a test day with a mean absolute error of 5.0 vehicles per hour (12.8% weighted absolute percentage error) and recovered total daily trips within 0.03%.",
+      "why": "The framework enables cities to deploy minimal counting hardware and infer full-network traffic flows without needing ground-truth volume data for training."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-11-26",
+  "work_key": "doi:10.1007/s44327-026-00417-7"
+}

@@ -51,23 +51,154 @@
   "entities": {
     "data": [],
     "methods": [],
-    "orgs": [],
-    "people": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:02zhqgq86",
+        "label": "University of Hong Kong"
+      },
+      {
+        "confidence": null,
+        "id": "ror:05yb3w112",
+        "label": "Singapore-MIT Alliance for Research and Technology"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "openalex:A5170307904",
+        "label": "Shiyuan Zhang"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-5846-724X",
+        "label": "Can Rong"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5170406260",
+        "label": "Hongyang Du"
+      }
+    ],
     "places": [],
     "places_status": "unspecified",
     "tools": [],
-    "topics": []
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T11980",
+        "is_primary": true,
+        "label": "Human Mobility and Location-Based Analysis",
+        "score": 0.7349,
+        "subfield": "3313"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T11344",
+        "is_primary": false,
+        "label": "Traffic Prediction and Management Techniques",
+        "score": 0.0905,
+        "subfield": "3313"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10698",
+        "is_primary": false,
+        "label": "Transportation Planning and Optimization",
+        "score": 0.0558,
+        "subfield": "3313"
+      }
+    ]
   },
   "first_published": "2026-12-19",
   "graph": {
     "cited_by_count": 0,
-    "referenced_works": [],
-    "related_works": []
+    "referenced_works": [
+      "openalex:W1982300822",
+      "openalex:W1991898587",
+      "openalex:W2003447360",
+      "openalex:W2025720061",
+      "openalex:W2048710809",
+      "openalex:W2050049213",
+      "openalex:W2075965721",
+      "openalex:W2086234878",
+      "openalex:W2102148524",
+      "openalex:W2129343844",
+      "openalex:W2143668817",
+      "openalex:W2146950091",
+      "openalex:W2153207204",
+      "openalex:W2432004435",
+      "openalex:W2554314924",
+      "openalex:W2558600380",
+      "openalex:W2587088492",
+      "openalex:W2617539464",
+      "openalex:W2622068151",
+      "openalex:W2751802138",
+      "openalex:W2766820687",
+      "openalex:W2768661886",
+      "openalex:W2910790589",
+      "openalex:W2914592219",
+      "openalex:W3132250316",
+      "openalex:W3180281962",
+      "openalex:W3216866735",
+      "openalex:W4224315048",
+      "openalex:W4241653265",
+      "openalex:W4285794683",
+      "openalex:W4310416691",
+      "openalex:W4378189609",
+      "openalex:W4385562623",
+      "openalex:W4388191514",
+      "openalex:W4390100390",
+      "openalex:W4391756091",
+      "openalex:W4396843983",
+      "openalex:W4401857602",
+      "openalex:W4402114587",
+      "openalex:W4403981018",
+      "openalex:W4404611716",
+      "openalex:W4406191240",
+      "openalex:W4406258387",
+      "openalex:W4409348437",
+      "openalex:W4412536300",
+      "openalex:W4412876880",
+      "openalex:W4412877065",
+      "openalex:W4414979713",
+      "openalex:W4415203463",
+      "openalex:W4415796908",
+      "openalex:W4416257550",
+      "openalex:W4416257881",
+      "openalex:W7114799522",
+      "openalex:W7123802714",
+      "openalex:W7130378252",
+      "openalex:W7133187492",
+      "openalex:W7133204074",
+      "openalex:W7133245391",
+      "openalex:W7133708632",
+      "openalex:W7138161163",
+      "openalex:W7154624939",
+      "openalex:W7158579630",
+      "openalex:W7160058424",
+      "openalex:W7162415671",
+      "openalex:W7163374630",
+      "openalex:W7204108153",
+      "openalex:W7204464891"
+    ],
+    "related_works": [
+      "openalex:W2329156817",
+      "openalex:W2903825916",
+      "openalex:W2581450275",
+      "openalex:W1976765015",
+      "openalex:W2345981940",
+      "openalex:W6884979845",
+      "openalex:W2303539762",
+      "openalex:W6966156589",
+      "openalex:W2977365006",
+      "openalex:W7099386690"
+    ]
   },
   "ids": {
     "arxiv": "2612.31914",
     "doi": "10.48550/arxiv.2612.31914",
-    "openalex": null,
+    "openalex": "W7253928179",
     "pmid": null
   },
   "provenance": {
@@ -75,7 +206,8 @@
     "classifier_version": "clf-v2-2026-08-13",
     "collected_at": "2026-12-22T02:37:42Z",
     "collectors": [
-      "arxiv"
+      "arxiv",
+      "openalex"
     ],
     "cost_usd": 0.004876,
     "llm": {
@@ -163,6 +295,6 @@
     }
   },
   "track": "papers",
-  "updated": "2026-12-19",
+  "updated": "2026-12-26",
   "work_key": "arxiv:2612.31914"
 }

@@ -4,7 +4,12 @@
     "abstract": null,
     "authors": [
       {
-        "institutions": [],
+        "institutions": [
+          {
+            "name": "City University of Hong Kong",
+            "ror": "03q8dnn23"
+          }
+        ],
         "name": "Nuo CHEN",
         "openalex": "A5152240037",
         "orcid": "https://orcid.org/0009-0000-4596-5138"
@@ -25,7 +30,7 @@
     "title": "A multiscale assessment of 311 drainage requests following heavy precipitation in six United States cities"
   },
   "cluster": {
-    "cluster_id": "clu_2026-12-24_10.1016/j.compen",
+    "cluster_id": "clu_2026-12-25_10.1016/j.compen",
     "members": [
       "doi:10.1016/j.compenvurbsys.2026.102586"
     ],
@@ -34,7 +39,13 @@
   "entities": {
     "data": [],
     "methods": [],
-    "orgs": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:03q8dnn23",
+        "label": "City University of Hong Kong"
+      }
+    ],
     "people": [
       {
         "confidence": null,
@@ -48,27 +59,27 @@
     "topics": [
       {
         "confidence": null,
-        "id": "openalex:T11119",
-        "is_primary": true,
-        "label": "Urban Stormwater Management Solutions",
-        "score": 0.6782,
-        "subfield": "2305"
-      },
-      {
-        "confidence": null,
         "id": "openalex:T10930",
-        "is_primary": false,
+        "is_primary": true,
         "label": "Flood Risk Assessment and Management",
-        "score": 0.3066,
+        "score": 0.9609,
         "subfield": "2306"
       },
       {
         "confidence": null,
-        "id": "openalex:T10757",
+        "id": "openalex:T11119",
         "is_primary": false,
-        "label": "Geographic Information Systems Studies",
-        "score": 0.0017,
-        "subfield": "3305"
+        "label": "Urban Stormwater Management Solutions",
+        "score": 0.0377,
+        "subfield": "2305"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10330",
+        "is_primary": false,
+        "label": "Hydrology and Watershed Management Studies",
+        "score": 0.0001,
+        "subfield": "2312"
       }
     ]
   },
@@ -135,7 +146,7 @@
   "provenance": {
     "abstract_source": "none",
     "classifier_version": "whitelist-membership",
-    "collected_at": "2026-12-26T01:03:45Z",
+    "collected_at": "2026-12-27T00:31:45Z",
     "collectors": [
       "openalex"
     ],
@@ -182,6 +193,6 @@
     "en": null
   },
   "track": "papers",
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "work_key": "doi:10.1016/j.compenvurbsys.2026.102586"
 }

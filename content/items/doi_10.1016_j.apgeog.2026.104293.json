@@ -1,22 +1,63 @@
 {
-  "badges": [],
+  "badges": [
+    "published"
+  ],
   "bibliography": {
-    "abstract": null,
+    "abstract": "This study examines four pilot free trade zones (FTZs) in the Yangtze River Delta, China. Using 2018–2023 data on high-tech enterprises (HTEs), technology-based SMEs (TSMEs), FTZ boundaries, and GlobeLand30 land use, we construct a grid-year panel and apply boundary difference-in-differences (BD-DID), spatial spillover, and distance-decay models to assess innovative firm agglomeration within and beyond FTZs. Results indicate three main patterns. (1) Innovative firm numbers within FTZs grew substantially during 2018–2023. Effects accumulated gradually, reaching relatively high levels two to three years after implementation. (2) FTZ establishment significantly increased agglomeration in grids inside the zones relative to nearby grids outside their boundaries in the same cities. Effects varied across zones: the Anhui FTZ saw increased agglomeration of both firm types; the effect on HTEs was more pronounced in the Jiangsu FTZ, while that on TSMEs was stronger in the Zhejiang FTZ. The estimated increase in the Lingang area was relatively modest. (3) Effects were concentrated mainly within FTZs, with some spillover responses in nearby areas beyond their boundaries, and generally declined with distance. Specifically, the Anhui FTZ exhibited a relatively continuous positive response across the outer rings. The Jiangsu FTZ's response was more concentrated within the zone; the Zhejiang FTZ combined within-zone agglomeration with positive responses nearby. The Lingang area showed relatively weak responses beyond its boundary. These findings reveal cross-zone differences in FTZ effects on innovative firm agglomeration and offer theoretical insights for high-quality development of innovation resources in other FTZs.",
     "authors": [
       {
-        "institutions": [],
+        "institutions": [
+          {
+            "name": "Chinese Academy of Sciences",
+            "ror": "034t30j35"
+          },
+          {
+            "name": "Nanjing Institute of Geography and Limnology",
+            "ror": "03k6r8t20"
+          },
+          {
+            "name": "University of Chinese Academy of Sciences",
+            "ror": "05qbk4x57"
+          }
+        ],
         "name": "Hao Wu",
         "openalex": "A5170736872",
         "orcid": null
       },
       {
-        "institutions": [],
+        "institutions": [
+          {
+            "name": "Chinese Academy of Sciences",
+            "ror": "034t30j35"
+          },
+          {
+            "name": "Nanjing Institute of Geography and Limnology",
+            "ror": "03k6r8t20"
+          }
+        ],
         "name": "梁双波",
         "openalex": "A5061844911",
-        "orcid": null
+        "orcid": "https://orcid.org/0009-0002-8279-6585"
       },
       {
-        "institutions": [],
+        "institutions": [
+          {
+            "name": "Nanjing Normal University",
+            "ror": "036trcv74"
+          },
+          {
+            "name": "Chinese Academy of Sciences",
+            "ror": "034t30j35"
+          },
+          {
+            "name": "Nanjing Institute of Geography and Limnology",
+            "ror": "03k6r8t20"
+          },
+          {
+            "name": "University of Chinese Academy of Sciences",
+            "ror": "05qbk4x57"
+          }
+        ],
         "name": "Hanyu Xi",
         "openalex": "A5101235795",
         "orcid": null
@@ -44,9 +85,36 @@
     "merge_basis": "singleton"
   },
   "entities": {
-    "data": [],
+    "data": [
+      {
+        "confidence": 1.0,
+        "id": "data:land-use",
+        "label": "land use data"
+      }
+    ],
     "methods": [],
-    "orgs": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:034t30j35",
+        "label": "Chinese Academy of Sciences"
+      },
+      {
+        "confidence": null,
+        "id": "ror:03k6r8t20",
+        "label": "Nanjing Institute of Geography and Limnology"
+      },
+      {
+        "confidence": null,
+        "id": "ror:05qbk4x57",
+        "label": "University of Chinese Academy of Sciences"
+      },
+      {
+        "confidence": null,
+        "id": "ror:036trcv74",
+        "label": "Nanjing Normal University"
+      }
+    ],
     "people": [
       {
         "confidence": null,
@@ -64,8 +132,15 @@
         "label": "Hanyu Xi"
       }
     ],
-    "places": [],
-    "places_status": "not_attempted",
+    "places": [
+      {
+        "confidence": 0.9,
+        "id": "wikidata:Q148",
+        "label": "China",
+        "role": "study_area"
+      }
+    ],
+    "places_status": "resolved",
     "tools": [],
     "topics": [
       {
@@ -167,14 +242,17 @@
     "pmid": null
   },
   "provenance": {
-    "abstract_source": "none",
+    "abstract_source": "openalex",
     "classifier_version": "whitelist-membership",
     "collected_at": "2026-12-25T01:15:40Z",
     "collectors": [
       "openalex"
     ],
     "cost_usd": 0.0,
-    "llm": null,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
     "pipeline_version": "0.2.0",
     "tokens": {
       "in": 0,
@@ -196,26 +274,66 @@
   "schema_version": "0.2.0",
   "scores": {
     "components": {
-      "artifact_completeness": 0.0,
+      "artifact_completeness": 0.2,
       "novelty": 0.0,
       "relevance": 1.0,
       "source_multiplicity": 0.0
     },
-    "headline": 0.0,
+    "headline": 0.44,
     "relevance": 1.0
   },
   "signals": {
-    "code_available": null,
-    "data_available": null,
-    "geographic_scope": null,
-    "is_retracted": null,
-    "sample_size_reported": null,
-    "temporal_coverage_reported": null
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "multi_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": "2018–2023",
+      "url": null,
+      "value": true
+    }
   },
   "summary": {
-    "en": null
+    "en": {
+      "caveats": null,
+      "what": "The authors applied boundary difference-in-differences, spatial spillover, and distance-decay models to 2018–2023 grid-level panel data covering high-tech enterprises and technology-based small and medium enterprises across four pilot free trade zones in China's Yangtze River Delta. Pilot free trade zone status significantly boosted within-zone firm agglomeration, with impact peaking two to three years post-implementation, but demonstrated strong spatial heterogeneity across sub-regions: Anhui attracted both firm types, Jiangsu favored high-tech enterprises, Zhejiang concentrated technology SMEs, and Shanghai's Lingang area showed minimal spillover.",
+      "why": "It shows that uniform free trade zone policy designations produce highly divergent spatial and sector-specific outcomes depending on the target region's underlying context, undercutting the assumption that zone creation uniformly drives spatial spillovers into adjacent areas."
+    }
   },
   "track": "papers",
-  "updated": "2026-12-23",
+  "updated": "2026-12-26",
   "work_key": "doi:10.1016/j.apgeog.2026.104293"
 }

@@ -1,0 +1,168 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Environmental urban vulnerability can be assessed through composite indicators summarising multiple environmental pressures. Standard global weighting methods use the same weights throughout the study area, even when the relationships between individual indicators and cumulative environmental pressures vary locally. We propose a Bayesian spatial one-factor model that estimates a single area-wide index on a common scale and uses spatially varying loadings to show which indicators are more strongly associated with the index in different parts of the study area. An anchor loading sets the common scale, and each non-reference loading is decomposed into an area-wide component and a local deviation. Spatial dependence in both the latent factor and the loading deviations is represented through intrinsic conditional autoregressive (ICAR) priors, and Bayesian inference is performed using integrated nested Laplace approximations (INLA). The proposed framework is applied to construct an environmental vulnerability index in the municipality of Bologna, Italy, using 18 environmental variables observed across 185 1km$^2$ cells. The estimated loadings reveal spatial heterogeneity in the associations between individual indicators and the latent factor. A simulation study complements the empirical analysis, showing that allowing spatially varying loadings improves the recovery of heterogeneous measurement relationships, whereas improvements in latent-factor recovery are less consistent.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Marika D'Agostini",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Massimo Ventrucci",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Andrea Ranzi",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "stat.AP",
+      "stat.ME"
+    ],
+    "comment": "Main text: 24 pages, 13 figures; Appendix: 22 pages, 11 figures",
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.36598v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.36598v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-22",
+    "repository_urls": [],
+    "title": "A Bayesian Factor Model with Spatially Varying Loadings for Environmental Vulnerability Assessment"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-25_2612.36598",
+    "members": [
+      "arxiv:2612.36598"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [],
+    "orgs": [],
+    "people": [],
+    "places": [],
+    "places_status": "unspecified",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-22",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.36598",
+    "doi": "10.48550/arxiv.2612.36598",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-27T00:31:38Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.005693,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2001,
+      "out": 299
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.9312,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3725,
+    "relevance": 0.9312
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "single_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "While the spatially varying loadings successfully capture local variations in indicator importance, the simulation study demonstrated that they provide less consistent improvements in recovering the underlying latent index values themselves.",
+      "what": "The authors developed a Bayesian spatial one-factor model with spatially varying loadings to construct an environmental vulnerability index across 185 1km² grid cells in Bologna, Italy, using 18 environmental indicators. Fitted via integrated nested Laplace approximations (INLA) with intrinsic conditional autoregressive (ICAR) priors, the model decomposes loadings into global components and local spatial deviations. Simulation results confirm that incorporating spatially varying loadings improves the retrieval of localized indicator-factor relationships compared to fixed-weight models.",
+      "why": "Environmental composite indices typically apply uniform weights across an entire region, whereas this method measures how the relative importance of specific environmental stressors shifts across urban space."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-22",
+  "work_key": "arxiv:2612.36598"
+}

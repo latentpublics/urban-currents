@@ -63,23 +63,93 @@
         "label": "spatial clustering"
       }
     ],
-    "orgs": [],
-    "people": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:024c2fq17",
+        "label": "Sharif University of Technology"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "openalex:A5169338874",
+        "label": "Abbas Azari"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5170374661",
+        "label": "Reza Goudarzi"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-9835-4493",
+        "label": "Hamid Reza Rabiee"
+      }
+    ],
     "places": [],
     "places_status": "unspecified",
     "tools": [],
-    "topics": []
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T11980",
+        "is_primary": true,
+        "label": "Human Mobility and Location-Based Analysis",
+        "score": 0.9868,
+        "subfield": "3313"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T12325",
+        "is_primary": false,
+        "label": "Urban Design and Spatial Analysis",
+        "score": 0.0071,
+        "subfield": "3322"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T11911",
+        "is_primary": false,
+        "label": "Spatial and Panel Data Analysis",
+        "score": 0.0013,
+        "subfield": "2002"
+      }
+    ]
   },
   "first_published": "2026-12-19",
   "graph": {
     "cited_by_count": 0,
-    "referenced_works": [],
-    "related_works": []
+    "referenced_works": [
+      "openalex:W1541771177",
+      "openalex:W1982300822",
+      "openalex:W1987767032",
+      "openalex:W2118898434",
+      "openalex:W2131586477",
+      "openalex:W2321125791",
+      "openalex:W3021336633",
+      "openalex:W3084405808",
+      "openalex:W3141649405",
+      "openalex:W3212173706",
+      "openalex:W4400024675"
+    ],
+    "related_works": [
+      "openalex:W2403532842",
+      "openalex:W2966537666",
+      "openalex:W3136633361",
+      "openalex:W3007698898",
+      "openalex:W1466952224",
+      "openalex:W1986050349",
+      "openalex:W7242209508",
+      "openalex:W2990204573",
+      "openalex:W2755724965",
+      "openalex:W2027751631"
+    ]
   },
   "ids": {
     "arxiv": "2612.32265",
     "doi": "10.48550/arxiv.2612.32265",
-    "openalex": null,
+    "openalex": "W7253928147",
     "pmid": null
   },
   "provenance": {
@@ -87,7 +157,8 @@
     "classifier_version": "clf-v2-2026-08-13",
     "collected_at": "2026-12-23T01:12:41Z",
     "collectors": [
-      "arxiv"
+      "arxiv",
+      "openalex"
     ],
     "cost_usd": 0.005726,
     "llm": {
@@ -175,6 +246,6 @@
     }
   },
   "track": "papers",
-  "updated": "2026-12-19",
+  "updated": "2026-12-26",
   "work_key": "arxiv:2612.32265"
 }

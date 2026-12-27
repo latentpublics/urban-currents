@@ -1,0 +1,155 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Mapping pedestrian mean radiant temperature (\\tmrt) across a city requires estimating how buildings, trees, and ground surfaces redistribute radiation as they warm and cool. This study introduces RayMRT, a GPU-accelerated model that couples three-dimensional ray tracing with transient heat conduction through roofs, walls, and ground surfaces. RayMRT reuses visibility calculations across time steps to resolve vegetation transmission and multiple shortwave and longwave reflections at 1-m resolution. Model verification used analytical and independent numerical solutions. Field evaluation drew on four datasets from Phoenix, USA, and Gothenburg, Sweden. Across 566 observations in three low-rise Phoenix neighborhoods, the root mean square error in \\tmrt\\ was 5.16~$^\\circ$C for RayMRT and 5.94~$^\\circ$C for SOLWEIG-LEB with leaf area density used for canopy attenuation and leaf energy balance disabled. At measurement locations in one neighborhood, RayMRT reproduced observed contrasts between coated and asphalt streets to within 0.8~$^\\circ$C across four periods on one summer day. In an 11.6~km$^2$ district, raising pavement albedo from 0.15 to 0.35 increased simulated midday \\tmrt\\ over treated streets by 3.4~$^\\circ$C in RayMRT and 5.5~$^\\circ$C in SOLWEIG-LEB. After sunset, RayMRT simulated a decrease of 0.8~$^\\circ$C as cooler pavement emitted less longwave radiation. SOLWEIG-LEB simulated no change. In a 72-step benchmark over 0.6~km$^2$ with different output schedules, end-to-end runtimes were 97~s for RayMRT and 1,246~s for SOLWEIG-LEB. RayMRT provides an open-source tool for evaluating how changes in urban materials affect pedestrian radiant exposure throughout the day.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Shengao Yi",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "cs.CY"
+    ],
+    "comment": null,
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.39453v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39453v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-23",
+    "repository_urls": [],
+    "title": "RayMRT: A GPU-accelerated model for city-scale pedestrian mean radiant temperature mapping"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-25_2612.39453",
+    "members": [
+      "arxiv:2612.39453"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [],
+    "orgs": [],
+    "people": [],
+    "places": [],
+    "places_status": "unspecified",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-23",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.39453",
+    "doi": "10.48550/arxiv.2612.39453",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-27T00:31:34Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.006505,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2351,
+      "out": 331
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.9357,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3743,
+    "relevance": 0.9357
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "multi_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": "566 observations",
+      "url": null,
+      "value": true
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": null,
+      "what": "The authors developed RayMRT, an open-source, GPU-accelerated model that combines 3D ray tracing with transient heat conduction to map pedestrian mean radiant temperature at 1-m spatial resolution. Evaluated across 566 field observations in Phoenix and Gothenburg, the model achieved a root mean square error of 5.16°C, outperforming SOLWEIG-LEB (5.94°C) while running 13 times faster in a 72-time-step benchmark over 0.6 km². RayMRT accurately captured post-sunset cooling from high-albedo pavements (-0.8°C), whereas SOLWEIG-LEB registered no change.",
+      "why": "Urban microclimate models can now simulate complex, transient surface heat fluxes and multi-bounce radiation across whole city districts in minutes rather than hours, allowing practitioners to evaluate how pavement materials and canopy structures alter pedestrian heat exposure day and night."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-23",
+  "work_key": "arxiv:2612.39453"
+}

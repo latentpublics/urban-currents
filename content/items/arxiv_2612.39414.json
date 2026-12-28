@@ -1,0 +1,186 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Pedestrian heat stress varies significantly across urban space, yet street-scale thermal modeling remains computationally demanding for evaluating alternative urban designs. Here, we develop SHADE-UTCI, a physics-hybrid emulator that combines deterministic shadow computation with learned radiative and surface temperature processes. Trained on 1-m resolution simulations from eight US cities, SHADE-UTCI reproduced the Universal Thermal Climate Index (UTCI) simulated by SOLWEIG with a city-averaged mean absolute error of 0.047~$^\\circ$C, increasing to 0.181~$^\\circ$C in the independently held-out city of New York. Incorporating deterministic shading reduced the root mean squared error of UTCI by 48\\% in a matched architecture comparison. Against independent field observations in Phoenix and Dortmund, replacing SOLWEIG with SHADE-UTCI changed mean absolute errors by less than 0.3~$^\\circ$C. Across 50 tree and building interventions in nine cities, SHADE-UTCI reproduced the direction of simulated thermal changes for 99.6\\% of affected pixel-hours within 10 m of the interventions. End-to-end runtime benchmarks indicated a 22-fold acceleration over GPU-accelerated SOLWEIG. We deploy SHADE-UTCI in Shadeprint, a browser-based application that enables interactive evaluation of street-scale heat stress and urban design interventions in cities worldwide. These results establish a computational approach for integrating fine-scale thermal modeling into urban planning and design.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Shengao Yi",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Tianhong Zhao",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Paolo Santi",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Xiaojiang Li",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Carlo Ratti",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "cs.CY"
+    ],
+    "comment": null,
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.39414v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39414v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-23",
+    "repository_urls": [],
+    "title": "Physics-hybrid emulation preserves street-scale thermal responses to urban design interventions"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-26_2612.39414",
+    "members": [
+      "arxiv:2612.39414"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [],
+    "orgs": [],
+    "people": [],
+    "places": [
+      {
+        "confidence": 0.9,
+        "id": "wikidata:Q60",
+        "label": "New York City",
+        "role": "study_area"
+      }
+    ],
+    "places_status": "resolved",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-23",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.39414",
+    "doi": "10.48550/arxiv.2612.39414",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-28T00:52:22Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.006475,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2151,
+      "out": 361
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.9228,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3691,
+    "relevance": 0.9228
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "multi_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "The emulator's accuracy was evaluated against simulated outputs from SOLWEIG rather than dense empirical thermal sensor networks, meaning its performance is bounded by the accuracy of the underlying numerical model.",
+      "what": "Researchers built SHADE-UTCI, a physics-hybrid emulator combining explicit shadow calculations with machine learning to model microclimate thermal stress at 1 m resolution. Trained on 1-m simulations across eight US cities, the model reproduced SOLWEIG-simulated Universal Thermal Climate Index values with a city-averaged mean absolute error of 0.047 °C and 0.181 °C in an unseen city (New York). Across 50 urban canopy interventions in nine cities, it correctly identified the direction of thermal change in 99.6% of pixel-hours near interventions while achieving a 22-fold speedup over GPU-accelerated SOLWEIG.",
+      "why": "Urban designers can now run real-time, interactive street-scale heat stress evaluations directly in a web browser without sacrificing the physical accuracy of slow, high-resolution microclimate simulations."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-23",
+  "work_key": "arxiv:2612.39414"
+}

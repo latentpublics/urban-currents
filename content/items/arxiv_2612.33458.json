@@ -74,23 +74,172 @@
         "label": "deep learning"
       }
     ],
-    "orgs": [],
-    "people": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:00pfxsh56",
+        "label": "Institute for Cross-Disciplinary Physics and Complex Systems"
+      },
+      {
+        "confidence": null,
+        "id": "ror:01yj56c84",
+        "label": "Beijing Jiaotong University"
+      },
+      {
+        "confidence": null,
+        "id": "ror:01j33xk10",
+        "label": "Fondazione Bruno Kessler"
+      },
+      {
+        "confidence": null,
+        "id": "ror:02gfc7t72",
+        "label": "Consejo Superior de Investigaciones Científicas"
+      },
+      {
+        "confidence": null,
+        "id": "ror:00te2x188",
+        "label": "Institute for Scientific Interchange"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "openalex:A5098921352",
+        "label": "Federico Bellisardi"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0003-0376-149X",
+        "label": "Erjian Liu"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0001-6964-9877",
+        "label": "Massimiliano Luca"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0003-1275-2333",
+        "label": "Bruno Lepri"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-8756-5535",
+        "label": "Mattia Mazzoli"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0003-2499-6095",
+        "label": "José J. Ramasco"
+      }
+    ],
     "places": [],
     "places_status": "unspecified",
     "tools": [],
-    "topics": []
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T11980",
+        "is_primary": true,
+        "label": "Human Mobility and Location-Based Analysis",
+        "score": 0.9849,
+        "subfield": "3313"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T12325",
+        "is_primary": false,
+        "label": "Urban Design and Spatial Analysis",
+        "score": 0.011,
+        "subfield": "3322"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10298",
+        "is_primary": false,
+        "label": "Urban Transport and Accessibility",
+        "score": 0.0016,
+        "subfield": "3313"
+      }
+    ]
   },
   "first_published": "2026-12-20",
   "graph": {
     "cited_by_count": 0,
-    "referenced_works": [],
-    "related_works": []
+    "referenced_works": [
+      "openalex:W630650518",
+      "openalex:W1036402534",
+      "openalex:W1569822825",
+      "openalex:W1578991198",
+      "openalex:W1726344143",
+      "openalex:W1804959266",
+      "openalex:W1882303714",
+      "openalex:W1883704353",
+      "openalex:W1963905090",
+      "openalex:W1978220319",
+      "openalex:W1982085508",
+      "openalex:W1982300822",
+      "openalex:W1985514943",
+      "openalex:W1987228002",
+      "openalex:W1987233492",
+      "openalex:W1987264627",
+      "openalex:W1990898695",
+      "openalex:W2000877245",
+      "openalex:W2013598124",
+      "openalex:W2015480405",
+      "openalex:W2024220066",
+      "openalex:W2026169687",
+      "openalex:W2034636363",
+      "openalex:W2055195882",
+      "openalex:W2085009188",
+      "openalex:W2090978188",
+      "openalex:W2097225206",
+      "openalex:W2097699073",
+      "openalex:W2103785998",
+      "openalex:W2106076422",
+      "openalex:W2129343844",
+      "openalex:W2134946452",
+      "openalex:W2137558058",
+      "openalex:W2144512297",
+      "openalex:W2148616314",
+      "openalex:W2153207204",
+      "openalex:W2164631912",
+      "openalex:W2273232783",
+      "openalex:W2318951588",
+      "openalex:W2518756180",
+      "openalex:W2547314356",
+      "openalex:W2760942449",
+      "openalex:W2970090621",
+      "openalex:W2981599999",
+      "openalex:W2988986279",
+      "openalex:W2996691396",
+      "openalex:W2999615587",
+      "openalex:W3113518808",
+      "openalex:W3165093051",
+      "openalex:W3173976444",
+      "openalex:W3214685769",
+      "openalex:W4237581886",
+      "openalex:W4283077289",
+      "openalex:W4300990168",
+      "openalex:W4382989325"
+    ],
+    "related_works": [
+      "openalex:W4401045442",
+      "openalex:W4223929792",
+      "openalex:W2983536722",
+      "openalex:W3120567415",
+      "openalex:W4410942496",
+      "openalex:W4295046447",
+      "openalex:W4387466337",
+      "openalex:W4414590410",
+      "openalex:W2273232783",
+      "openalex:W2752913624"
+    ]
   },
   "ids": {
     "arxiv": "2612.33458",
     "doi": "10.48550/arxiv.2612.33458",
-    "openalex": null,
+    "openalex": "W7253997225",
     "pmid": null
   },
   "provenance": {
@@ -98,7 +247,8 @@
     "classifier_version": "clf-v2-2026-08-13",
     "collected_at": "2026-12-23T01:12:41Z",
     "collectors": [
-      "arxiv"
+      "arxiv",
+      "openalex"
     ],
     "cost_usd": 0.005705,
     "llm": {
@@ -186,6 +336,6 @@
     }
   },
   "track": "papers",
-  "updated": "2026-12-20",
+  "updated": "2026-12-27",
   "work_key": "arxiv:2612.33458"
 }

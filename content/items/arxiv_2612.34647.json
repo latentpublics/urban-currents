@@ -1,0 +1,213 @@
+{
+  "badges": [
+    "data",
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Tour-recommendation systems, including the recent wave of LLM-based travel planners, typically stop at plan generation: given a user request, they produce a single itinerary and stop. Once the trip starts, however, tourists are left to handle disruptions such as rain, growing queues, transit breakdowns, or user fatigue. We present AdaptTour, an agentic system that continues replanning after departure; its contribution is the overall control architecture. Mid-trip signals (weather, queue length, transit disruption, user fatigue, and free-text feedback) are fused into a single context snapshot, typed triggers pass through a debounced registry, and a replanner locks the executed prefix and re-optimises the tail, re-enforcing every constraint at each pass: money budget, accessibility, per-member vetoes and boosts, and carbon preference. The LLM is used only to score candidates, with a deterministic fallback for omitted candidates, and to generate the rationale presented to the traveller; selection, sequencing, routing, and constraint checking remain deterministic. Weather is live, while crowd, transit, and fatigue are simulated for the demonstration and explicitly labelled as such in the interface. The system provides a curated five-city catalogue of POIs (Singapore, Melbourne, London, New York, Paris), per-city fare tables, five travel modes, and OSRM-routed map polylines cached on disk for offline-capable visualisation. Source code, tests, and JSONL scenario traces are publicly available to support reproduction.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Kwan Hui Lim",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Aldy Gunawan",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Carmen Kar Hang Lee",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "cs.AI",
+      "cs.HC",
+      "cs.IR"
+    ],
+    "comment": "Published in the Proceedings of the 35th ACM International Conference on Information and Knowledge Management (CIKM'26), Demonstration Track",
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.34647v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34647v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-21",
+    "repository_urls": [],
+    "title": "Real-Time Adaptive Tour Recommendation with Agentic AI"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-26_2612.34647",
+    "members": [
+      "arxiv:2612.34647"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [
+      {
+        "confidence": 1.0,
+        "id": "data:poi",
+        "label": "points of interest"
+      }
+    ],
+    "methods": [],
+    "orgs": [],
+    "people": [],
+    "places": [
+      {
+        "confidence": 0.9,
+        "id": "wikidata:Q334",
+        "label": "Singapore",
+        "role": "study_area"
+      },
+      {
+        "confidence": 0.9,
+        "id": "wikidata:Q3141",
+        "label": "Melbourne",
+        "role": "study_area"
+      },
+      {
+        "confidence": 0.9,
+        "id": "wikidata:Q84",
+        "label": "London",
+        "role": "study_area"
+      },
+      {
+        "confidence": 0.9,
+        "id": "wikidata:Q60",
+        "label": "New York City",
+        "role": "study_area"
+      },
+      {
+        "confidence": 0.9,
+        "id": "wikidata:Q90",
+        "label": "Paris",
+        "role": "study_area"
+      }
+    ],
+    "places_status": "resolved",
+    "tools": [
+      {
+        "confidence": 1.0,
+        "id": "github:Project-OSRM/osrm-backend",
+        "label": "OSRM"
+      }
+    ],
+    "topics": []
+  },
+  "first_published": "2026-12-21",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.34647",
+    "doi": "10.1145/3799682.3840259",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-28T00:52:24Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.006232,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2115,
+      "out": 340
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.4,
+      "novelty": 0.5,
+      "relevance": 0.9116,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.5446,
+    "relevance": 0.9116
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": true
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "multi_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "System performance relies on simulated crowd, transit disruption, and fatigue data for its demonstration rather than live empirical deployments.",
+      "what": "The authors developed AdaptTour, an agentic tour-planning system that continuously modifies itineraries during a trip by processing real-time mid-trip disruptions such as weather, queue length, transit issues, and user fatigue. The architecture combines an LLM candidate-scoring component with deterministic execution for routing, constraint checking, budget enforcement, and selection, tested across five cities (Singapore, Melbourne, London, New York, and Paris) with live weather and simulated crowd and transit data.",
+      "why": "It moves LLM-based tour recommendation beyond static, pre-trip itinerary generation into continuous, mid-trip execution monitoring and automated constraint-preserving replanning."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-21",
+  "work_key": "arxiv:2612.34647"
+}

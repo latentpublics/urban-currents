@@ -1,0 +1,168 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Connected-vehicle trajectories are proposed for congestion early warning, but the onset labels that score warnings come from the same sparse journeys. This paper measured how observation loss changes which onsets are labelled and which warning opportunities can be scored. One persistent-onset rule and one frozen warning protocol were applied to two California loop-detector networks and to 412 virtual detectors built from Wejo connected-vehicle journeys on three El Paso freeways. Journey thinning, aggregation variants, simulated journeys on the loop networks and three pre-registered corrections tested how labels respond to loss. On Wejo, 23.9% of history-eligible warning origins lacked a complete outcome for scoring, against at most 2.6% on the loops. Of 359 constructed Wejo test onsets, 193 had a scorable warning opportunity; under retrospective eligibility the highest pooled recall was 0.122 at 0.086 realised false alarms per observable sensor-day. Re-estimating speeds from thinned journeys removed a further 18-25% of the mask-surviving onsets and added unmatched ones. On Wejo journeys, a journey-count model predicted the survival of reference onsets under masking (mean absolute error 0.065-0.089) but failed under simulated state-dependent loss, and three pre-registered corrections failed their checks. At Wejo-like simulated journey counts, the base label rule kept 0.28-0.34 of loop-reference onsets; this conditional result does not estimate Wejo event coverage. Warning recall measured against connected-vehicle labels describes a selected, observation-dependent set of onsets, not verified performance against all congestion onsets. Agencies evaluating connected-vehicle warnings should report unresolved exposure, the chain from onsets to scorable opportunities, the label and aggregation rules, and predicted count-based onset survival alongside recall.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Md Zabirul Islam",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Ruimin Ke",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "stat.AP",
+      "cs.LG"
+    ],
+    "comment": "19 pages, 8 figures, 14 tables. Submitted to Transportation Research Record",
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.35999v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35999v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-21",
+    "repository_urls": [],
+    "title": "What Connected-Vehicle Data Can and Cannot Verify about Congestion-Onset Warnings"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-27_2612.35999",
+    "members": [
+      "arxiv:2612.35999"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [
+      {
+        "confidence": 1.0,
+        "id": "method:simulation",
+        "label": "simulation"
+      }
+    ],
+    "orgs": [],
+    "people": [],
+    "places": [],
+    "places_status": "unspecified",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-21",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.35999",
+    "doi": "10.48550/arxiv.2612.35999",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-29T03:34:40Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.00629,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2303,
+      "out": 315
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.8951,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.358,
+    "relevance": 0.8951
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "multi_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "Results depend on specific persistent-onset rules and warning protocols applied to loop-detector and trajectory datasets.",
+      "what": "The study evaluated how sparse connected-vehicle trajectories impact the labelling of congestion onsets and the scoring of early warnings across two California loop-detector networks and 412 virtual detectors built from Wejo trip data on three El Paso freeways. On the Wejo dataset, 23.9% of warning origins lacked complete outcome data for scoring, compared to at most 2.6% on loop networks, while thinning trip data removed an additional 18-25% of surviving onsets and created unmatched false ones. Under retrospective eligibility, the highest pooled recall for Wejo onsets was 0.122 at 0.086 false alarms per observable sensor-day, and three pre-registered corrections failed to resolve label bias.",
+      "why": "Performance metrics calculated against trajectory-derived labels reflect a selective subset of congestion events rather than true warning accuracy across all traffic bottlenecks."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-21",
+  "work_key": "arxiv:2612.35999"
+}

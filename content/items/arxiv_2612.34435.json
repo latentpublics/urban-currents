@@ -56,8 +56,40 @@
   "entities": {
     "data": [],
     "methods": [],
-    "orgs": [],
-    "people": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:03w5sq511",
+        "label": "Indian Institute of Technology Kharagpur"
+      },
+      {
+        "confidence": null,
+        "id": "ror:027bh9e22",
+        "label": "Leiden University"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "openalex:A5065334101",
+        "label": "Anju Bhuiya"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0003-0908-1639",
+        "label": "Abhijnan Chakraborty"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0003-4668-8771",
+        "label": "Bivas Mitra"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-7151-6309",
+        "label": "Akrati Saxena"
+      }
+    ],
     "places": [
       {
         "confidence": 0.9,
@@ -68,18 +100,100 @@
     ],
     "places_status": "resolved",
     "tools": [],
-    "topics": []
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T10102",
+        "is_primary": true,
+        "label": "scientometrics and bibliometrics research",
+        "score": 0.9341,
+        "subfield": "3309"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10546",
+        "is_primary": false,
+        "label": "Higher Education Governance and Development",
+        "score": 0.0297,
+        "subfield": "3304"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10349",
+        "is_primary": false,
+        "label": "Migration and Labor Dynamics",
+        "score": 0.0084,
+        "subfield": "3312"
+      }
+    ]
   },
   "first_published": "2026-12-21",
   "graph": {
     "cited_by_count": 0,
-    "referenced_works": [],
-    "related_works": []
+    "referenced_works": [
+      "openalex:W1505333304",
+      "openalex:W1871737098",
+      "openalex:W1873850291",
+      "openalex:W1975684011",
+      "openalex:W1995850179",
+      "openalex:W2045253000",
+      "openalex:W2049213211",
+      "openalex:W2093484674",
+      "openalex:W2108607279",
+      "openalex:W2128438887",
+      "openalex:W2168576498",
+      "openalex:W2219916390",
+      "openalex:W2268637069",
+      "openalex:W2550485408",
+      "openalex:W2757063724",
+      "openalex:W2757298325",
+      "openalex:W2786278274",
+      "openalex:W2800453889",
+      "openalex:W2892860632",
+      "openalex:W2901292725",
+      "openalex:W2966298873",
+      "openalex:W3044676354",
+      "openalex:W3047741942",
+      "openalex:W3088401329",
+      "openalex:W3123632896",
+      "openalex:W3198491961",
+      "openalex:W3205605438",
+      "openalex:W4220655178",
+      "openalex:W4229010617",
+      "openalex:W4231522998",
+      "openalex:W4317358988",
+      "openalex:W4324317564",
+      "openalex:W4389580355",
+      "openalex:W4404933129",
+      "openalex:W4408890933",
+      "openalex:W4411120911",
+      "openalex:W4414532697",
+      "openalex:W4416070661",
+      "openalex:W4416107536",
+      "openalex:W7043643055",
+      "openalex:W7148888180",
+      "openalex:W7160515218",
+      "openalex:W7163076963",
+      "openalex:W7165553667",
+      "openalex:W7223689898"
+    ],
+    "related_works": [
+      "openalex:W2901292725",
+      "openalex:W2966298873",
+      "openalex:W7160518247",
+      "openalex:W4387267567",
+      "openalex:W4415251133",
+      "openalex:W4416270544",
+      "openalex:W6939681660",
+      "openalex:W4400053001",
+      "openalex:W3015036673",
+      "openalex:W3044676354"
+    ]
   },
   "ids": {
     "arxiv": "2612.34435",
     "doi": "10.48550/arxiv.2612.34435",
-    "openalex": null,
+    "openalex": "W7253995644",
     "pmid": null
   },
   "provenance": {
@@ -87,7 +201,8 @@
     "classifier_version": "clf-v2-2026-08-13",
     "collected_at": "2026-12-23T01:12:41Z",
     "collectors": [
-      "arxiv"
+      "arxiv",
+      "openalex"
     ],
     "cost_usd": 0.005734,
     "llm": {
@@ -175,6 +290,6 @@
     }
   },
   "track": "papers",
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "work_key": "arxiv:2612.34435"
 }

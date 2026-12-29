@@ -68,23 +68,111 @@
   "entities": {
     "data": [],
     "methods": [],
-    "orgs": [],
-    "people": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:05q9m0937",
+        "label": "University of Klagenfurt"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "openalex:A5029307704",
+        "label": "Robert Sposato"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0001-6401-2658",
+        "label": "Wilfried Elmenreich"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5170524260",
+        "label": "Anja Adamitsch"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0001-5466-6260",
+        "label": "Stefan Hohnwald"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5170468385",
+        "label": "Michael Has"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0001-6142-0090",
+        "label": "Renate Hübner"
+      }
+    ],
     "places": [],
     "places_status": "unspecified",
     "tools": [],
-    "topics": []
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T12779",
+        "is_primary": true,
+        "label": "Public Procurement and Policy",
+        "score": 0.9473,
+        "subfield": "1408"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10435",
+        "is_primary": false,
+        "label": "Environmental Impact and Sustainability",
+        "score": 0.0305,
+        "subfield": "2305"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10539",
+        "is_primary": false,
+        "label": "Sustainable Supply Chain Management",
+        "score": 0.0153,
+        "subfield": "1408"
+      }
+    ]
   },
   "first_published": "2026-12-21",
   "graph": {
     "cited_by_count": 0,
-    "referenced_works": [],
-    "related_works": []
+    "referenced_works": [
+      "openalex:W1502666104",
+      "openalex:W2022417938",
+      "openalex:W2054940711",
+      "openalex:W2231381758",
+      "openalex:W2340972631",
+      "openalex:W2984693937",
+      "openalex:W4311738436",
+      "openalex:W4388076716",
+      "openalex:W4388629282",
+      "openalex:W4398205470",
+      "openalex:W4404115699",
+      "openalex:W4415103125",
+      "openalex:W4415384382",
+      "openalex:W6902770049"
+    ],
+    "related_works": [
+      "openalex:W7232058960",
+      "openalex:W2150983561",
+      "openalex:W3016502323",
+      "openalex:W4327694389",
+      "openalex:W1761488254",
+      "openalex:W7128586787",
+      "openalex:W6992749461",
+      "openalex:W6902770049",
+      "openalex:W4296118538",
+      "openalex:W3076246048"
+    ]
   },
   "ids": {
     "arxiv": "2612.34787",
     "doi": "10.48550/arxiv.2612.34787",
-    "openalex": null,
+    "openalex": "W7253998375",
     "pmid": null
   },
   "provenance": {
@@ -92,7 +180,8 @@
     "classifier_version": "clf-v2-2026-08-13",
     "collected_at": "2026-12-25T01:15:19Z",
     "collectors": [
-      "arxiv"
+      "arxiv",
+      "openalex"
     ],
     "cost_usd": 0.005582,
     "llm": {
@@ -180,6 +269,6 @@
     }
   },
   "track": "papers",
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "work_key": "arxiv:2612.34787"
 }

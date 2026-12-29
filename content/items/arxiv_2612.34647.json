@@ -59,8 +59,35 @@
       }
     ],
     "methods": [],
-    "orgs": [],
-    "people": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:01s57k749",
+        "label": "Singapore University of Social Sciences"
+      },
+      {
+        "confidence": null,
+        "id": "ror:050qmg959",
+        "label": "Singapore Management University"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-4569-0901",
+        "label": "Kwan Hui Lim"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0003-0697-8619",
+        "label": "Aldy Gunawan"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0001-8878-939X",
+        "label": "Carmen Kar Hang Lee"
+      }
+    ],
     "places": [
       {
         "confidence": 0.9,
@@ -101,18 +128,80 @@
         "label": "OSRM"
       }
     ],
-    "topics": []
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T10203",
+        "is_primary": true,
+        "label": "Recommender Systems and Techniques",
+        "score": 0.9937,
+        "subfield": "1710"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10906",
+        "is_primary": false,
+        "label": "AI-based Problem Solving and Planning",
+        "score": 0.0016,
+        "subfield": "1702"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T13575",
+        "is_primary": false,
+        "label": "Travel Writing and Literature",
+        "score": 0.0004,
+        "subfield": "1202"
+      }
+    ]
   },
   "first_published": "2026-12-21",
   "graph": {
-    "cited_by_count": 0,
-    "referenced_works": [],
-    "related_works": []
+    "cited_by_count": 1,
+    "referenced_works": [
+      "openalex:W1973444471",
+      "openalex:W2113873983",
+      "openalex:W2611791389",
+      "openalex:W4300817151",
+      "openalex:W4304195432",
+      "openalex:W4386302637",
+      "openalex:W4390350896",
+      "openalex:W4391591592",
+      "openalex:W4396818449",
+      "openalex:W4399317195",
+      "openalex:W4401110399",
+      "openalex:W4403663662",
+      "openalex:W4404782864",
+      "openalex:W4404783248",
+      "openalex:W4406219723",
+      "openalex:W4406552990",
+      "openalex:W4412945058",
+      "openalex:W4413358740",
+      "openalex:W4415338132",
+      "openalex:W4416830551",
+      "openalex:W4417325996",
+      "openalex:W7118003174",
+      "openalex:W7133222210",
+      "openalex:W7135076715",
+      "openalex:W7225077314"
+    ],
+    "related_works": [
+      "openalex:W7225092471",
+      "openalex:W2708095286",
+      "openalex:W7221504345",
+      "openalex:W7225085677",
+      "openalex:W7212144844",
+      "openalex:W7225119607",
+      "openalex:W7139042779",
+      "openalex:W4403577417",
+      "openalex:W7225099910",
+      "openalex:W2886375564"
+    ]
   },
   "ids": {
     "arxiv": "2612.34647",
     "doi": "10.1145/3799682.3840259",
-    "openalex": null,
+    "openalex": "W7225103105",
     "pmid": null
   },
   "provenance": {
@@ -120,7 +209,8 @@
     "classifier_version": "clf-v2-2026-08-13",
     "collected_at": "2026-12-28T00:52:24Z",
     "collectors": [
-      "arxiv"
+      "arxiv",
+      "openalex"
     ],
     "cost_usd": 0.006232,
     "llm": {
@@ -208,6 +298,6 @@
     }
   },
   "track": "papers",
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "work_key": "arxiv:2612.34647"
 }

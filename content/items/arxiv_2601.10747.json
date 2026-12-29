@@ -1,0 +1,303 @@
+{
+  "badges": [
+    "data",
+    "published"
+  ],
+  "bibliography": {
+    "abstract": "Citywide traffic volume data are essential for urban planning and sustainable mobility management. Yet such data are available for only a subset of streets due to sensor deployment and maintenance costs. Volumes on remaining streets are therefore interpolated from existing measurements. However, sensor locations are often determined by administrative priorities rather than data-driven optimization, leading to biased coverage and reduced estimation performance. To support evidence-based deployment decisions, this study benchmarks practical, data-driven strategies for placing permanent and temporary traffic sensors, using proxy segment-level data from Berlin (Strava bicycle counts) and Manhattan (taxi counts). It compares spatial placement strategies based on network centrality, spatial coverage, feature coverage, and active learning, and examines temporal deployment schemes for temporary sensors. Spatial placement strategies emphasizing even spatial coverage and active learning achieve the lowest prediction errors. With only 10 sensors, they reduce the mean absolute error by 16% (Berlin) and 12% (Manhattan) relative to median random placement, and over 60% and 70% relative to the worst-performing strategy. For temporary sensors, with the same observation budget, observing more locations on one day each instead of fewer on ten days each reduces the error by around 7% in Berlin and 21% in Manhattan. Together, these spatial and temporal principles allow temporary deployments to approximate the performance of optimally placed permanent deployments within the evaluated datasets and interpolation framework. From a policy perspective, the findings suggest that cities may improve data usefulness by adopting data-driven sensor placement strategies, while retaining flexibility between temporary and permanent deployments.",
+    "authors": [
+      {
+        "institutions": [
+          {
+            "name": "Hertie School",
+            "ror": "0473a4773"
+          }
+        ],
+        "name": "Silke K. Kaiser",
+        "openalex": "A5113113371",
+        "orcid": "https://orcid.org/0009-0006-6801-0936"
+      }
+    ],
+    "categories": [],
+    "comment": null,
+    "primary_location": {
+      "landing_page_url": "https://doi.org/10.1016/j.trip.2026.102448",
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2590198226006135/pdf",
+      "source_id": "S4210230100",
+      "source_name": "Transportation Research Interdisciplinary Perspectives",
+      "type": "journal",
+      "version": "publishedVersion"
+    },
+    "publication_date": "2026-12-27",
+    "repository_urls": [],
+    "title": "Sensor placement for urban traffic interpolation: Informing deployment decisions using a comparative benchmark"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-27_2601.10747",
+    "members": [
+      "arxiv:2601.10747"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:0473a4773",
+        "label": "Hertie School"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "orcid:0009-0006-6801-0936",
+        "label": "Silke K. Kaiser"
+      }
+    ],
+    "places": [
+      {
+        "confidence": 0.9,
+        "id": "wikidata:Q64",
+        "label": "Berlin",
+        "role": "study_area"
+      }
+    ],
+    "places_status": "resolved",
+    "tools": [],
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T11344",
+        "is_primary": true,
+        "label": "Traffic Prediction and Management Techniques",
+        "score": 0.8657,
+        "subfield": "3313"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10698",
+        "is_primary": false,
+        "label": "Transportation Planning and Optimization",
+        "score": 0.0363,
+        "subfield": "3313"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10298",
+        "is_primary": false,
+        "label": "Urban Transport and Accessibility",
+        "score": 0.0315,
+        "subfield": "3313"
+      }
+    ]
+  },
+  "first_published": "2026-12-27",
+  "graph": {
+    "cited_by_count": 2,
+    "referenced_works": [
+      "openalex:W1520127302",
+      "openalex:W1575192016",
+      "openalex:W1598451089",
+      "openalex:W1719559490",
+      "openalex:W1981320637",
+      "openalex:W1993994795",
+      "openalex:W2021679938",
+      "openalex:W2049425931",
+      "openalex:W2049763161",
+      "openalex:W2057141084",
+      "openalex:W2073269881",
+      "openalex:W2080439372",
+      "openalex:W2081120846",
+      "openalex:W2084487949",
+      "openalex:W2087748410",
+      "openalex:W2087866592",
+      "openalex:W2089383537",
+      "openalex:W2092981979",
+      "openalex:W2111259334",
+      "openalex:W2112738128",
+      "openalex:W2122111042",
+      "openalex:W2125431716",
+      "openalex:W2126116380",
+      "openalex:W2131052843",
+      "openalex:W2131824593",
+      "openalex:W2290255443",
+      "openalex:W2291939691",
+      "openalex:W2307950457",
+      "openalex:W2347071524",
+      "openalex:W2364981588",
+      "openalex:W2403959208",
+      "openalex:W2409307867",
+      "openalex:W2460404912",
+      "openalex:W2481151430",
+      "openalex:W2528693803",
+      "openalex:W2535805784",
+      "openalex:W2542205562",
+      "openalex:W2555719950",
+      "openalex:W2593052858",
+      "openalex:W2594633041",
+      "openalex:W2766778672",
+      "openalex:W2795038878",
+      "openalex:W2811120218",
+      "openalex:W2887678019",
+      "openalex:W2903158431",
+      "openalex:W2948117257",
+      "openalex:W2963933466",
+      "openalex:W2969272168",
+      "openalex:W2988623522",
+      "openalex:W3016779700",
+      "openalex:W3037602852",
+      "openalex:W3046640293",
+      "openalex:W3046875909",
+      "openalex:W3087843065",
+      "openalex:W3094974073",
+      "openalex:W3122910277",
+      "openalex:W3131571384",
+      "openalex:W3163842369",
+      "openalex:W3177818803",
+      "openalex:W3201973992",
+      "openalex:W3204869874",
+      "openalex:W3211519864",
+      "openalex:W4225140195",
+      "openalex:W4280545185",
+      "openalex:W4285405251",
+      "openalex:W4285730892",
+      "openalex:W4288064597",
+      "openalex:W4297380497",
+      "openalex:W4309623088",
+      "openalex:W4311351175",
+      "openalex:W4324393045",
+      "openalex:W4363676665",
+      "openalex:W4377021493",
+      "openalex:W4385559495",
+      "openalex:W4387907612",
+      "openalex:W4390492410",
+      "openalex:W4392781866",
+      "openalex:W4392867948",
+      "openalex:W4395031661",
+      "openalex:W4401376350",
+      "openalex:W4402666101",
+      "openalex:W4403279514",
+      "openalex:W4405199596",
+      "openalex:W4407714091",
+      "openalex:W4414392452",
+      "openalex:W4414447747",
+      "openalex:W4416548261",
+      "openalex:W6893217753",
+      "openalex:W6939427315",
+      "openalex:W7131666820"
+    ],
+    "related_works": [
+      "openalex:W2290255443",
+      "openalex:W7152526947",
+      "openalex:W346168659",
+      "openalex:W2013714157",
+      "openalex:W2753382539",
+      "openalex:W2050134713",
+      "openalex:W7149605629",
+      "openalex:W7223382587"
+    ]
+  },
+  "ids": {
+    "arxiv": "2601.10747",
+    "doi": "10.1016/j.trip.2026.102448",
+    "openalex": "W7124771231",
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "whitelist-membership",
+    "collected_at": "2026-12-29T03:34:46Z",
+    "collectors": [
+      "openalex"
+    ],
+    "cost_usd": 0.006292,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2149,
+      "out": 341
+    }
+  },
+  "publication_status": {
+    "detected_at": "2026-12-29T03:34:46Z",
+    "doi": "10.1016/j.trip.2026.102448",
+    "journal": "Transportation Research Interdisciplinary Perspectives",
+    "source_id": "S4210230100",
+    "state": "published"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.6,
+      "novelty": 0.0,
+      "relevance": 1.0,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.52,
+    "relevance": 1.0
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": true
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "multi_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": "10 sensors",
+      "url": null,
+      "value": true
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "The benchmarks rely on proxy travel datasets (bicycle and taxi counts) rather than comprehensive direct volume counts, and results depend on the specific interpolation framework evaluated.",
+      "what": "This study evaluated data-driven sensor placement strategies for traffic volume interpolation using street segment-level proxy datasets from Berlin (Strava bicycle counts) and Manhattan (taxi counts). Spatial placement methods prioritizing spatial coverage and active learning achieved the lowest prediction errors, reducing mean absolute error by 16% in Berlin and 12% in Manhattan with just 10 sensors compared to median random placement. Additionally, for temporary sensor deployments with a fixed observation budget, sampling more unique locations for a single day reduced errors by 7% in Berlin and 21% in Manhattan compared to monitoring fewer locations over ten days.",
+      "why": "It demonstrates that short-term, spatially distributed sensor deployments can match the interpolation accuracy of optimal permanent installations, offering planners a cost-effective alternative to rigid sensor infrastructure."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-27",
+  "work_key": "arxiv:2601.10747"
+}

@@ -1,0 +1,182 @@
+{
+  "badges": [
+    "data",
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Road agencies in the so-called Global South typically find potholes by driving and looking. In Zambia, the national road agency surveys about 67,671 km with two instrumented vehicles whose images are analysed after each survey, while the capital's council records weekly inspections on paper. This paper presents a low-cost alternative in which footage from a consumer dashcam is turned into a geolocated pothole inventory on a commodity computer and published on a web map. Requirements were derived from interviews with the two authorities responsible for the roads of Lusaka. The artificial intelligence contributions are threefold: recovery of the vehicle's position from the text burned into dashcam video, using optical character recognition, an error-correcting parser and consistency filters; association of repeated detections into unique potholes; and an evaluation of how publicly available pothole detectors transfer to Zambian roads. Against 294 hand-transcribed overlays, the parser recovered 94 to 98% of speeds, coordinates, dates and times, against 47 to 96% for raw optical character recognition. On 1,124 adjudicated test frames, released openly, the best public detector reached a mean average precision of 0.024 (intersection over union 0.5); models fine-tuned on public road-damage images reached 0.013 to 0.015, and 0.021 to 0.025 with 596 local frames added. On seven annotated stretches, merging detections within 15 m of the vehicle's position joined neighbouring potholes: even perfect detection would have reported 64 potholes for 191. The pipeline processed footage about 1.4 times faster than real time.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Lighton Phiri",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Peter Daka",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Lloyd Hangoma",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Harris Shikapande",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "David Tembo",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.CY",
+      "cs.LG"
+    ],
+    "comment": "61 pages, 14 figures, 11 tables",
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.43206v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43206v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-23",
+    "repository_urls": [],
+    "title": "Towards Low-Cost Artificial Intelligence-Driven Road Condition Monitoring: Pothole Mapping from Consumer Dashcam Video in Zambia"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-28_2612.43206",
+    "members": [
+      "arxiv:2612.43206"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [],
+    "orgs": [],
+    "people": [],
+    "places": [],
+    "places_status": "unspecified",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-23",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.43206",
+    "doi": "10.48550/arxiv.2612.43206",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-30T01:50:16Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.006695,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2255,
+      "out": 368
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.4,
+      "novelty": 0.0,
+      "relevance": 0.9086,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.4434,
+    "relevance": 0.9086
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": true
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "single_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "Detection accuracy remains extremely low across all tested vision models, meaning the system currently misses most potholes even when local training data is added.",
+      "what": "The authors developed an end-to-end pipeline that converts consumer dashcam video into a web-mapped pothole inventory using a commodity computer, processing footage 1.4 times faster than real time. An optical character recognition parser with consistency filtering recovered vehicle location and metadata from burned-in video text with 94% to 98% accuracy. Evaluated on 1,124 local test frames, existing open-source pothole detectors performed poorly, achieving a peak mean average precision of 0.024 that reached only 0.021 to 0.025 when fine-tuned on 596 Zambian road images. Clustering spatial detections within 15 meters reduced double-counting but merged nearby hazards, identifying only 64 distinct potholes out of 191 present across seven evaluated road segments.",
+      "why": "The study demonstrates that off-the-shelf vision models fail to transfer to lower-income urban contexts without local retraining, while proving that consumer-grade hardware can automate manual paper- and driver-based road inspections."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-23",
+  "work_key": "arxiv:2612.43206"
+}

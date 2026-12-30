@@ -51,23 +51,115 @@
   "entities": {
     "data": [],
     "methods": [],
-    "orgs": [],
-    "people": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:01111rn36",
+        "label": "University of Bologna"
+      },
+      {
+        "confidence": null,
+        "id": "ror:02edavb98",
+        "label": "Agenzia Regionale Prevenzione e Ambiente della Regione Emilia-Romagna"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "orcid:0000-0001-9998-8896",
+        "label": "Marika D’Agostini"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0001-6903-2076",
+        "label": "Massimo Ventrucci"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-0037-9167",
+        "label": "Andrea Ranzi"
+      }
+    ],
     "places": [],
     "places_status": "unspecified",
     "tools": [],
-    "topics": []
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T11911",
+        "is_primary": true,
+        "label": "Spatial and Panel Data Analysis",
+        "score": 0.7495,
+        "subfield": "2002"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T13141",
+        "is_primary": false,
+        "label": "Statistical Methods and Applications",
+        "score": 0.025,
+        "subfield": "2613"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T13909",
+        "is_primary": false,
+        "label": "Environmental Quality and Pollution",
+        "score": 0.0236,
+        "subfield": "2303"
+      }
+    ]
   },
   "first_published": "2026-12-22",
   "graph": {
     "cited_by_count": 0,
-    "referenced_works": [],
-    "related_works": []
+    "referenced_works": [
+      "openalex:W1487139063",
+      "openalex:W1748168094",
+      "openalex:W1948792145",
+      "openalex:W1974104280",
+      "openalex:W1985054565",
+      "openalex:W2019145279",
+      "openalex:W2031553845",
+      "openalex:W2058076827",
+      "openalex:W2079026635",
+      "openalex:W2083273808",
+      "openalex:W2094141398",
+      "openalex:W2110065044",
+      "openalex:W2114220616",
+      "openalex:W2126843316",
+      "openalex:W2131531229",
+      "openalex:W2144898279",
+      "openalex:W2343231218",
+      "openalex:W2794549094",
+      "openalex:W2916160768",
+      "openalex:W4220724172",
+      "openalex:W4292494783",
+      "openalex:W4376891371",
+      "openalex:W4414254271",
+      "openalex:W6892328767",
+      "openalex:W6910747111",
+      "openalex:W7125771307",
+      "openalex:W7208228172",
+      "openalex:W7222601406"
+    ],
+    "related_works": [
+      "openalex:W2083273808",
+      "openalex:W2091490253",
+      "openalex:W2985955225",
+      "openalex:W2072280678",
+      "openalex:W1986007782",
+      "openalex:W2584248841",
+      "openalex:W3028329385",
+      "openalex:W3031713418",
+      "openalex:W2005754512",
+      "openalex:W2133009619"
+    ]
   },
   "ids": {
     "arxiv": "2612.36598",
     "doi": "10.48550/arxiv.2612.36598",
-    "openalex": null,
+    "openalex": "W7254154513",
     "pmid": null
   },
   "provenance": {
@@ -75,7 +167,8 @@
     "classifier_version": "clf-v2-2026-08-13",
     "collected_at": "2026-12-27T00:31:38Z",
     "collectors": [
-      "arxiv"
+      "arxiv",
+      "openalex"
     ],
     "cost_usd": 0.005693,
     "llm": {
@@ -163,6 +256,6 @@
     }
   },
   "track": "papers",
-  "updated": "2026-12-22",
+  "updated": "2026-12-29",
   "work_key": "arxiv:2612.36598"
 }

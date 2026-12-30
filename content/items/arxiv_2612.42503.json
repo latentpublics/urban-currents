@@ -1,0 +1,162 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Car-following (CF) models are the core of microscopic traffic simulation, which is used to evaluate traffic management and automated driving before deployment. On multi-lane freeways, drivers adjust their car following to surrounding vehicles. Existing hybrid CF models do not attribute the influence of surrounding vehicles to each factor through an interpretable behavioral parameter, and they are trained with one simulated vehicle following a recorded leader, whereas in simulation vehicles follow simulated leaders. This paper proposes the Dynamic Perception Model (DPM), a hybrid CF model in which perceivable surrounding traffic factors adjust the desired time headway of the Intelligent Driver Model (IDM) with Shapley attribution to each factor, and the perceived gap and speed difference pass gradually to a new leader. DPM is trained in closed loop with whole lanes simulated. On NGSIM I-80 and US-101 data, the learned effects agree with empirical findings on the anticipation and relaxation around lane changes. In whole-lane simulations, DPM achieves the lowest NRMSE on both sites, 15% to 22% lower than that of the IDM and PERL, and 0.7% and 1.6% of the followers of recorded cut-ins brake harder than 3 m/s$^2$, against 4.5% to 11.0% for both baselines. This research offers a direction for microscopic traffic simulation and driving-behavior modeling in which learned models remain empirically verifiable and support reliable evaluations of traffic management and automated driving.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Yan Chen",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Yunmei Liu",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "cs.LG",
+      "eess.SY"
+    ],
+    "comment": "22 pages, 7 figures, 8 tables",
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.42503v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.42503v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-26",
+    "repository_urls": [],
+    "title": "Dynamic Perception Model (DPM): A Hybrid Physics and Deep Learning Approach for Interpretable Car-Following Modeling"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-28_2612.42503",
+    "members": [
+      "arxiv:2612.42503"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [],
+    "orgs": [],
+    "people": [],
+    "places": [],
+    "places_status": "unspecified",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-26",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.42503",
+    "doi": "10.48550/arxiv.2612.42503",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-30T01:50:13Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.006674,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2139,
+      "out": 385
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.8477,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3391,
+    "relevance": 0.8477
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "multi_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "Model validation relies entirely on the NGSIM I-80 and US-101 datasets, which represent specific US freeway segments under heavily congested conditions.",
+      "what": "The Dynamic Perception Model (DPM) combines deep learning with the Intelligent Driver Model to simulate multi-lane freeway car-following behavior, using Shapley values to interpret how surrounding traffic influences a driver's desired time headway. Evaluated on the NGSIM I-80 and US-101 trajectory datasets using closed-loop, whole-lane simulations, DPM reduced normalized root mean square error (NRMSE) by 15% to 22% compared to standard IDM and PERL baselines. It also significantly reduced unrealistic severe braking events (decelerations over 3 m/s²) during cut-in maneuvers to 0.7%–1.6% of followers, down from 4.5%–11.0% in baseline models.",
+      "why": "Traffic simulations can now incorporate flexible neural network representations of multi-lane driver interaction without sacrificing behavioral interpretability or suffering from the extreme braking artifacts common in standard closed-loop rollouts."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-26",
+  "work_key": "arxiv:2612.42503"
+}

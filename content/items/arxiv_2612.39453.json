@@ -1,5 +1,6 @@
 {
   "badges": [
+    "data",
     "preprint"
   ],
   "bibliography": {
@@ -90,13 +91,13 @@
   "schema_version": "0.2.0",
   "scores": {
     "components": {
-      "artifact_completeness": 0.0,
+      "artifact_completeness": 0.4,
       "novelty": 0.0,
-      "relevance": 0.9357,
+      "relevance": 0.9307,
       "source_multiplicity": 0.0
     },
-    "headline": 0.3743,
-    "relevance": 0.9357
+    "headline": 0.4523,
+    "relevance": 0.9307
   },
   "signals": {
     "code_available": {
@@ -107,11 +108,11 @@
       "value": false
     },
     "data_available": {
-      "basis": "rule",
-      "confidence": "low",
+      "basis": "llm",
+      "confidence": "medium",
       "detail": null,
       "url": null,
-      "value": false
+      "value": true
     },
     "geographic_scope": {
       "basis": "llm",
@@ -145,11 +146,11 @@
   "summary": {
     "en": {
       "caveats": null,
-      "what": "The authors developed RayMRT, an open-source, GPU-accelerated model that combines 3D ray tracing with transient heat conduction to map pedestrian mean radiant temperature at 1-m spatial resolution. Evaluated across 566 field observations in Phoenix and Gothenburg, the model achieved a root mean square error of 5.16°C, outperforming SOLWEIG-LEB (5.94°C) while running 13 times faster in a 72-time-step benchmark over 0.6 km². RayMRT accurately captured post-sunset cooling from high-albedo pavements (-0.8°C), whereas SOLWEIG-LEB registered no change.",
-      "why": "Urban microclimate models can now simulate complex, transient surface heat fluxes and multi-bounce radiation across whole city districts in minutes rather than hours, allowing practitioners to evaluate how pavement materials and canopy structures alter pedestrian heat exposure day and night."
+      "what": "RayMRT is a GPU-accelerated model that combines three-dimensional ray tracing with transient heat conduction across urban surfaces to simulate pedestrian mean radiant temperature at 1-m resolution. Evaluated across 566 observations in Phoenix, Arizona, and Gothenburg, Sweden, the model achieved a root mean square error of 5.16 °C, outperforming SOLWEIG-LEB's 5.94 °C while matching street-level temperature differences between high-albedo and conventional asphalt coatings to within 0.63–0.82 °C. On a modern GPU, RayMRT models 24 hourly steps over a 1 km² area at 1-m resolution in a median runtime of 20 seconds, compared to 199 seconds for SOLWEIG-GPU.",
+      "why": "Urban climate modelers can now simulate daily pedestrian heat exposure across whole city districts ten times faster while capturing night-time cooling effects from cool pavement materials that prior tools missed entirely."
     }
   },
   "track": "papers",
-  "updated": "2026-12-23",
+  "updated": "2026-12-29",
   "work_key": "arxiv:2612.39453"
 }

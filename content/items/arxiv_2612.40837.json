@@ -1,0 +1,173 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Accurate traffic speed prediction is a fundamental requirement for Intelligent Transportation Systems to mitigate congestion, economic losses, and environmental impact. Graph-based models have demonstrated strong predictive capability; however, they often operate on full-scale traffic graphs, leading to redundant information propagation and substantial computational overhead. Moreover, increased model complexity in recent approaches does not necessarily translate to improved scalability or robustness. Existing spatial-temporal frameworks predominantly rely on recurrent architectures such as GRU and LSTM or attention-based transformers to model temporal dependencies. However, integrating lightweight state-space models such as Mamba into graph-based spatial-temporal learning remains challenging. In addition, traffic networks often contain nodes exhibiting highly similar temporal patterns, resulting in redundant spatial information that increases model complexity and introduces ambiguity in prediction. This paper proposes an information-preserving subgraph learning framework with Mamba-based temporal modeling for scalable traffic speed prediction. We construct correlation-driven subgraphs to compress the original traffic graph while retaining essential spatial characteristics, thereby mitigating duplicate information propagation. GraphSAGE is employed to extract localized spatial representations from the compact substructures. To efficiently capture long-range temporal dependencies, a bidirectional Mamba architecture is incorporated within the spatial-temporal framework. External contextual factors, including weekday and holiday indicators, are integrated through attention-based fusion. Experiments on four benchmark traffic speed datasets demonstrate that the proposed approach improves prediction accuracy, highlighting its effectiveness for large-scale Intelligent Transportation Systems.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Pritam Bikram",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Shubhajyoti Das",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Arindam Biswas",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Bhargab B. Bhattacharya",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "comment": null,
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.40837v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40837v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-24",
+    "repository_urls": [],
+    "title": "Information-Preserving Subgraph Learning with Mamba for Scalable Traffic Speed Prediction"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-28_2612.40837",
+    "members": [
+      "arxiv:2612.40837"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [],
+    "orgs": [],
+    "people": [],
+    "places": [],
+    "places_status": "not_applicable",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-24",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.40837",
+    "doi": "10.48550/arxiv.2612.40837",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-30T01:50:16Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.004999,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2085,
+      "out": 208
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.8779,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3512,
+    "relevance": 0.8779
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "not_applicable"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": null,
+      "what": "The authors developed a traffic speed prediction framework that pairs correlation-driven subgraph compression with a bidirectional Mamba temporal architecture. The approach uses GraphSAGE to extract spatial patterns from compressed subgraphs that remove redundant, highly correlated nodes, while incorporating contextual factors like weekdays and holidays via attention fusion. Evaluation across four benchmark traffic speed datasets showed consistent accuracy gains over existing spatial-temporal models.",
+      "why": "The framework demonstrates that state-space models like Mamba can replace computationally heavy recurrent or transformer architectures in traffic forecasting while reducing graph redundancy without sacrificing predictive performance."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-24",
+  "work_key": "arxiv:2612.40837"
+}

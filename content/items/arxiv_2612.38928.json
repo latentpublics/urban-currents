@@ -1,0 +1,165 @@
+{
+  "badges": [
+    "data",
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Coupled human and Earth system processes unfold across nested geographical scales. However, environmental observations sit on regular grids whereas socioeconomic statistics follow political borders that change over time. Analyses confined to a single scale miss substantial within-country variation, and moving across scales without aligned boundaries, valid cells, and weights introduces silent inconsistencies. We present Matrioskale, a harmonised multiscale dataset of 19,137 human and Earth system indicators drawn from 80 open sources across 28 domains. Spanning mainly 1850-2025, it links four nested levels - 3,205 first-order subnational regions, 260 versioned countries and territories, 973 country groups in 54 international partitions, and the globe - alongside geodesic coastal bands. Exact polygon-grid intersections provide both territorial and population-weighted averages (which can shift a country's mean temperature by more than 10 degrees C), and differences from publisher-reported totals are documented and attributed. Matrioskale allows researchers to test how geographical scale, shifting borders, and aggregation weights shape coupled human-Earth measurements.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Carlos Rodriguez-Pardo",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Massimo Tavoni",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "econ.GN",
+      "physics.ao-ph"
+    ],
+    "comment": "8 pages plus 26 pages of supplementary information. Submitted to Scientific Data. Data: https://doi.org/10.5281/zenodo.25092141",
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.38928v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.38928v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-23",
+    "repository_urls": [],
+    "title": "A harmonised multiscale dataset of human and Earth systems across political jurisdictions"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-28_2612.38928",
+    "members": [
+      "arxiv:2612.38928"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [],
+    "orgs": [],
+    "people": [],
+    "places": [],
+    "places_status": "unspecified",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-23",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.38928",
+    "doi": "10.48550/arxiv.2612.38928",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-30T01:50:16Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.005363,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 1979,
+      "out": 266
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.4,
+      "novelty": 0.0,
+      "relevance": 0.8468,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.4187,
+    "relevance": 0.8468
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": true
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "global"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": null,
+      "what": "Matrioskale compiles 19,137 socioeconomic and environmental indicators from 80 open-source repositories spanning 1850 to 2025 across 28 domains. It standardizes data across four nested spatial tiers—3,205 subnational regions, 260 countries, 973 aggregate country groups, and the globe—incorporating both physical spatial bounds and population-weighted aggregations, which alter national mean temperature calculations by over 10°C. Published metrics are explicitly benchmarked against original provider totals to flag border- and grid-level discrepancies.",
+      "why": "Researchers can now systematically analyze multiscale human-environment interactions across historical border shifts without introducing silent aggregation errors or manually re-aligning grid-to-polygon boundaries."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-23",
+  "work_key": "arxiv:2612.38928"
+}

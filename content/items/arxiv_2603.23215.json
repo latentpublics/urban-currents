@@ -1,0 +1,360 @@
+{
+  "badges": [
+    "code",
+    "data",
+    "published"
+  ],
+  "bibliography": {
+    "abstract": "Object skeletons offer a concise representation of structural information, capturing essential aspects of posture and orientation that are crucial for autonomous driving applications. However, a unified architecture that simultaneously handles multiple instances and categories using only the input image remains elusive. In this paper, we introduce PoseDriver, a unified framework for bottom-up multi-category skeleton detection tailored to common objects in driving scenarios. We model each category as a distinct task to systematically address the challenges of multi-task learning. Specifically, we propose a novel approach for lane detection based on skeleton representations, achieving state-of-the-art performance on the OpenLane dataset. Moreover, we present a new dataset for bicycle skeleton detection and assess the transferability of our framework to novel categories. Experimental results validate the effectiveness of the proposed approach. The source code is available at github.com/yasaminborhani/openpifpaf.",
+    "authors": [
+      {
+        "institutions": [
+          {
+            "name": "École Polytechnique Fédérale de Lausanne",
+            "ror": "02s376052"
+          }
+        ],
+        "name": "Yasamin Borhani",
+        "openalex": "A5026308262",
+        "orcid": null
+      },
+      {
+        "institutions": [
+          {
+            "name": "École Polytechnique Fédérale de Lausanne",
+            "ror": "02s376052"
+          }
+        ],
+        "name": "Taylor Mordan",
+        "openalex": "A5009010754",
+        "orcid": "https://orcid.org/0000-0002-4775-9239"
+      },
+      {
+        "institutions": [
+          {
+            "name": "École Polytechnique Fédérale de Lausanne",
+            "ror": "02s376052"
+          }
+        ],
+        "name": "Yihan Wang",
+        "openalex": "A5130585149",
+        "orcid": null
+      },
+      {
+        "institutions": [
+          {
+            "name": "École Polytechnique Fédérale de Lausanne",
+            "ror": "02s376052"
+          }
+        ],
+        "name": "Reyhaneh Hosseininejad",
+        "openalex": "A5115705179",
+        "orcid": "https://orcid.org/0009-0003-3638-0260"
+      },
+      {
+        "institutions": [
+          {
+            "name": "École Polytechnique Fédérale de Lausanne",
+            "ror": "02s376052"
+          }
+        ],
+        "name": "Javad Khoramdel",
+        "openalex": "A5053655362",
+        "orcid": null
+      },
+      {
+        "institutions": [
+          {
+            "name": "École Polytechnique Fédérale de Lausanne",
+            "ror": "02s376052"
+          }
+        ],
+        "name": "Alexandre Alahi",
+        "openalex": "A5126823856",
+        "orcid": null
+      }
+    ],
+    "categories": [],
+    "comment": null,
+    "primary_location": {
+      "landing_page_url": "https://doi.org/10.1016/j.trc.2026.106230",
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0968090X26007151/pdf",
+      "source_id": "S64511102",
+      "source_name": "Transportation Research Part C: Emerging Technologies",
+      "type": "journal",
+      "version": "publishedVersion"
+    },
+    "publication_date": "2026-12-29",
+    "repository_urls": [],
+    "title": "PoseDriver: A unified approach to multi-category skeleton detection for autonomous driving"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-29_2603.23215",
+    "members": [
+      "arxiv:2603.23215"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:02s376052",
+        "label": "École Polytechnique Fédérale de Lausanne"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "openalex:A5026308262",
+        "label": "Yasamin Borhani"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-4775-9239",
+        "label": "Taylor Mordan"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5130585149",
+        "label": "Yihan Wang"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0009-0003-3638-0260",
+        "label": "Reyhaneh Hosseininejad"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5053655362",
+        "label": "Javad Khoramdel"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5126823856",
+        "label": "Alexandre Alahi"
+      }
+    ],
+    "places": [],
+    "places_status": "not_applicable",
+    "tools": [],
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T10812",
+        "is_primary": true,
+        "label": "Human Pose and Action Recognition",
+        "score": 0.5742,
+        "subfield": "1707"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10036",
+        "is_primary": false,
+        "label": "Advanced Neural Network Applications",
+        "score": 0.2717,
+        "subfield": "1707"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T11099",
+        "is_primary": false,
+        "label": "Autonomous Vehicle Technology and Safety",
+        "score": 0.1437,
+        "subfield": "2203"
+      }
+    ]
+  },
+  "first_published": "2026-12-29",
+  "graph": {
+    "cited_by_count": 1,
+    "referenced_works": [
+      "openalex:W114517082",
+      "openalex:W1836465849",
+      "openalex:W1861492603",
+      "openalex:W2131800421",
+      "openalex:W2194775991",
+      "openalex:W2555751471",
+      "openalex:W2559085405",
+      "openalex:W2565639579",
+      "openalex:W2768282280",
+      "openalex:W2780740184",
+      "openalex:W2785872028",
+      "openalex:W2789282607",
+      "openalex:W2883780447",
+      "openalex:W2908510526",
+      "openalex:W2909746114",
+      "openalex:W2913960518",
+      "openalex:W2921375082",
+      "openalex:W2925148167",
+      "openalex:W2936995161",
+      "openalex:W2949813473",
+      "openalex:W2949978710",
+      "openalex:W2952122856",
+      "openalex:W2956121407",
+      "openalex:W2963150697",
+      "openalex:W2964304707",
+      "openalex:W2981441441",
+      "openalex:W2983454547",
+      "openalex:W2994897359",
+      "openalex:W3017943203",
+      "openalex:W3018757597",
+      "openalex:W3104140305",
+      "openalex:W3105030360",
+      "openalex:W3108280663",
+      "openalex:W3111881137",
+      "openalex:W3112063887",
+      "openalex:W3119586106",
+      "openalex:W3135454126",
+      "openalex:W3138516171",
+      "openalex:W3154724615",
+      "openalex:W3173771298",
+      "openalex:W3175091786",
+      "openalex:W3197179198",
+      "openalex:W3203848864",
+      "openalex:W3209532394",
+      "openalex:W4200106861",
+      "openalex:W4221143432",
+      "openalex:W4285604868",
+      "openalex:W4312443924",
+      "openalex:W4312603285",
+      "openalex:W4312807693",
+      "openalex:W4312839759",
+      "openalex:W4313036259",
+      "openalex:W4313134857",
+      "openalex:W4322632270",
+      "openalex:W4386076411",
+      "openalex:W4386076493",
+      "openalex:W4386113242",
+      "openalex:W4390871774",
+      "openalex:W4390874423",
+      "openalex:W4392672602",
+      "openalex:W4394597770",
+      "openalex:W4399893238",
+      "openalex:W4402704534",
+      "openalex:W4402716256",
+      "openalex:W4403002718",
+      "openalex:W4404545169",
+      "openalex:W4404624430",
+      "openalex:W4411231439",
+      "openalex:W4411925060",
+      "openalex:W6996468125",
+      "openalex:W7133206296",
+      "openalex:W7163334624"
+    ],
+    "related_works": [
+      "openalex:W7162096360",
+      "openalex:W4389163955",
+      "openalex:W4283586395",
+      "openalex:W4220709669",
+      "openalex:W4403561319",
+      "openalex:W7124310930",
+      "openalex:W4309344910",
+      "openalex:W4312815730",
+      "openalex:W4401119669"
+    ]
+  },
+  "ids": {
+    "arxiv": "2603.23215",
+    "doi": "10.1016/j.trc.2026.106230",
+    "openalex": "W7140281781",
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "whitelist-membership",
+    "collected_at": "2026-12-31T01:36:57Z",
+    "collectors": [
+      "openalex"
+    ],
+    "cost_usd": 0.004775,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 1869,
+      "out": 219
+    }
+  },
+  "publication_status": {
+    "detected_at": "2026-12-31T01:36:57Z",
+    "doi": "10.1016/j.trc.2026.106230",
+    "journal": "Transportation Research Part C: Emerging Technologies",
+    "source_id": "S64511102",
+    "state": "published"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 1.0,
+      "novelty": 0.0,
+      "relevance": 1.0,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.6,
+    "relevance": 1.0
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": true
+    },
+    "data_available": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": true
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "not_applicable"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": null,
+      "what": "PoseDriver is a unified bottom-up framework that detects multi-category object skeletons directly from single input images in autonomous driving environments. The authors formulate lane detection using skeleton representations, achieving state-of-the-art performance on the OpenLane benchmark, and introduce a new dataset specifically for bicycle skeleton detection. The framework models distinct object classes as separate tasks to manage multi-task learning trade-offs and demonstrates cross-category transferability.",
+      "why": "Instead of relying on separate neural networks for different road entities, this approach demonstrates that diverse structural types—including lanes and vehicles—can be detected within a single image-based skeleton estimation model."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-29",
+  "work_key": "arxiv:2603.23215"
+}

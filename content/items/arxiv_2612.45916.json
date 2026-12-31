@@ -1,0 +1,186 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Tourist itinerary planning involves selecting points of interest (POIs) and organizing them into coherent routes within a limited time budget. Although individual POI preferences have been widely studied, how tourists organize visits into spatially coherent routes remains less understood, partly due to limited data availability. Existing studies also tend to focus on single-day itineraries, overlooking dependencies across days. To address these gaps, this study develops a framework that uses large language models (LLMs) to extract multi-day itineraries from online travelogues and a spatially aware maximum entropy inverse reinforcement learning (SA-MEIRL) model to learn spatiotemporal preferences and generate itineraries. The model incorporates route morphology features to capture the trade-off between POI preferences and route organization. Applied to Rednote travelogues from the Guangdong-Hong Kong-Macao Greater Bay Area, SA-MEIRL achieves a POI-F1 score comparable to that of the best-performing baseline and the lowest deviations in turning angle, path length, and total travel time among the five models. When POI and route preferences favor different candidates, POI-oriented choices predominate early in the day, while route-oriented choices become more common as the day progresses. Single-day itineraries favor proximity to the trip origin, whereas multi-day itineraries allow greater movement away from the origin while imposing stronger constraints on further spatial expansion and dispersion. These findings provide a behavioral basis for incorporating evolving route characteristics and multi-day context into tourist itinerary recommendation.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Xinxi Yang",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Lei Qin",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Zhan Zhao",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Chengxiang Peng",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Yamin Wang",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "cs.LG",
+      "cs.IR"
+    ],
+    "comment": null,
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.45916v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.45916v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-29",
+    "repository_urls": [],
+    "title": "Learning spatiotemporal preferences from online travelogues for tourist itinerary planning"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-29_2612.45916",
+    "members": [
+      "arxiv:2612.45916"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [
+      {
+        "confidence": 1.0,
+        "id": "method:llm",
+        "label": "large language model"
+      }
+    ],
+    "orgs": [],
+    "people": [],
+    "places": [],
+    "places_status": "unspecified",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-29",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.45916",
+    "doi": "10.48550/arxiv.2612.45916",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-31T01:36:46Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.005837,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2109,
+      "out": 297
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.9208,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3683,
+    "relevance": 0.9208
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "multi_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": null,
+      "what": "The authors developed a spatially aware maximum entropy inverse reinforcement learning model (SA-MEIRL) to extract spatiotemporal travel preferences from online Rednote travelogues in the Guangdong-Hong Kong-Macao Greater Bay Area. The framework uses a large language model to parse multi-day itineraries and evaluates trade-offs between point-of-interest (POI) choices and route geometry. SA-MEIRL matched top baseline performance for POI recommendation accuracy while achieving the lowest errors in route turning angle, total distance, and overall travel time across five benchmarked models.",
+      "why": "The study reveals that tourist decision-making shifts from individual POI preferences early in the day toward route optimization later in the day, and that multi-day trips tolerate greater distance from an origin point while strictly constraining overall spatial dispersion compared to single-day trips."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-29",
+  "work_key": "arxiv:2612.45916"
+}

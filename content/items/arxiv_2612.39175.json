@@ -39,7 +39,13 @@
     "data": [],
     "methods": [],
     "orgs": [],
-    "people": [],
+    "people": [
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-8601-1442",
+        "label": "Stylianos Kampakis"
+      }
+    ],
     "places": [
       {
         "confidence": 0.9,
@@ -50,18 +56,65 @@
     ],
     "places_status": "resolved",
     "tools": [],
-    "topics": []
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T11461",
+        "is_primary": true,
+        "label": "Local Government Finance and Decentralization",
+        "score": 0.9712,
+        "subfield": "3320"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10213",
+        "is_primary": false,
+        "label": "Public Policy and Administration Research",
+        "score": 0.0151,
+        "subfield": "3321"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T12446",
+        "is_primary": false,
+        "label": "Regional Public Finance and Local Taxation",
+        "score": 0.0037,
+        "subfield": "2002"
+      }
+    ]
   },
   "first_published": "2026-12-23",
   "graph": {
     "cited_by_count": 0,
-    "referenced_works": [],
-    "related_works": []
+    "referenced_works": [
+      "openalex:W292779332",
+      "openalex:W2024265813",
+      "openalex:W2033834012",
+      "openalex:W2053565500",
+      "openalex:W2055084783",
+      "openalex:W2080900493",
+      "openalex:W2119246169",
+      "openalex:W2129763896",
+      "openalex:W2134675596",
+      "openalex:W2170695560"
+    ],
+    "related_works": [
+      "openalex:W2611339929",
+      "openalex:W2417725399",
+      "openalex:W2738348121",
+      "openalex:W2078108752",
+      "openalex:W1156947372",
+      "openalex:W2469812798",
+      "openalex:W4289205742",
+      "openalex:W7112203913",
+      "openalex:W4253210494",
+      "openalex:W2735408681"
+    ]
   },
   "ids": {
     "arxiv": "2612.39175",
     "doi": "10.48550/arxiv.2612.39175",
-    "openalex": null,
+    "openalex": "W7254311455",
     "pmid": null
   },
   "provenance": {
@@ -69,7 +122,8 @@
     "classifier_version": "clf-v2-2026-08-13",
     "collected_at": "2026-12-30T01:50:16Z",
     "collectors": [
-      "arxiv"
+      "arxiv",
+      "openalex"
     ],
     "cost_usd": 0.006226,
     "llm": {
@@ -157,6 +211,6 @@
     }
   },
   "track": "papers",
-  "updated": "2026-12-23",
+  "updated": "2026-12-30",
   "work_key": "arxiv:2612.39175"
 }

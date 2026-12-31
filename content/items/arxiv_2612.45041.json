@@ -112,11 +112,11 @@
     "components": {
       "artifact_completeness": 0.0,
       "novelty": 0.0,
-      "relevance": 0.9601,
+      "relevance": 0.9538,
       "source_multiplicity": 0.0
     },
-    "headline": 0.384,
-    "relevance": 0.9601
+    "headline": 0.3815,
+    "relevance": 0.9538
   },
   "signals": {
     "code_available": {
@@ -165,11 +165,11 @@
   "summary": {
     "en": {
       "caveats": null,
-      "what": "Researchers introduced the utility-grounded language model (UGLM), an architecture that processes multi-decade, heterogeneous travel surveys by representing attributes through a standardized survey language. The framework uses a shared decoder paired with an autoregressive language-modeling head and a utility head rooted in random utility maximization theory. Evaluated across three stated and revealed preference datasets—Swissmetro, London Passenger Mode Choice, and Canadian Bridging Divides—the single model reduced test cross-entropy relative to linear multinomial logit by 9.5% for Swissmetro and 6.5% for London.",
-      "why": "It demonstrates that travel behavior models can pool disparate survey datasets into a single neural network to improve predictive accuracy without sacrificing the ability to derive marginal utilities, elasticities, and values of time essential for transport policy."
+      "what": "Researchers developed UtilityLM, a utility-grounded language model that unifies heterogeneous travel survey data using a shared domain-specific vocabulary and decoder architecture. Evaluated on three datasets spanning nearly three decades—Swissmetro, London Passenger Mode Choice, and Canadian Bridging Divides—the model reduced test cross-entropy relative to linear multinomial logit by 9.5% on Swissmetro and 6.5% on London. The architecture couples an autoregressive language-modeling head with a random utility maximization head, enabling joint multi-survey training alongside the calculation of marginal utilities, elasticities, and values of time.",
+      "why": "It shows that travel choice data from entirely different regions and decades can be trained within a single model architecture without sacrificing the structural economic parameters needed for transport policy analysis."
     }
   },
   "track": "papers",
-  "updated": "2026-12-28",
+  "updated": "2026-12-30",
   "work_key": "arxiv:2612.45041"
 }

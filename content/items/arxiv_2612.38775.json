@@ -44,8 +44,20 @@
       }
     ],
     "methods": [],
-    "orgs": [],
-    "people": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:05nv34q75",
+        "label": "Royal Statistical Society"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-8601-1442",
+        "label": "Stylianos Kampakis"
+      }
+    ],
     "places": [
       {
         "confidence": 0.9,
@@ -56,18 +68,63 @@
     ],
     "places_status": "resolved",
     "tools": [],
-    "topics": []
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T10370",
+        "is_primary": true,
+        "label": "Traffic and Road Safety",
+        "score": 0.3376,
+        "subfield": "2213"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10698",
+        "is_primary": false,
+        "label": "Transportation Planning and Optimization",
+        "score": 0.2852,
+        "subfield": "3313"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10298",
+        "is_primary": false,
+        "label": "Urban Transport and Accessibility",
+        "score": 0.1232,
+        "subfield": "3313"
+      }
+    ]
   },
   "first_published": "2026-12-23",
   "graph": {
     "cited_by_count": 0,
-    "referenced_works": [],
-    "related_works": []
+    "referenced_works": [
+      "openalex:W4822619",
+      "openalex:W1987798755",
+      "openalex:W2059464740",
+      "openalex:W2791859701",
+      "openalex:W4309098460",
+      "openalex:W4396750403",
+      "openalex:W4413515389",
+      "openalex:W7214984558"
+    ],
+    "related_works": [
+      "openalex:W7214984558",
+      "openalex:W779529082",
+      "openalex:W3188690609",
+      "openalex:W2273696521",
+      "openalex:W2134218048",
+      "openalex:W2030665919",
+      "openalex:W842418252",
+      "openalex:W3127426970",
+      "openalex:W1980292853",
+      "openalex:W2313833510"
+    ]
   },
   "ids": {
     "arxiv": "2612.38775",
     "doi": "10.48550/arxiv.2612.38775",
-    "openalex": null,
+    "openalex": "W7254329631",
     "pmid": null
   },
   "provenance": {
@@ -75,7 +132,8 @@
     "classifier_version": "clf-v2-2026-08-13",
     "collected_at": "2026-12-25T01:15:09Z",
     "collectors": [
-      "arxiv"
+      "arxiv",
+      "openalex"
     ],
     "cost_usd": 0.005738,
     "llm": {
@@ -163,6 +221,6 @@
     }
   },
   "track": "papers",
-  "updated": "2026-12-23",
+  "updated": "2026-12-30",
   "work_key": "arxiv:2612.38775"
 }

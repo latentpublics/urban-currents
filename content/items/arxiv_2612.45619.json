@@ -1,0 +1,163 @@
+{
+  "badges": [
+    "data",
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "At workplace charging sites, vehicles often stay connected long after charging stops, occupying ports that other drivers need. We ask who idles, how drivers move into idling, and which findings carry over to other settings. From 60,965 public Adaptive Charging Network sessions, we built 656 profiles of identifiable, regular users and analyzed them with Mapper, a topological method that represents behavior as a graph of overlapping local clusters, testing every quantitative claim against a simpler control. Idle time accounted for 44.8% of connected port-hours and was concentrated among few users (Gini coefficient 0.69). Selected from data before July 2019, a long-dwell archetype captured 62% of the potential busy-time relief of a universal idle limit over the next eight months, matching a ranking by past idle time (63%) and more than twice a random group (27%). Short stays that began earlier in the day, rather than afternoon top-ups, were the most common origin of moves into long-dwell idling, also on a graph built from earlier data, after matching transitions on distance from long-dwell behavior, and without clustering. Simpler tools matched Mapper for prediction, early warning, targeting and ranking users between groups. In public charging in Palo Alto (2,921 profiles) and at a South Korean operator (956 profiles), the workplace archetypes did not transfer, whereas idle concentration and the targeting gain replicated where idle time is recorded. The claim-audit protocol and code are reusable for other repeated-event behavioral data.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Zahra Nazari",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Mir Sayed Shah Danish",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "eess.SY",
+      "stat.AP"
+    ],
+    "comment": "81 pages, 9 figures, 24 tables, including supplementary material",
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.45619v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.45619v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-28",
+    "repository_urls": [],
+    "title": "Who idles at the charger? Concentration of idle time, transitions into idling and what transfers across electric vehicle charging settings"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-29_2612.45619",
+    "members": [
+      "arxiv:2612.45619"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [],
+    "orgs": [],
+    "people": [],
+    "places": [],
+    "places_status": "unspecified",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-28",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.45619",
+    "doi": "10.48550/arxiv.2612.45619",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-31T01:36:46Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.006341,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2181,
+      "out": 341
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.4,
+      "novelty": 0.0,
+      "relevance": 0.9128,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.4451,
+    "relevance": 0.9128
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": true
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "multi_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "Specific workplace behavioral archetypes do not transfer across different charging environments or geographic regions, limiting predictive user profiles to localized contexts.",
+      "what": "An analysis of 60,965 public charging sessions from the Adaptive Charging Network identified 656 regular user profiles to evaluate electric vehicle idling behavior, finding that idle time comprised 44.8% of connected port-hours and was highly concentrated among a small subset of drivers (Gini coefficient 0.69). Early-day short stays served as the primary origin for transitions into long-dwell idling, and targeting a historical long-dwell archetype captured 62% of potential busy-time relief over eight months. While concentration patterns and targeting gains replicated across external datasets in Palo Alto (2,921 profiles) and South Korea (956 profiles), specific behavioral archetypes failed to transfer between settings.",
+      "why": "The study demonstrates that idle-reduction interventions can achieve most of their benefits by targeting a small minority of persistent idlers identified through simple past-use metrics, undercutting the need for complex topological machine learning models or site-wide restrictions."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-28",
+  "work_key": "arxiv:2612.45619"
+}

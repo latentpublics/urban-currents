@@ -1,0 +1,175 @@
+{
+  "badges": [
+    "data",
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "This article presents attribute and person-place affiliation data from MPX NYC, an anonymous online survey of LGBTQ+ New Yorkers fielded from 30 August to 22 November 2022, during the mpox outbreak. Participants were adults who identified as transgender, gay, bisexual, queer, or as men who have sex with men, and who lived in or had recently been in New York City. The person file holds 1,494 participants with demographics, recruitment channel, contact counts, and mpox vaccination. The affiliation file holds 768 ties between 590 participants and the places where they reported physical or sexual contact in group settings in the preceding four weeks: private residences, dance parties, sex parties, darkrooms, concerts, theater and sporting events. Each tie records the venue type and whether sex occurred there. Places and homes were located on an interactive map and converted on the device to U.S. Census tract identifiers, so no coordinates or other identifying information were collected. The data form a bipartite person-place network of the kind that public health surveillance rarely observes. They support descriptive network analysis, models of venue mixing and movement across the city, and methods for causal inference with network interference. Data and code are openly available under a CC BY-NC 4.0 license.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Keletso Makofane",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "stat.AP"
+    ],
+    "comment": "\"6 pages, 3 tables. Data: https://doi.org/10.5281/zenodo.25738095\"",
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.46207v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.46207v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-29",
+    "repository_urls": [],
+    "title": "The MPX NYC Person-Place Network Dataset"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-29_2612.46207",
+    "members": [
+      "arxiv:2612.46207"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [
+      {
+        "confidence": 1.0,
+        "id": "data:census",
+        "label": "census data"
+      }
+    ],
+    "methods": [
+      {
+        "confidence": 1.0,
+        "id": "method:causal-inference",
+        "label": "causal inference"
+      }
+    ],
+    "orgs": [],
+    "people": [],
+    "places": [
+      {
+        "confidence": 0.9,
+        "id": "wikidata:Q60",
+        "label": "New York City",
+        "role": "study_area"
+      }
+    ],
+    "places_status": "resolved",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-29",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.46207",
+    "doi": "10.48550/arxiv.2612.46207",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2026-12-31T01:36:46Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.005794,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2039,
+      "out": 304
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.4,
+      "novelty": 0.0,
+      "relevance": 0.8748,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.4299,
+    "relevance": 0.8748
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": true
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "single_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "The dataset relies on self-reported survey data from a non-random, convenience-sampled population within a single metropolitan area during a specific public health emergency.",
+      "what": "Researchers created a bipartite person-place network dataset from an anonymous survey of 1,494 LGBTQ+ New Yorkers conducted during the 2022 mpox outbreak between August 30 and November 22. The dataset links 590 individuals to 768 venues where physical or sexual contact occurred—such as private homes, sex parties, and dance venues—aggregated directly on-device to U.S. Census tract identifiers to preserve privacy. It records demographic attributes, vaccination status, contact counts, venue types, and whether sexual activity took place at each location.",
+      "why": "Public health surveillance rarely captures individual-level movement and contact networks across specific urban locations, making this a unique empirical basis for modeling disease transmission, venue mixing, and causal inference in social networks."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-29",
+  "work_key": "arxiv:2612.46207"
+}

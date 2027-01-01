@@ -1,0 +1,185 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "This study examines the prediction of bus travel times within urban corridors, using an extensive dataset from transit management databases and on-street sensors. The analysis focuses on a range of variables, including corridor configuration, general traffic conditions, and intrinsic bus transit factors. Employing Multiple Linear Regression (MLR), Artificial Neural Networks (ANN), Support Vector Regression (SVR), and Random Forest (RF), bus travel times are modelled across four distinct urban corridors in A Coruña, Spain, considering dynamic variables like traffic flow rate, general travel time, and average stream patronage per bus stop, with patronage showing the strongest influence on bus travel time in three of the four corridors, similar to the sum of all general traffic variables. Furthermore, these models are applied to a joint dataset encompassing all corridors, incorporating static variables such as bus stops per kilometre, and, for the first time in the field, the percentage of corridors with adjacent parking and percentage with one lane, both considered as an interaction. This allows predictions of bus travel time changes due to corridor modifications and travel times for new bus routes in unserved areas. Findings reveal that, for our dataset, none of the three ML approaches has consistently proven to be preferable in bus travel time predictions, while MLR provides competitive results, balancing accuracy and interpretability despite its flexibility constraints. The study underscores the importance of selecting models based on data range and transit context, advocating for simplicity in constrained scenarios. This developed methodology provides a valuable planning tool for transport agencies, adaptable to other urban contexts, and highlights the benefits of optimising corridor configurations to enhance bus travel time performance.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Yaiza Montero-Lamas",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Alberto Fernandez",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Marcos Gestal",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Margarita Novales",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Alfonso Orro",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "cs.LG"
+    ],
+    "comment": "17 pages, 5 figures",
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.48263v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48263v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-30",
+    "repository_urls": [],
+    "title": "Bus travel time prediction in mixed traffic: a multisource big data approach with multiple modelling strategies"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-30_2612.48263",
+    "members": [
+      "arxiv:2612.48263"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [
+      {
+        "confidence": 1.0,
+        "id": "method:random-forest",
+        "label": "random forest"
+      }
+    ],
+    "orgs": [],
+    "people": [],
+    "places": [],
+    "places_status": "unspecified",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-30",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.48263",
+    "doi": "10.1186/s12544-026-00815-3",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2027-01-01T01:51:35Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.006046,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2159,
+      "out": 312
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.9915,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3966,
+    "relevance": 0.9915
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "single_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "The dataset is limited to four corridors in a single city, and findings regarding model accuracy may vary in different urban or traffic contexts.",
+      "what": "Bus travel times were predicted across four urban corridors in A Coruña, Spain, using transit management and on-street sensor data. The authors compared Multiple Linear Regression (MLR), Artificial Neural Networks, Support Vector Regression, and Random Forest, evaluating both corridor-specific dynamics—such as traffic flow rate and passenger patronage—and static physical features, including parking adjacency and single-lane street percentages. Passenger patronage demonstrated the strongest impact on travel times in three out of four corridors, and MLR yielded competitive predictive accuracy compared to machine learning methods while offering superior interpretability.",
+      "why": "The model incorporates static physical corridor features and their interactions, allowing transport planners to forecast bus travel times for newly proposed routes and estimate the performance impact of physical street redesigns before implementation."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-30",
+  "work_key": "arxiv:2612.48263"
+}

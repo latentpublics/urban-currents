@@ -1,0 +1,217 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Extreme heat changes where people go and how much they spend, yet cities rarely observe how local economic activity responds to heat. We use daily credit-card transaction records for 422 Administrative Neighborhoods (dong) in Seoul, South Korea, to construct a Retail Heat Sensitivity Index (RHSI) that compares average daily retail spending on extreme heat days with that on mild days. Retail spending was lower on extreme heat days in about 80% of neighborhoods and higher in the remaining 20%. A gradient-boosted model relating RHSI to 25 neighborhood features (cross-validated $R^2 = 0.31$) identifies the change in daytime population on extreme heat days as the strongest correlate, followed by the ratio of daytime to nighttime population. Clustering neighborhoods by their SHapley Additive exPlanations (SHAP) attribution profiles yields four archetypes. These are Imported-Demand Heat-Sensitive (mean RHSI $-0.20$), Mixed-Commercial ($-0.05$), Embedded-Demand Residential ($-0.03$), and Large-Format Retail ($+0.11$) Neighborhoods. Imported-Demand neighborhoods draw the largest daytime inflow, lose the most daytime population on extreme heat days, and record the largest declines in spending. Embedded-Demand neighborhoods rely on nearby residents, and their spending changes little even though their shares of elderly and low-income residents exceed the citywide average. This study suggests that retail heat sensitivity relates more closely to where demand comes from than to land use, and that it does not simply follow the share of elderly or low-income residents. Heat adaptation planning for local commerce may therefore need to consider the origin of retail demand alongside land use and resident vulnerability.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Namwoo Kim",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Keonhee Jang",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Yixin Zhang",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Minwoo Jeong",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Juneyoung Ro",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Youngjun Park",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Seokwoo Yun",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Seoltae Ko",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Yoonjin Yoon",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "cs.CY",
+      "physics.soc-ph"
+    ],
+    "comment": "31 pages, including supplementary material",
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.47595v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47595v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-30",
+    "repository_urls": [],
+    "title": "Urban Heat, Urban Sales: Understanding Neighborhood Retail Sensitivity to Extreme Heat in Seoul, South Korea"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-30_2612.47595",
+    "members": [
+      "arxiv:2612.47595"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [
+      {
+        "confidence": 1.0,
+        "id": "method:clustering",
+        "label": "clustering"
+      }
+    ],
+    "orgs": [],
+    "people": [],
+    "places": [
+      {
+        "confidence": 0.9,
+        "id": "wikidata:Q8684",
+        "label": "Seoul",
+        "role": "study_area"
+      }
+    ],
+    "places_status": "resolved",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-30",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.47595",
+    "doi": "10.48550/arxiv.2612.47595",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2027-01-01T01:51:35Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.006118,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2225,
+      "out": 309
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.9806,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3922,
+    "relevance": 0.9806
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "single_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "The sensitivity measure relies on credit card transaction records, which may miss cash purchases or informal economic activity during heat events.",
+      "what": "The authors analyzed daily credit card transactions across 422 administrative neighborhoods in Seoul, South Korea, to build a Retail Heat Sensitivity Index comparing sales on extreme heat days against mild days. Retail spending dropped during extreme heat in 80% of neighborhoods but rose in 20%. A gradient-boosted model using 25 features explained spending sensitivity ($R^2 = 0.31$), revealing that shifts in daytime population were the strongest predictor, and identified four distinct neighborhood archetypes with mean sensitivity ranging from -0.20 to +0.11.",
+      "why": "The findings undercut the common assumption that local retail vulnerability to heat is driven primarily by resident demographics or land use, showing instead that economic sensitivity depends on whether a commercial district relies on daytime population inflows."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-30",
+  "work_key": "arxiv:2612.47595"
+}

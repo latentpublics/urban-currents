@@ -1,0 +1,161 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "In this paper we present Review-based Understanding & Mining of Online Reputation (RUMOR), a collaborative platform for tourism intelligence based on generative and symbolic artificial intelligence (AI). We use generative language models to extract from online reviews information about the aspects of tourism experiences, the polarity of visitors' evaluations, and the emotions they express. A common information model integrates such information with reputation indicators and with information about tourism activities and their territorial context. On the basis of this model, we define the semantics of analytical operations that support reputational, semantic, geographical, temporal, and comparative investigations ranging from individual establishments to networks of operators and entire destinations. We complement these operations with declarative reasoning about the spatial context of places to identify candidate relationships between different components of tourism experiences. A distinctive feature of RUMOR is the role assigned to its analytical environment in collaboration between researchers and domain experts, whereby the exploration of analytical results and the examination of the underlying evidence can inform the evaluation and specialization of computational methods. We describe the architecture and implementation of the platform and discuss its role in applied research and technology transfer. RUMOR has been developed with the Sardinian tourism context in mind, adopting a place-based perspective with particular attention to small enterprises and marginal territories.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Luca Pulina",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Maria Veronica Camerada",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "comment": null,
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.48867v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48867v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-30",
+    "repository_urls": [],
+    "title": "A Collaborative Platform for AI-Based Tourism Intelligence"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-30_2612.48867",
+    "members": [
+      "arxiv:2612.48867"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [],
+    "orgs": [],
+    "people": [],
+    "places": [],
+    "places_status": "unspecified",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-30",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.48867",
+    "doi": "10.48550/arxiv.2612.48867",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2027-01-01T01:51:35Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.005419,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 1999,
+      "out": 269
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.9141,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3656,
+    "relevance": 0.9141
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "single_city"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "The system architecture and spatial rules were tailored specifically to the Sardinian context, which may limit direct transferability to contrasting regional governance or administrative settings without re-tuning.",
+      "what": "The authors developed RUMOR, an analytics platform that combines generative language models and symbolic AI to extract visitor emotions, sentiment polarity, and specific experience aspects from online tourism reviews. The system structures this data alongside geographic context and reputation indicators to run temporal, spatial, and comparative queries across individual business operators and entire regions. Built specifically for Sardinia, it incorporates declarative spatial reasoning to pinpoint potential links between different elements of the local visitor experience.",
+      "why": "It enables destination management organizations and researchers to systematically analyze unstructured qualitative feedback alongside territorial spatial data, replacing manual review monitoring with automated semantic and contextual reasoning tailored to small enterprises in regional areas."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-30",
+  "work_key": "arxiv:2612.48867"
+}

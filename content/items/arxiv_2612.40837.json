@@ -56,23 +56,147 @@
   "entities": {
     "data": [],
     "methods": [],
-    "orgs": [],
-    "people": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:02ytfzr55",
+        "label": "Indian Institute of Engineering Science and Technology, Shibpur"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "orcid:0009-0008-3963-8374",
+        "label": "Pritam Bikram"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0001-9265-5239",
+        "label": "Shubhajyoti Das"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-2141-0215",
+        "label": "Arindam Biswas"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-5890-2483",
+        "label": "Bhargab B. Bhattacharya"
+      }
+    ],
     "places": [],
     "places_status": "not_applicable",
     "tools": [],
-    "topics": []
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T11344",
+        "is_primary": true,
+        "label": "Traffic Prediction and Management Techniques",
+        "score": 1.0,
+        "subfield": "3313"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10524",
+        "is_primary": false,
+        "label": "Traffic control and management",
+        "score": 0.0,
+        "subfield": "2207"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T11273",
+        "is_primary": false,
+        "label": "Advanced Graph Neural Networks",
+        "score": 0.0,
+        "subfield": "1702"
+      }
+    ]
   },
   "first_published": "2026-12-24",
   "graph": {
     "cited_by_count": 0,
-    "referenced_works": [],
-    "related_works": []
+    "referenced_works": [
+      "openalex:W1964357740",
+      "openalex:W2036785686",
+      "openalex:W2080731889",
+      "openalex:W2093134417",
+      "openalex:W2101205614",
+      "openalex:W2112738128",
+      "openalex:W2130942839",
+      "openalex:W2519091744",
+      "openalex:W2519887557",
+      "openalex:W2565330852",
+      "openalex:W2756203131",
+      "openalex:W2768008502",
+      "openalex:W2788134583",
+      "openalex:W2901504064",
+      "openalex:W2903871660",
+      "openalex:W2964199361",
+      "openalex:W2965341826",
+      "openalex:W2971275317",
+      "openalex:W2996847713",
+      "openalex:W3038981236",
+      "openalex:W3080253043",
+      "openalex:W3092527624",
+      "openalex:W3124529092",
+      "openalex:W3156435787",
+      "openalex:W3163053496",
+      "openalex:W3200770258",
+      "openalex:W3214309058",
+      "openalex:W4213015446",
+      "openalex:W4214721462",
+      "openalex:W4281711047",
+      "openalex:W4283764350",
+      "openalex:W4290802752",
+      "openalex:W4305040320",
+      "openalex:W4309734258",
+      "openalex:W4313855663",
+      "openalex:W4324116430",
+      "openalex:W4377990871",
+      "openalex:W4382403851",
+      "openalex:W4386869611",
+      "openalex:W4386918856",
+      "openalex:W4389326242",
+      "openalex:W4392203788",
+      "openalex:W4392397330",
+      "openalex:W4393027264",
+      "openalex:W4393032924",
+      "openalex:W4394849705",
+      "openalex:W4399419889",
+      "openalex:W4399794973",
+      "openalex:W4400323786",
+      "openalex:W4403390341",
+      "openalex:W4405674263",
+      "openalex:W4407948335",
+      "openalex:W4408282955",
+      "openalex:W4412722107",
+      "openalex:W4412787037",
+      "openalex:W4414170043",
+      "openalex:W4414862296",
+      "openalex:W7128423594",
+      "openalex:W7161032455",
+      "openalex:W7221637180"
+    ],
+    "related_works": [
+      "openalex:W2989567700",
+      "openalex:W4415745273",
+      "openalex:W4412795693",
+      "openalex:W7162659610",
+      "openalex:W4414726193",
+      "openalex:W7118530442",
+      "openalex:W4406667887",
+      "openalex:W4390492464",
+      "openalex:W7225276190",
+      "openalex:W4414908349"
+    ]
   },
   "ids": {
     "arxiv": "2612.40837",
     "doi": "10.48550/arxiv.2612.40837",
-    "openalex": null,
+    "openalex": "W7254624163",
     "pmid": null
   },
   "provenance": {
@@ -80,7 +204,8 @@
     "classifier_version": "clf-v2-2026-08-13",
     "collected_at": "2026-12-30T01:50:16Z",
     "collectors": [
-      "arxiv"
+      "arxiv",
+      "openalex"
     ],
     "cost_usd": 0.004999,
     "llm": {
@@ -168,6 +293,6 @@
     }
   },
   "track": "papers",
-  "updated": "2026-12-24",
+  "updated": "2026-12-31",
   "work_key": "arxiv:2612.40837"
 }

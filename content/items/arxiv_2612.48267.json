@@ -1,0 +1,163 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Tower crane planning in densely built urban areas requires balancing crane working coverage with safe distances between cranes. However, planners often lack interactive tools for testing crane arrangements and identifying potential conflicts before preparing lifting plans. This study presents CraneGuard, a browser-based simulation tool that combines a computer-generated 3D urban environment with real-time conflict detection for up to four tower cranes. The tool measures overlapping working areas, minimum distances between crane masts and crane coverage of proposed building footprints. Results are classified into three operational status levels, with potential conflict areas displayed visually. Functional testing, sensitivity analysis and scenario exploration demonstrate its capabilities and limitations, providing a basis for further development.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Kingsley Ofori",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "cs.SI",
+      "cs.ET",
+      "cs.SE"
+    ],
+    "comment": "11 pages",
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.48267v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48267v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-30",
+    "repository_urls": [],
+    "title": "CraneGuard: A Geometric Interference and Clearance Analysis Tool for Multi-Crane Operations on Constrained Construction Sites"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-30_2612.48267",
+    "members": [
+      "arxiv:2612.48267"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [
+      {
+        "confidence": 1.0,
+        "id": "data:building-footprint",
+        "label": "building footprints"
+      }
+    ],
+    "methods": [],
+    "orgs": [],
+    "people": [],
+    "places": [],
+    "places_status": "not_applicable",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-30",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.48267",
+    "doi": "10.48550/arxiv.2612.48267",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2027-01-01T01:51:35Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.004763,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 1789,
+      "out": 231
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.8758,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3503,
+    "relevance": 0.8758
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "not_applicable"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "The tool's operational scale is constrained to a maximum of four tower cranes.",
+      "what": "The authors developed CraneGuard, a browser-based 3D simulation tool for real-time spatial conflict detection and operational planning involving up to four tower cranes on crowded urban sites. The system measures working area overlaps, minimum spacing between crane masts, and footprint coverage, categorizing spatial relationships into three distinct operational status levels with visual hazard flags.",
+      "why": "It provides planners with an interactive, pre-plan testing environment to evaluate multi-crane configurations and prevent spatial interference before site deployment."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-30",
+  "work_key": "arxiv:2612.48267"
+}

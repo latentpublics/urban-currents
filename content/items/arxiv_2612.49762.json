@@ -1,0 +1,174 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Consumer reference files, which list the past addresses of most adults in the United States, are increasingly used to study residential moves, but how well they measure migration between places is not established. We compare county-to-county moves built from a July 2020 snapshot of one such file, with 564 million person records and 682 million moves, against Internal Revenue Service migration data for every year from 1992 to 2019 and against American Community Survey flows from 2005. The file agrees with both on where people move and with neither on how many move and when. Across county pairs the correlation of log flows is 0.75 to 0.87 in single years and 0.84 to 0.90 when five years are pooled, and between states the correlation with the survey is 0.94 to 0.96. Against the survey, which covers all county pairs, the file has too few moves of 100 to 400 km and, after 2015, too many beyond 800 km. The number of moves per tax-record migrant, however, ranges from 0.25 to 1.47 across years, and 13 single months hold 15% of all dated moves. One in six moves carries the same date as the address before it; unless these are dropped, agreement after 2015 collapses. We give rules for using such data: drop same-date moves, pool years, and use shares and spatial structure, not levels or timing.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Junjun Yin",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "physics.soc-ph",
+      "stat.AP"
+    ],
+    "comment": "13 pages, 5 figures, 3 tables",
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.49762v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49762v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-31",
+    "repository_urls": [],
+    "title": "How well do consumer reference data measure migration between United States counties? A comparison with tax records, 1992-2019"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-31_2612.49762",
+    "members": [
+      "arxiv:2612.49762"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [
+      {
+        "confidence": 1.0,
+        "id": "data:administrative-records",
+        "label": "administrative records"
+      },
+      {
+        "confidence": 1.0,
+        "id": "data:census",
+        "label": "census data"
+      }
+    ],
+    "methods": [],
+    "orgs": [],
+    "people": [],
+    "places": [
+      {
+        "confidence": 0.9,
+        "id": "wikidata:Q30",
+        "label": "United States",
+        "role": "study_area"
+      }
+    ],
+    "places_status": "resolved",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-31",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.49762",
+    "doi": "10.48550/arxiv.2612.49762",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2027-01-02T01:54:31Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.00662,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 2217,
+      "out": 366
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.9541,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3816,
+    "relevance": 0.9541
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "national"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": "1992-2019",
+      "url": null,
+      "value": true
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": "The evaluation relies on a single July 2020 snapshot from one consumer data provider, which may not reflect the structure or error profiles of files from other vendors.",
+      "what": "The authors evaluated a July 2020 consumer reference file containing 564 million person records and 682 million moves against IRS tax migration records (1992-2019) and ACS flows (from 2005) to test its accuracy for U.S. county-to-county migration. Log flow correlations between county pairs reach 0.75-0.87 in single years and 0.84-0.90 over five-year pools, while state-to-state ACS flow correlations reach 0.94-0.96. However, the data fails to track move timing or absolute volumes, with annual move-to-migrant ratios spanning 0.25 to 1.47 compared to tax records, 15% of dated moves concentrated in just 13 individual months, and one in six moves sharing identical dates with a preceding address.",
+      "why": "Researchers can now use commercial address histories for spatial patterns and relative destination shares of U.S. domestic migration, but must refrain from using them to measure total move volumes or precise move timing."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-31",
+  "work_key": "arxiv:2612.49762"
+}

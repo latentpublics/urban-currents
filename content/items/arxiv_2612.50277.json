@@ -1,0 +1,174 @@
+{
+  "badges": [
+    "preprint"
+  ],
+  "bibliography": {
+    "abstract": "Delineating metropolitan areas is a central task in urban economics because labor markets often extend beyond administrative boundaries. Where commuting data are scarce, monthly nighttime light imagery helps trace economic activity. The challenge is to distinguish persistent spatial patterns from fluctuations in brightness. We introduce Temporally Persistent Activity Segmentation (TPAS), a self-supervised method that couples cross-month prediction with spatial consensus. By predicting brightness in unseen months, TPAS learns recurring patterns of activity. Aligning features across complementary sets of months helps preserve urban edges. We compare TPAS with alternative methods across multiple years in mainland China, using classical urban economic theories to evaluate the resulting metropolitan boundaries and centers. Tests on geographically held-out imagery evaluate the learned features, while ablations isolate the contribution of each mechanism. We show how the resulting maps can help local governments coordinate transit across cities, allocate healthcare resources, and choose locations for emergency supply centers.",
+    "authors": [
+      {
+        "institutions": [],
+        "name": "Longhua Zou",
+        "openalex": null,
+        "orcid": null
+      },
+      {
+        "institutions": [],
+        "name": "Yunxi Qiu",
+        "openalex": null,
+        "orcid": null
+      }
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "comment": "21 pages",
+    "primary_location": {
+      "landing_page_url": "https://arxiv.org/abs/2612.50277v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.50277v1",
+      "source_id": "S4306400194",
+      "source_name": "arXiv",
+      "type": "repository",
+      "version": "submittedVersion"
+    },
+    "publication_date": "2026-12-31",
+    "repository_urls": [],
+    "title": "Delineating Metropolitan Areas from Nighttime Light Imagery via Temporally Persistent Activity Segmentation"
+  },
+  "cluster": {
+    "cluster_id": "clu_2026-12-31_2612.50277",
+    "members": [
+      "arxiv:2612.50277"
+    ],
+    "merge_basis": "singleton"
+  },
+  "entities": {
+    "data": [],
+    "methods": [
+      {
+        "confidence": 1.0,
+        "id": "method:self-supervised",
+        "label": "self-supervised learning"
+      }
+    ],
+    "orgs": [],
+    "people": [],
+    "places": [
+      {
+        "confidence": 0.9,
+        "id": "wikidata:Q148",
+        "label": "China",
+        "role": "study_area"
+      }
+    ],
+    "places_status": "resolved",
+    "tools": [],
+    "topics": []
+  },
+  "first_published": "2026-12-31",
+  "graph": {
+    "cited_by_count": 0,
+    "referenced_works": [],
+    "related_works": []
+  },
+  "ids": {
+    "arxiv": "2612.50277",
+    "doi": "10.48550/arxiv.2612.50277",
+    "openalex": null,
+    "pmid": null
+  },
+  "provenance": {
+    "abstract_source": "openalex",
+    "classifier_version": "clf-v2-2026-08-13",
+    "collected_at": "2027-01-02T01:54:31Z",
+    "collectors": [
+      "arxiv"
+    ],
+    "cost_usd": 0.004912,
+    "llm": {
+      "model": "gemini-3.5-flash",
+      "prompt_version": "summarize/papers@0.4.0"
+    },
+    "pipeline_version": "0.2.0",
+    "tokens": {
+      "in": 1877,
+      "out": 233
+    }
+  },
+  "publication_status": {
+    "detected_at": null,
+    "doi": null,
+    "journal": null,
+    "source_id": null,
+    "state": "preprint"
+  },
+  "review": {
+    "edits": [],
+    "reviewer_notes": null,
+    "status": "pending"
+  },
+  "schema_version": "0.2.0",
+  "scores": {
+    "components": {
+      "artifact_completeness": 0.0,
+      "novelty": 0.0,
+      "relevance": 0.8983,
+      "source_multiplicity": 0.0
+    },
+    "headline": 0.3593,
+    "relevance": 0.8983
+  },
+  "signals": {
+    "code_available": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "data_available": {
+      "basis": "rule",
+      "confidence": "low",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "geographic_scope": {
+      "basis": "llm",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": "national"
+    },
+    "is_retracted": {
+      "basis": "rule",
+      "confidence": "high",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "sample_size_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    },
+    "temporal_coverage_reported": {
+      "basis": "rule",
+      "confidence": "medium",
+      "detail": null,
+      "url": null,
+      "value": false
+    }
+  },
+  "summary": {
+    "en": {
+      "caveats": null,
+      "what": "The authors developed Temporally Persistent Activity Segmentation (TPAS), a self-supervised method that combines cross-month prediction and spatial consensus to map urban boundaries using monthly nighttime light imagery. Evaluated across multiple years in mainland China, the model isolates stable urban economic centers and edges from seasonal or short-term lighting fluctuations. The approach was tested on geographically held-out satellite imagery and validated against classical urban economic principles.",
+      "why": "It provides a reliable technique for delineating functional economic regions and labor markets in regions where commuting data are unavailable."
+    }
+  },
+  "track": "papers",
+  "updated": "2026-12-31",
+  "work_key": "arxiv:2612.50277"
+}

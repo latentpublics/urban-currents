@@ -1,6 +1,6 @@
 {
   "badges": [
-    "preprint"
+    "published"
   ],
   "bibliography": {
     "abstract": "Dynamic Wireless Power Transfer (DWPT) could eliminate plug-in charging in cities, but optimal urban deployment is complex. This paper develops a mixed-integer programming model that optimizes DWPT location under signalized intersection dynamics -- acceleration, deceleration, and queue-position-dependent dwell time -- through probabilistic signal patterns and saturation headway-based modeling. A case study of Kawagoe City, Japan, shows that electrifying 1.5% of the road network is sufficient to sustain continuous urban EV operation without plug-in charging for the baseline scenario, and at most 2.9% suffices across all tested assumptions. Monte Carlo simulations of continuous trip chains averaging approximately 600 km and reaching up to approximately 800 km confirm that optimized 12 kWh-battery deployments sustain operation in all simulated runs, revealing an infrastructure-battery tradeoff corresponding to roughly 1.7-3.0 tonnes CO2e of avoided battery manufacturing emissions per vehicle relative to a conventional 40 kWh urban EV. These findings position DWPT deployment as an environmentally efficient pathway for sustainable urban mobility when deployed optimally.",
@@ -74,12 +74,12 @@
     ],
     "comment": "33 pages, 11 figures",
     "primary_location": {
-      "landing_page_url": "https://arxiv.org/abs/2607.04585v1",
-      "pdf_url": "https://arxiv.org/pdf/2607.04585v1",
-      "source_id": "S4306400194",
-      "source_name": "arXiv",
-      "type": "repository",
-      "version": "submittedVersion"
+      "landing_page_url": "https://doi.org/10.1016/j.trd.2026.105792",
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S1361920926005845/pdf",
+      "source_id": "S45181156",
+      "source_name": "Transportation Research Part D: Transport and Environment",
+      "type": "journal",
+      "version": "publishedVersion"
     },
     "publication_date": "2026-07-06",
     "repository_urls": [],
@@ -101,23 +101,188 @@
       }
     ],
     "methods": [],
-    "orgs": [],
-    "people": [],
+    "orgs": [
+      {
+        "confidence": null,
+        "id": "ror:04t6zpd80",
+        "label": "Institute of Industrial Science, The University of Tokyo"
+      },
+      {
+        "confidence": null,
+        "id": "ror:057zh3y96",
+        "label": "The University of Tokyo"
+      },
+      {
+        "confidence": null,
+        "id": "ror:020wjcq07",
+        "label": "Shibaura Institute of Technology"
+      },
+      {
+        "confidence": null,
+        "id": "ror:03efmqc40",
+        "label": "Arizona State University"
+      }
+    ],
+    "people": [
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-6458-0767",
+        "label": "Yudai Honma"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-4854-6665",
+        "label": "Daisuke Hasegawa"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-9169-6714",
+        "label": "Katsuhiro Hata"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:A5171336012",
+        "label": "Xuesong Simon Zhou"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-7988-5766",
+        "label": "Michael J. Kuby"
+      },
+      {
+        "confidence": null,
+        "id": "orcid:0000-0002-6775-0469",
+        "label": "Takashi Oguchi"
+      }
+    ],
     "places": [],
     "places_status": "unspecified",
     "tools": [],
-    "topics": []
+    "topics": [
+      {
+        "confidence": null,
+        "id": "openalex:T10768",
+        "is_primary": true,
+        "label": "Electric Vehicles and Infrastructure",
+        "score": 0.9292,
+        "subfield": "2208"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T11249",
+        "is_primary": false,
+        "label": "Wireless Power Transfer Systems",
+        "score": 0.0651,
+        "subfield": "2208"
+      },
+      {
+        "confidence": null,
+        "id": "openalex:T10808",
+        "is_primary": false,
+        "label": "Electric and Hybrid Vehicle Technologies",
+        "score": 0.0011,
+        "subfield": "2203"
+      }
+    ]
   },
   "first_published": "2026-07-06",
   "graph": {
     "cited_by_count": 0,
-    "referenced_works": [],
-    "related_works": []
+    "referenced_works": [
+      "openalex:W84951779",
+      "openalex:W313199372",
+      "openalex:W322345348",
+      "openalex:W1181333096",
+      "openalex:W1577151555",
+      "openalex:W1977270385",
+      "openalex:W1982048777",
+      "openalex:W1990017518",
+      "openalex:W1997086230",
+      "openalex:W1998000647",
+      "openalex:W2000525593",
+      "openalex:W2016087887",
+      "openalex:W2020977516",
+      "openalex:W2024174472",
+      "openalex:W2028276056",
+      "openalex:W2038933051",
+      "openalex:W2053289921",
+      "openalex:W2084004772",
+      "openalex:W2095941459",
+      "openalex:W2112953705",
+      "openalex:W2116919689",
+      "openalex:W2119752445",
+      "openalex:W2130837404",
+      "openalex:W2137591261",
+      "openalex:W2260322208",
+      "openalex:W2290359964",
+      "openalex:W2301047833",
+      "openalex:W2313698523",
+      "openalex:W2321513858",
+      "openalex:W2388379316",
+      "openalex:W2409724447",
+      "openalex:W2414479368",
+      "openalex:W2425958646",
+      "openalex:W2490270241",
+      "openalex:W2505190578",
+      "openalex:W2528807730",
+      "openalex:W2585215552",
+      "openalex:W2586641207",
+      "openalex:W2607128514",
+      "openalex:W2607306382",
+      "openalex:W2745208014",
+      "openalex:W2747679034",
+      "openalex:W2794868268",
+      "openalex:W2796340745",
+      "openalex:W2898068231",
+      "openalex:W2910587636",
+      "openalex:W2965910678",
+      "openalex:W3011485360",
+      "openalex:W3039354889",
+      "openalex:W3045720375",
+      "openalex:W3099945818",
+      "openalex:W3113487109",
+      "openalex:W3121862791",
+      "openalex:W3181337853",
+      "openalex:W3184869653",
+      "openalex:W3204573448",
+      "openalex:W3211749544",
+      "openalex:W3213745360",
+      "openalex:W3215353502",
+      "openalex:W3216798413",
+      "openalex:W4205579902",
+      "openalex:W4220688436",
+      "openalex:W4225738793",
+      "openalex:W4230039773",
+      "openalex:W4386540863",
+      "openalex:W4387388421",
+      "openalex:W4389280052",
+      "openalex:W4390628442",
+      "openalex:W4390978767",
+      "openalex:W4391217852",
+      "openalex:W4393123406",
+      "openalex:W4394000793",
+      "openalex:W4395063681",
+      "openalex:W4397031137",
+      "openalex:W4405741814",
+      "openalex:W4412650746"
+    ],
+    "related_works": [
+      "openalex:W7160265941",
+      "openalex:W4304140082",
+      "openalex:W3168974066",
+      "openalex:W7160996126",
+      "openalex:W2910587636",
+      "openalex:W4386376704",
+      "openalex:W4410217643",
+      "openalex:W7115710613",
+      "openalex:W3184634696",
+      "openalex:W4415969548"
+    ]
   },
   "ids": {
     "arxiv": "2607.04585",
     "doi": "10.48550/arxiv.2607.04585",
-    "openalex": null,
+    "openalex": "W7167608054",
     "pmid": null
   },
   "provenance": {
@@ -125,7 +290,8 @@
     "classifier_version": "clf-v2-2026-08-13",
     "collected_at": "2026-08-19T07:54:51Z",
     "collectors": [
-      "arxiv"
+      "arxiv",
+      "openalex"
     ],
     "cost_usd": 0.005948,
     "llm": {
@@ -139,11 +305,11 @@
     }
   },
   "publication_status": {
-    "detected_at": null,
-    "doi": null,
-    "journal": null,
-    "source_id": null,
-    "state": "preprint"
+    "detected_at": "2027-01-02T01:54:41Z",
+    "doi": "10.1016/j.trd.2026.105792",
+    "journal": "Transportation Research Part D: Transport and Environment",
+    "source_id": "S45181156",
+    "state": "published"
   },
   "review": {
     "edits": [],
@@ -153,13 +319,13 @@
   "schema_version": "0.2.0",
   "scores": {
     "components": {
-      "artifact_completeness": 0.0,
+      "artifact_completeness": 0.2,
       "novelty": 0.0,
-      "relevance": 0.9384,
+      "relevance": 1.0,
       "source_multiplicity": 0.0
     },
-    "headline": 0.3754,
-    "relevance": 0.9384
+    "headline": 0.44,
+    "relevance": 1.0
   },
   "signals": {
     "code_available": {
@@ -207,12 +373,12 @@
   },
   "summary": {
     "en": {
-      "caveats": "The findings are based on a simulation model applied to a single Japanese city and rely on probabilistic signal patterns and saturation headway assumptions that may vary in other urban contexts.",
-      "what": "The study develops a mixed-integer programming model to optimize the placement of Dynamic Wireless Power Transfer (DWPT) infrastructure at signalized intersections, accounting for vehicle acceleration, deceleration, and queue-dependent dwell times. Applying this model to Kawagoe City, Japan, and running Monte Carlo simulations of continuous trip chains up to 800 km, the researchers found that electrifying just 1.5% to 2.9% of the road network is sufficient to keep electric vehicles with 12 kWh batteries running continuously without plug-in charging.",
-      "why": "It demonstrates that strategic, intersection-focused wireless charging can eliminate the need for large vehicle batteries, avoiding an estimated 1.7 to 3.0 tonnes of CO2 equivalent emissions from battery manufacturing per vehicle compared to a standard 40 kWh urban electric vehicle."
+      "caveats": "The reported carbon savings reflect an upper bound because they exclude the life-cycle emissions associated with constructing and installing the charging infrastructure.",
+      "what": "A mixed-integer programming model was developed to optimize the placement of dynamic wireless power transfer infrastructure by incorporating signalized intersection dynamics, including acceleration, deceleration, and queue-dependent dwell times. Applied to Kawagoe City, Japan, the study demonstrated that electrifying just 1.5% to 2.9% of the road network allows electric vehicles with small 12 kWh batteries to maintain continuous operation across simulated trip chains averaging 600 km.",
+      "why": "It demonstrates that targeted road electrification at intersections can eliminate the need for plug-in charging while avoiding 1.7 to 3.0 tonnes of CO2 equivalent in battery manufacturing emissions per vehicle by downsizing battery capacity."
     }
   },
   "track": "papers",
-  "updated": "2026-07-06",
+  "updated": "2027-01-01",
   "work_key": "arxiv:2607.04585"
 }
